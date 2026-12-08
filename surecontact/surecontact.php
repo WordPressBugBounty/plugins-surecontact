@@ -3,7 +3,7 @@
  * Plugin Name: SureContact – Newsletters, Email Marketing, Automation, Revenue Tracking & CRM
  * Plugin URI: https://surecontact.com
  * Description: Send newsletters, set up email automations, manage contacts and track ecommerce revenue in a CRM for WordPress.
- * Version: 1.6.0
+ * Version: 1.6.1
  * Author: SureContact
  * Author URI: https://profiles.wordpress.org/brainstormforce/
  * License: GPLv2 or later
@@ -11,7 +11,7 @@
  * Text Domain: surecontact
  * Domain Path: /languages
  * Requires at least: 5.8
- * Tested up to: 7.1
+ * Tested up to: 7.2
  * Requires PHP: 7.4
  *
  * @since 0.0.1
@@ -59,7 +59,7 @@ final class SureContact {
 	 *
 	 * @var string
 	 */
-	const VERSION = '1.6.0';
+	const VERSION = '1.6.1';
 
 	/**
 	 * Plugin singleton instance
@@ -252,9 +252,6 @@ final class SureContact {
 			add_action( 'admin_menu', array( $this, 'init_admin_menus' ) );
 			add_filter( 'plugin_action_links_' . SURECONTACT_PLUGIN_BASENAME, array( $this, 'add_action_links' ) );
 			add_filter( 'plugin_row_meta', array( $this, 'add_meta_links' ), 10, 2 );
-
-			// BFCM sale: Plugins-row link and the scoped admin notice. Hidden outside the sale.
-			new SureContact\Admin\Promo_Admin();
 		}
 	}
 

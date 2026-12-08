@@ -2,9 +2,9 @@
 Contributors: brainstormforce
 Tags: crm, email marketing, newsletter, ecommerce, email automation
 Requires at least: 5.8
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.6.0
+Stable tag: 1.6.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -228,6 +228,11 @@ You can report the issue through our [Bug Bounty Program](https://brainstormforc
 4. App Email Templates
 
 == Changelog ==
+
+= 1.6.1 - 8th December 2026 =
+* Improvement: Added compatibility with WordPress 7.2.
+* Improvement: Updated bundled JavaScript dependencies to address security advisories.
+* Fix: SureForms fields with underscores in their names (such as utm_source) are now synced instead of being dropped.
 
 = 1.6.0 - 19th November 2026 =
 * New: Redesigned dashboard with your account numbers, audience growth, last campaign, running automations, plan usage and newest contacts.

@@ -388,9 +388,11 @@ class SureForms_Integration extends Base_Integration {
 		$data = isset( $submission_data['data'] ) && is_array( $submission_data['data'] ) ? $submission_data['data'] : $submission_data;
 
 		// Try multiple key variations to find value.
+		// SureForms turns underscores into spaces in submitted keys, so try that before the hyphen variant.
 		$keys_to_try = array(
 			$field_key,
 			strpos( $field_key, 'srfm-' ) === 0 ? substr( $field_key, 5 ) : 'srfm-' . $field_key,
+			str_replace( '_', ' ', $field_key ),
 			str_replace( '_', '-', $field_key ),
 			str_replace( '-', '_', $field_key ),
 		);
@@ -406,7 +408,10 @@ class SureForms_Integration extends Base_Integration {
 			}
 		}
 
-		$field_type = $actual_key ? $this->get_field_type( $actual_key ) : $this->get_field_type( $field_key );
+		$field_type = $actual_key ? $this->get_field_type( $actual_key ) : null;
+		if ( null === $field_type ) {
+			$field_type = $this->get_field_type( $field_key );
+		}
 
 		// Handle missing or empty values with defaults.
 		if ( $value === null || $value === '' ) {
