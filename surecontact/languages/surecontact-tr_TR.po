@@ -14,20 +14,10 @@ msgstr ""
 "X-Domain: surecontact\n"
 "X-Generator: WP-CLI 2.12.0\n"
 
-#. Plugin Name of the plugin
-#: surecontact.php
-msgid "SureContact – Newsletters, Email Marketing, Automation, Revenue Tracking & CRM"
-msgstr "SureContact – Bültenler, E-posta Pazarlama, Otomasyon, Gelir Takibi & CRM"
-
 #. Plugin URI of the plugin
 #: surecontact.php
 msgid "https://surecontact.com"
 msgstr "https://surecontact.com"
-
-#. Description of the plugin
-#: surecontact.php
-msgid "Send newsletters, set up email automations, manage contacts and track ecommerce revenue in a CRM for WordPress."
-msgstr "Bülten gönderin, e-posta otomasyonları kurun, kişilerle yönetin ve WordPress'te bir CRM'de ecommerce gelirini takip edin."
 
 #. Author of the plugin
 #: surecontact.php
@@ -193,7 +183,7 @@ msgstr "CRM'den %1$s ve %2$s senkronize edildi."
 
 #: includes/abilities/fields/class-create-contact-field.php:41
 msgid "Create Custom Contact Field"
-msgstr "Özel İletişim Alanı Oluştur"
+msgstr "Özel Kişi Alanı Oluştur"
 
 #: includes/abilities/fields/class-create-contact-field.php:118
 msgid "name, label, and field_type are all required."
@@ -213,7 +203,7 @@ msgstr "Özel alan \"%s\" başarıyla oluşturuldu."
 
 #: includes/abilities/fields/class-get-contact-field.php:40
 msgid "Get Contact Fields"
-msgstr "İletişim Alanlarını Al"
+msgstr "Kişi Alanlarını Al"
 
 #. translators: 1: number of primary fields, 2: number of custom fields
 #: includes/abilities/fields/class-get-contact-field.php:111
@@ -454,7 +444,7 @@ msgstr "SureContact bağlı."
 
 #: includes/admin/class-admin-menu.php:81
 #: includes/admin/class-admin-menu.php:82
-#: src/components/NavMenu.jsx:21
+#: src/components/NavMenu.jsx:24
 msgid "Dashboard"
 msgstr "Gösterge Paneli"
 
@@ -525,7 +515,7 @@ msgstr "Geçersiz senkronizasyon türü"
 
 #: includes/api-wp/class-bulk-sync-api.php:242
 msgid "Email field mapping is required before syncing. Please configure it in Contact Fields settings."
-msgstr "Senkronizasyondan önce e-posta alanı eşlemesi gereklidir. Lütfen İletişim Alanları ayarlarında yapılandırın."
+msgstr "Senkronizasyondan önce e-posta alanı eşlemesi gereklidir. Lütfen Kişi Alanları ayarlarında yapılandırın."
 
 #: includes/api-wp/class-bulk-sync-api.php:255
 msgid "Failed to start sync"
@@ -782,48 +772,48 @@ msgstr "Sıra öğesi silindi."
 msgid "%d queue items deleted."
 msgstr "%d sıra öğesi silindi."
 
-#: includes/api-wp/class-rest-controller.php:173
+#: includes/api-wp/class-rest-controller.php:174
 msgid "Authorization header is required."
 msgstr "Yetkilendirme başlığı gereklidir."
 
-#: includes/api-wp/class-rest-controller.php:182
+#: includes/api-wp/class-rest-controller.php:183
 msgid "Invalid authorization header format. Expected: Bearer {token}"
 msgstr "Geçersiz yetkilendirme başlığı formatı. Beklenen: Bearer {token}"
 
-#: includes/api-wp/class-rest-controller.php:196
+#: includes/api-wp/class-rest-controller.php:197
 msgid "No active connection found."
 msgstr "Aktif bağlantı bulunamadı."
 
-#: includes/api-wp/class-rest-controller.php:205
+#: includes/api-wp/class-rest-controller.php:206
 msgid "Invalid bearer token."
 msgstr "Geçersiz bearer token."
 
-#: includes/api-wp/class-rest-controller.php:246
+#: includes/api-wp/class-rest-controller.php:247
 msgid "Name must be between 1 and 60 characters."
 msgstr "İsim 1 ile 60 karakter arasında olmalıdır."
 
-#: includes/api-wp/class-rest-controller.php:266
+#: includes/api-wp/class-rest-controller.php:267
 #: includes/class-auth-manager.php:367
 msgid "A valid email address is required."
 msgstr "Geçerli bir email adresi gereklidir."
 
-#: includes/api-wp/class-rest-controller.php:293
+#: includes/api-wp/class-rest-controller.php:294
 msgid "This site is already connected to SureContact."
 msgstr "Bu site zaten SureContact ile bağlı."
 
-#: includes/api-wp/class-rest-controller.php:311
+#: includes/api-wp/class-rest-controller.php:312
 msgid "Account created and connected to SureContact."
 msgstr "Hesap oluşturuldu ve SureContact ile bağlandı."
 
-#: includes/api-wp/class-rest-controller.php:329
+#: includes/api-wp/class-rest-controller.php:330
 msgid "Successfully disconnected from SureContact."
 msgstr "SureContact'tan başarıyla bağlantı kesildi."
 
-#: includes/api-wp/class-rest-controller.php:354
+#: includes/api-wp/class-rest-controller.php:355
 msgid "Workspace UUID does not match."
 msgstr "Çalışma alanı UUID'si eşleşmiyor."
 
-#: includes/api-wp/class-rest-controller.php:364
+#: includes/api-wp/class-rest-controller.php:365
 msgid "Connection successfully disconnected by SaaS platform."
 msgstr "Bağlantı, SaaS platformu tarafından başarıyla kesildi."
 
@@ -837,19 +827,19 @@ msgstr "Ayarlar başarıyla güncellendi."
 
 #: includes/api-wp/class-settings-api.php:262
 msgid "Auto-Create Contacts on Registration"
-msgstr "Kayıt sırasında İletişimleri Otomatik Oluştur"
+msgstr "Kayıt sırasında Kişileri Otomatik Oluştur"
 
 #: includes/api-wp/class-settings-api.php:263
 msgid "Automatically create a contact in SureContact when a new user registers on your WordPress site."
-msgstr "Yeni bir kullanıcı WordPress sitenizde kayıt olduğunda SureContact'ta otomatik olarak iletişim oluşturun."
+msgstr "Yeni bir kullanıcı WordPress sitenizde kayıt olduğunda SureContact'ta otomatik olarak bir kişi oluşturun."
 
 #: includes/api-wp/class-settings-api.php:268
 msgid "Auto-Sync Contact Updates"
-msgstr "İletişim Güncellemelerini Otomatik Senkronize Et"
+msgstr "Kişi Güncellemelerini Otomatik Senkronize Et"
 
 #: includes/api-wp/class-settings-api.php:269
 msgid "Automatically sync all contact changes to SureContact, including profile updates, custom field changes, role changes, and login activity."
-msgstr "Profil güncellemeleri, özel alan değişiklikleri, rol değişiklikleri ve oturum açma etkinliği dahil tüm iletişim değişikliklerini SureContact'a otomatik olarak senkronize edin."
+msgstr "Profil güncellemeleri, özel alan değişiklikleri, rol değişiklikleri ve oturum açma etkinliği dahil tüm kişi değişikliklerini SureContact'a otomatik olarak senkronize edin."
 
 #: includes/api-wp/class-settings-api.php:274
 msgid "Sync User Roles as Lists"
@@ -857,7 +847,7 @@ msgstr "Kullanıcı Rollerini Liste Olarak Senkronize Et"
 
 #: includes/api-wp/class-settings-api.php:275
 msgid "Automatically create lists based on WordPress user roles and assign contacts to them. A list will be created for each role if it doesn't exist."
-msgstr "WordPress kullanıcı rollerine dayalı olarak otomatik olarak listeler oluşturun ve bunlara iletişimleri atayın. Eğer yoksa her rol için bir liste oluşturulacaktır."
+msgstr "WordPress kullanıcı rollerine dayalı olarak otomatik olarak listeler oluşturun ve bunlara kişileri atayın. Eğer yoksa her rol için bir liste oluşturulacaktır."
 
 #: includes/api-wp/class-settings-api.php:280
 msgid "Sync User Roles as Tags"
@@ -865,7 +855,7 @@ msgstr "Kullanıcı Rollerini Etiket Olarak Senkronize Et"
 
 #: includes/api-wp/class-settings-api.php:281
 msgid "Automatically create tags based on WordPress user roles and apply them to contacts. A tag will be created for each role if it doesn't exist."
-msgstr "WordPress kullanıcı rollerine dayalı olarak otomatik olarak etiketler oluşturun ve bunları iletişimlere uygulayın. Eğer yoksa her rol için bir etiket oluşturulacaktır."
+msgstr "WordPress kullanıcı rollerine dayalı olarak otomatik olarak etiketler oluşturun ve bunları kişilere uygulayın. Eğer yoksa her rol için bir etiket oluşturulacaktır."
 
 #: includes/api-wp/class-settings-api.php:286
 msgid "Assign Lists"
@@ -873,7 +863,7 @@ msgstr "Listeleri Ata"
 
 #: includes/api-wp/class-settings-api.php:287
 msgid "Select lists to automatically apply to new users who register an account in WordPress. These contacts will be added to the selected lists in SureContact."
-msgstr "WordPress'te bir hesap kayıt eden yeni kullanıcılara otomatik olarak uygulanacak listeleri seçin. Bu iletişimler seçilen listelere SureContact'ta eklenecektir."
+msgstr "WordPress'te bir hesap kayıt eden yeni kullanıcılara otomatik olarak uygulanacak listeleri seçin. Bu kişiler seçilen listelere SureContact'ta eklenecektir."
 
 #: includes/api-wp/class-settings-api.php:292
 msgid "Assign Tags"
@@ -934,21 +924,21 @@ msgstr "Bir şirketi silmek için şirket UUID'si gereklidir."
 #: includes/api/class-company-api.php:172
 #: includes/api/class-company-api.php:330
 msgid "Company and contact UUIDs are required."
-msgstr "Şirket ve iletişim UUID'leri gereklidir."
+msgstr "Şirket ve kişi UUID'leri gereklidir."
 
 #: includes/api/class-company-api.php:233
 msgid "Company UUID and contact UUIDs are required."
-msgstr "Şirket UUID'si ve iletişim UUID'leri gereklidir."
+msgstr "Şirket UUID'si ve kişi UUID'leri gereklidir."
 
 #. translators: %d: maximum count
 #: includes/api/class-company-api.php:241
 #, php-format
 msgid "Bulk attach accepts at most %d contact UUIDs per call."
-msgstr "Toplu ilişkilendirme en fazla %d iletişim UUID'si alır."
+msgstr "Toplu ilişkilendirme en fazla %d kişi UUID'si alır."
 
 #: includes/api/class-company-api.php:284
 msgid "Contact UUID and company UUIDs are required."
-msgstr "İletişim UUID'si ve şirket UUID'leri gereklidir."
+msgstr "Kişi UUID'si ve şirket UUID'leri gereklidir."
 
 #. translators: %d: maximum count
 #: includes/api/class-company-api.php:292
@@ -981,7 +971,7 @@ msgstr "Not UUID'si gereklidir."
 #: includes/api/class-contact-api.php:75
 #: includes/api/class-contact-api.php:82
 msgid "Email address is required to create a contact."
-msgstr "Bir iletişim oluşturmak için e-posta adresi gereklidir."
+msgstr "Bir kişi oluşturmak için e-posta adresi gereklidir."
 
 #: includes/api/class-contact-api.php:90
 msgid "List UUIDs must be an array."
@@ -997,11 +987,11 @@ msgstr "Geçerli e-posta adresi gereklidir."
 
 #: includes/api/class-contact-api.php:165
 msgid "No contact found with this email address."
-msgstr "Bu e-posta adresiyle hiçbir iletişim bulunamadı."
+msgstr "Bu e-posta adresiyle hiçbir kişi bulunamadı."
 
 #: includes/api/class-contact-api.php:184
 msgid "Contacts must be a non-empty array."
-msgstr "İletişimler boş bir dizi olmamalıdır."
+msgstr "Kişiler boş bir dizi olmamalıdır."
 
 #: includes/api/class-contact-api.php:229
 msgid "Batch UUID is required."
@@ -1012,7 +1002,7 @@ msgstr "Toplu UUID gereklidir."
 #: includes/api/class-contact-api.php:367
 #: includes/api/class-contact-api.php:411
 msgid "Contact UUID is required."
-msgstr "İletişim UUID'si gereklidir."
+msgstr "Kişi UUID'si gereklidir."
 
 #: includes/api/class-contact-api.php:286
 #: includes/api/class-contact-api.php:374
@@ -1038,7 +1028,7 @@ msgstr "Eski ve yeni e-posta adresleri aynıdır."
 
 #: includes/api/class-ecommerce-api.php:85
 msgid "Contact email is required to track a purchase."
-msgstr "Bir satın alma işlemini takip etmek için iletişim e-posta adresi gereklidir."
+msgstr "Bir satın alma işlemini takip etmek için kişi e-posta adresi gereklidir."
 
 #: includes/api/class-ecommerce-api.php:92
 #: includes/api/class-ecommerce-api.php:172
@@ -1177,25 +1167,25 @@ msgid "%s ago"
 msgstr "%s önce"
 
 #. translators: %1$s: provided slug, %2$s: comma-separated valid slugs
-#: includes/class-integrations-loader.php:834
+#: includes/class-integrations-loader.php:843
 #, php-format
 msgid "Integration not found: \"%1$s\". Available integrations: %2$s"
 msgstr "Entegrasyon bulunamadı: \"%1$s\". Mevcut entegrasyonlar: %2$s"
 
 #. translators: %1$s: provided item type, %2$s: comma-separated valid types
-#: includes/class-integrations-loader.php:859
+#: includes/class-integrations-loader.php:868
 #, php-format
 msgid "Invalid item type \"%1$s\". Valid types: %2$s"
 msgstr "Geçersiz nesne türü \"%1$s\". Geçerli türler: %2$s"
 
 #. translators: %1$s: provided item ID, %2$s: item type
-#: includes/class-integrations-loader.php:879
+#: includes/class-integrations-loader.php:888
 #, php-format
 msgid "Item ID \"%1$s\" not found for item type \"%2$s\"."
 msgstr "Nesne kimliği \"%1$s\" nesne türü \"%2$s\" için bulunamadı."
 
 #. translators: %1$s: provided event, %2$s: item type, %3$s: comma-separated valid events
-#: includes/class-integrations-loader.php:899
+#: includes/class-integrations-loader.php:908
 #, php-format
 msgid "Invalid event \"%1$s\" for item type \"%2$s\". Valid events: %3$s"
 msgstr "Nesne türü \"%2$s\" için geçersiz olay \"%1$s\". Geçerli olaylar: %3$s"
@@ -1208,7 +1198,7 @@ msgstr "%1$s — %2$s"
 
 #: includes/class-operation-labels.php:105
 msgid "Create Contact"
-msgstr "İletişim Oluştur"
+msgstr "Kişi Oluştur"
 
 #: includes/class-operation-labels.php:106
 msgid "Bulk Sync Contacts"
@@ -1250,70 +1240,70 @@ msgstr "Satın Alımı İade Et"
 msgid "Sync Custom Field"
 msgstr "Özel Alanı Senkronize Et"
 
-#: includes/class-queue-manager.php:142
+#: includes/class-queue-manager.php:177
 msgid "This log entry is not an API request and cannot be retried."
 msgstr "Bu günlük girişi bir API isteği değildir ve tekrar denenemez."
 
-#: includes/class-queue-manager.php:146
+#: includes/class-queue-manager.php:181
 msgid "Retry failed. Check the log entry for details."
 msgstr "Başarısız tekrar. Detaylar için günlük girişini kontrol edin."
 
-#: includes/class-saas-client.php:247
-#: includes/class-saas-client.php:310
-#: includes/class-saas-client.php:374
-#: includes/class-saas-client.php:491
+#: includes/class-saas-client.php:301
+#: includes/class-saas-client.php:367
+#: includes/class-saas-client.php:431
+#: includes/class-saas-client.php:548
 msgid "Invalid JSON response from API"
 msgstr "API'den geçersiz JSON yanıtı"
 
 #. translators: %s: exception message
-#: includes/class-saas-client.php:255
-#: includes/class-saas-client.php:318
-#: includes/class-saas-client.php:382
-#: includes/class-saas-client.php:435
-#: includes/class-saas-client.php:499
+#: includes/class-saas-client.php:309
+#: includes/class-saas-client.php:375
+#: includes/class-saas-client.php:439
+#: includes/class-saas-client.php:492
+#: includes/class-saas-client.php:556
 #, php-format
 msgid "Exception during API request: %s"
 msgstr "API isteği sırasında istisna: %s"
 
 #. translators: %d: HTTP status code
-#: includes/class-saas-client.php:556
+#: includes/class-saas-client.php:613
 #, php-format
 msgid "Request failed (error %d). Please try again."
 msgstr "İstek başarısız oldu (hata %d). Lütfen tekrar deneyin."
 
-#: includes/integrations/class-base-integration.php:1164
+#: includes/integrations/class-base-integration.php:1227
 #: includes/integrations/class-fluentcrm-integration.php:338
 msgid "Add to Lists"
 msgstr "Listelere Ekle"
 
-#: includes/integrations/class-base-integration.php:1165
+#: includes/integrations/class-base-integration.php:1228
 msgid "Select lists to add contacts to"
-msgstr "İletişim eklemek için listeleri seçin"
+msgstr "Kişileri eklemek için listeleri seçin"
 
-#: includes/integrations/class-base-integration.php:1170
+#: includes/integrations/class-base-integration.php:1233
 #: includes/integrations/class-fluentcrm-integration.php:344
 msgid "Add Tags"
 msgstr "Etiketler Ekle"
 
-#: includes/integrations/class-base-integration.php:1171
+#: includes/integrations/class-base-integration.php:1234
 msgid "Select tags to add to contacts"
-msgstr "İletişimlere eklemek için etiketleri seçin"
+msgstr "Kişilere eklemek için etiketleri seçin"
 
-#: includes/integrations/class-base-integration.php:1176
+#: includes/integrations/class-base-integration.php:1239
 msgid "Remove from Lists"
 msgstr "Listelerden Kaldır"
 
-#: includes/integrations/class-base-integration.php:1177
+#: includes/integrations/class-base-integration.php:1240
 msgid "Select lists to remove contacts from"
-msgstr "İletişimleri kaldırmak için listeleri seçin"
+msgstr "Kişileri kaldırmak için listeleri seçin"
 
-#: includes/integrations/class-base-integration.php:1182
+#: includes/integrations/class-base-integration.php:1245
 msgid "Remove Tags"
 msgstr "Etiketleri Kaldır"
 
-#: includes/integrations/class-base-integration.php:1183
+#: includes/integrations/class-base-integration.php:1246
 msgid "Select tags to remove from contacts"
-msgstr "İletişimlerden kaldırılacak etiketleri seçin"
+msgstr "Kişilerden kaldırılacak etiketleri seçin"
 
 #: includes/integrations/class-cartflows-integration.php:43
 msgid "Sync CartFlows step completions, track upsell/downsell conversions, and order bump additions."
@@ -1472,47 +1462,51 @@ msgstr "Başlıksız"
 
 #: includes/integrations/class-contact-form-7-integration.php:57
 msgid "Sync Contact Form 7 submissions with per-form field mapping"
-msgstr "İletişim Formu 7 gönderimlerini form bazında alan haritalaması ile senkronize et"
+msgstr "Contact Form 7 gönderimlerini form bazında alan haritalaması ile senkronize et"
 
 #: includes/integrations/class-contact-form-7-integration.php:87
 #: includes/integrations/class-elementor-forms-integration.php:277
-#: includes/integrations/class-fluent-forms-integration.php:66
+#: includes/integrations/class-fluent-forms-integration.php:86
 #: includes/integrations/class-gravity-forms-integration.php:130
 #: includes/integrations/class-jetformbuilder-integration.php:90
-#: includes/integrations/class-sureforms-integration.php:85
+#: includes/integrations/class-sureforms-integration.php:94
 #: includes/integrations/class-wpforms-integration.php:80
+#: includes/integrations/class-wsforms-integration.php:106
 msgid "Form"
 msgstr "Form"
 
 #: includes/integrations/class-contact-form-7-integration.php:106
 #: includes/integrations/class-convert-pro-integration.php:138
 #: includes/integrations/class-elementor-forms-integration.php:296
-#: includes/integrations/class-fluent-forms-integration.php:85
+#: includes/integrations/class-fluent-forms-integration.php:105
 #: includes/integrations/class-gravity-forms-integration.php:149
 #: includes/integrations/class-jetformbuilder-integration.php:109
-#: includes/integrations/class-sureforms-integration.php:104
+#: includes/integrations/class-sureforms-integration.php:113
 #: includes/integrations/class-wpforms-integration.php:99
+#: includes/integrations/class-wsforms-integration.php:125
 msgid "Submission"
 msgstr "Gönderim"
 
 #: includes/integrations/class-contact-form-7-integration.php:132
 #: includes/integrations/class-convert-pro-integration.php:159
 #: includes/integrations/class-elementor-forms-integration.php:319
-#: includes/integrations/class-fluent-forms-integration.php:109
+#: includes/integrations/class-fluent-forms-integration.php:129
 #: includes/integrations/class-gravity-forms-integration.php:175
 #: includes/integrations/class-jetformbuilder-integration.php:131
-#: includes/integrations/class-sureforms-integration.php:130
+#: includes/integrations/class-sureforms-integration.php:139
 #: includes/integrations/class-wpforms-integration.php:125
+#: includes/integrations/class-wsforms-integration.php:151
 msgid "Field Mapping"
 msgstr "Alan Haritalaması"
 
 #: includes/integrations/class-contact-form-7-integration.php:133
 #: includes/integrations/class-elementor-forms-integration.php:320
-#: includes/integrations/class-fluent-forms-integration.php:110
+#: includes/integrations/class-fluent-forms-integration.php:130
 #: includes/integrations/class-gravity-forms-integration.php:176
 #: includes/integrations/class-jetformbuilder-integration.php:132
-#: includes/integrations/class-sureforms-integration.php:131
+#: includes/integrations/class-sureforms-integration.php:140
 #: includes/integrations/class-wpforms-integration.php:126
+#: includes/integrations/class-wsforms-integration.php:152
 msgid "Map form fields to CRM fields. At minimum, you should map the email field."
 msgstr "Form alanlarını CRM alanlarına eşleyin. En azından e-posta alanını eşlemeniz gerekir."
 
@@ -1534,7 +1528,7 @@ msgstr "Easy Digital Downloads müşteri iletişim bilgilerini senkronize et ve 
 
 #: includes/integrations/class-edd-integration.php:90
 #: includes/integrations/class-latepoint-integration.php:265
-#: includes/integrations/class-surecart-integration.php:317
+#: includes/integrations/class-surecart-integration.php:305
 #: includes/integrations/class-woocommerce-integration.php:271
 msgid "Track Order Data"
 msgstr "Sipariş Verilerini Takip Et"
@@ -1545,7 +1539,7 @@ msgstr "Gelir takibi ve analiz için SureContact'a ayrıntılı sipariş bilgile
 
 #: includes/integrations/class-edd-integration.php:97
 #: includes/integrations/class-latepoint-integration.php:286
-#: includes/integrations/class-surecart-integration.php:324
+#: includes/integrations/class-surecart-integration.php:312
 #: includes/integrations/class-woocommerce-integration.php:278
 msgid "Track Refunds"
 msgstr "İade Takip Et"
@@ -1561,7 +1555,7 @@ msgstr "Misafir Müşterileri Senkronize Et"
 
 #: includes/integrations/class-edd-integration.php:106
 msgid "Create contacts in SureContact for guest checkout customers (customers without WordPress accounts)"
-msgstr "Misafir ödeme müşterileri için SureContact'ta iletişim oluştur (WordPress hesabı olmayan müşteriler)"
+msgstr "Misafir ödeme müşterileri için SureContact'ta kişi oluştur (WordPress hesabı olmayan müşteriler)"
 
 #: includes/integrations/class-edd-integration.php:116
 #: includes/integrations/class-woocommerce-integration.php:330
@@ -1571,7 +1565,7 @@ msgstr "Terkedilen Sepet Takibini Etkinleştir"
 #: includes/integrations/class-edd-integration.php:117
 #: includes/integrations/class-woocommerce-integration.php:331
 msgid "Track abandoned carts and apply lists/tags to contacts who abandon their carts"
-msgstr "Terkedilen sepetleri takip et ve sepetlerini terk eden iletişimlere liste/tag uygula"
+msgstr "Terkedilen sepetleri takip et ve sepetlerini terk eden kişilere liste/etiket uygula"
 
 #: includes/integrations/class-edd-integration.php:123
 #: includes/integrations/class-woocommerce-integration.php:337
@@ -1591,7 +1585,7 @@ msgstr "Terkedilmiş Sepet Listeleri"
 #: includes/integrations/class-edd-integration.php:133
 #: includes/integrations/class-woocommerce-integration.php:347
 msgid "Add contacts to these lists when their cart is abandoned"
-msgstr "Sepeti terk edildiğinde bu listelere iletişim bilgilerini ekle"
+msgstr "Sepeti terk edildiğinde kişileri bu listelere ekle"
 
 #: includes/integrations/class-edd-integration.php:139
 #: includes/integrations/class-woocommerce-integration.php:353
@@ -1601,7 +1595,7 @@ msgstr "Terkedilmiş Sepet Etiketleri"
 #: includes/integrations/class-edd-integration.php:140
 #: includes/integrations/class-woocommerce-integration.php:354
 msgid "Apply these tags to contacts when their cart is abandoned"
-msgstr "Sepeti terk edildiğinde bu etiketleri iletişim bilgilerine uygula"
+msgstr "Sepeti terk edildiğinde bu etiketleri kişilere uygula"
 
 #: includes/integrations/class-edd-integration.php:146
 #: includes/integrations/class-woocommerce-integration.php:360
@@ -1623,7 +1617,7 @@ msgstr "\"%s\" Durumu için Listeler"
 #: includes/integrations/class-edd-integration.php:161
 #, php-format
 msgid "Additional lists to add contacts to when payment status is %s (combined with default lists above)"
-msgstr "Ödeme durumu %s olduğunda iletişim bilgilerini eklemek için ek listeler (yukarıdaki varsayılan listelerle birleştirilmiş)"
+msgstr "Ödeme durumu %s olduğunda kişileri eklemek için ek listeler (yukarıdaki varsayılan listelerle birleştirilmiş)"
 
 #: includes/integrations/class-edd-integration.php:181
 msgid "Download"
@@ -1634,13 +1628,13 @@ msgid "Discount Code"
 msgstr "İndirim Kodu"
 
 #: includes/integrations/class-edd-integration.php:204
-#: includes/integrations/class-surecart-integration.php:375
+#: includes/integrations/class-surecart-integration.php:363
 #: includes/integrations/class-woocommerce-integration.php:428
 msgid "Purchase"
 msgstr "Satın Al"
 
 #: includes/integrations/class-edd-integration.php:208
-#: includes/integrations/class-surecart-integration.php:383
+#: includes/integrations/class-surecart-integration.php:371
 #: includes/integrations/class-woocommerce-integration.php:432
 msgid "Refund"
 msgstr "İade"
@@ -1694,14 +1688,14 @@ msgstr "İş durumu alınamadı"
 
 #: includes/integrations/class-edd-order-sync.php:487
 #: includes/integrations/class-latepoint-integration.php:704
-#: includes/integrations/class-surecart-integration.php:1479
+#: includes/integrations/class-surecart-integration.php:1684
 #: includes/integrations/class-surecart-order-sync.php:528
 #: includes/integrations/class-woocommerce-order-sync.php:481
 msgid "Order cancelled"
 msgstr "Sipariş iptal edildi"
 
 #: includes/integrations/class-edd-order-sync.php:557
-#: includes/integrations/class-surecart-integration.php:1315
+#: includes/integrations/class-surecart-integration.php:1520
 #: includes/integrations/class-surecart-order-sync.php:598
 #: includes/integrations/class-woocommerce-order-sync.php:539
 msgid "Order refunded"
@@ -1711,7 +1705,7 @@ msgstr "Sipariş iade edildi"
 msgid "Sync Elementor Forms submissions with per-form field mapping"
 msgstr "Elementor Formu gönderimlerini form başına alan eşleştirmesi ile senkronize et"
 
-#: includes/integrations/class-fluent-forms-integration.php:39
+#: includes/integrations/class-fluent-forms-integration.php:59
 msgid "Sync Fluent Forms submissions with per-form field mapping"
 msgstr "Fluent Forms gönderimlerini form başına alan eşleştirmesi ile senkronize et"
 
@@ -1721,7 +1715,7 @@ msgstr "Şirketler"
 
 #: includes/integrations/class-fluentcrm-company-sync.php:120
 msgid "Synchronize all FluentCRM companies (and their contact links) to SureContact."
-msgstr "Tüm FluentCRM şirketlerini (ve onların iletişim bağlantılarını) SureContact ile senkronize et."
+msgstr "Tüm FluentCRM şirketlerini (ve onların kişi bağlantılarını) SureContact ile senkronize et."
 
 #: includes/integrations/class-fluentcrm-company-sync.php:137
 msgid "FluentCRM Company module is not available."
@@ -1740,12 +1734,13 @@ msgid "Failed to retrieve job status."
 msgstr "İş durumu alınamadı."
 
 #: includes/integrations/class-fluentcrm-contact-sync.php:88
+#: src/screens/dashboard/components/PlanUsageCard.jsx:61
 msgid "Contacts"
-msgstr "İletişimler"
+msgstr "Kişiler"
 
 #: includes/integrations/class-fluentcrm-contact-sync.php:89
 msgid "Synchronize all subscribed FluentCRM contacts to SureContact"
-msgstr "Tüm abone FluentCRM iletişimlerini SureContact ile senkronize et"
+msgstr "Tüm abone FluentCRM kişilerini SureContact ile senkronize et"
 
 #: includes/integrations/class-fluentcrm-contact-sync.php:133
 msgid "No subscribers to sync"
@@ -1770,7 +1765,7 @@ msgstr "Senkronizasyon başlatılamadı: %s"
 #: includes/integrations/class-fluentcrm-contact-sync.php:386
 #: includes/integrations/class-fluentcrm-contact-sync.php:419
 msgid "No valid contacts to sync"
-msgstr "Senkronize edilecek geçerli iletişim yok"
+msgstr "Senkronize edilecek geçerli kişi yok"
 
 #: includes/integrations/class-fluentcrm-contact-sync.php:396
 #: includes/integrations/class-woocommerce-customer-sync.php:326
@@ -1788,7 +1783,7 @@ msgstr "Abone bulunamadı"
 
 #: includes/integrations/class-fluentcrm-integration.php:79
 msgid "Sync FluentCRM contacts with bulk import support for large datasets"
-msgstr "Büyük veri kümleri için toplu içe aktarma desteği ile FluentCRM iletişimlerini senkronize et"
+msgstr "Büyük veri kümeleri için toplu içe aktarma desteği ile FluentCRM kişilerini senkronize et"
 
 #: includes/integrations/class-fluentcrm-integration.php:176
 msgid "FluentCRM"
@@ -1805,37 +1800,37 @@ msgstr "E-posta"
 
 #: includes/integrations/class-fluentcrm-integration.php:215
 #: includes/integrations/class-latepoint-integration.php:125
-#: includes/integrations/class-surecart-integration.php:140
+#: includes/integrations/class-surecart-integration.php:128
 msgid "Phone"
 msgstr "Telefon"
 
 #: includes/integrations/class-fluentcrm-integration.php:219
-#: includes/integrations/class-surecart-integration.php:116
+#: includes/integrations/class-surecart-integration.php:104
 msgid "Address Line 1"
 msgstr "Adres Satırı 1"
 
 #: includes/integrations/class-fluentcrm-integration.php:223
-#: includes/integrations/class-surecart-integration.php:120
+#: includes/integrations/class-surecart-integration.php:108
 msgid "Address Line 2"
 msgstr "Adres Satırı 2"
 
 #: includes/integrations/class-fluentcrm-integration.php:227
-#: includes/integrations/class-surecart-integration.php:124
+#: includes/integrations/class-surecart-integration.php:112
 msgid "City"
 msgstr "Şehir"
 
 #: includes/integrations/class-fluentcrm-integration.php:231
-#: includes/integrations/class-surecart-integration.php:128
+#: includes/integrations/class-surecart-integration.php:116
 msgid "State"
 msgstr "Eyalet"
 
 #: includes/integrations/class-fluentcrm-integration.php:235
-#: includes/integrations/class-surecart-integration.php:136
+#: includes/integrations/class-surecart-integration.php:124
 msgid "Postal Code"
 msgstr "Posta Kodu"
 
 #: includes/integrations/class-fluentcrm-integration.php:239
-#: includes/integrations/class-surecart-integration.php:132
+#: includes/integrations/class-surecart-integration.php:120
 msgid "Country"
 msgstr "Ülke"
 
@@ -1845,11 +1840,11 @@ msgstr "Doğum Tarihi"
 
 #: includes/integrations/class-fluentcrm-integration.php:251
 msgid "Contact Status"
-msgstr "İletişim Durumu"
+msgstr "Kişi Durumu"
 
 #: includes/integrations/class-fluentcrm-integration.php:255
 msgid "Contact Type"
-msgstr "İletişim Türü"
+msgstr "Kişi Türü"
 
 #: includes/integrations/class-fluentcrm-integration.php:259
 msgid "Source"
@@ -1865,7 +1860,7 @@ msgstr "Toplam Puan"
 
 #: includes/integrations/class-fluentcrm-integration.php:271
 msgid "Contact Created Date"
-msgstr "İletişim Oluşturma Tarihi"
+msgstr "Kişi Oluşturma Tarihi"
 
 #: includes/integrations/class-fluentcrm-integration.php:275
 msgid "Last Activity Date"
@@ -1873,7 +1868,7 @@ msgstr "Son Aktivite Tarihi"
 
 #: includes/integrations/class-fluentcrm-integration.php:279
 msgid "Contact Updated Date"
-msgstr "İletişim Güncelleme Tarihi"
+msgstr "Kişi Güncelleme Tarihi"
 
 #: includes/integrations/class-fluentcrm-integration.php:308
 msgid "Enable Real-time Sync"
@@ -1947,7 +1942,7 @@ msgstr "Hayır"
 
 #: includes/integrations/class-gravity-forms-integration.php:721
 msgid "Contact ID:"
-msgstr "İletişim ID:"
+msgstr "Kişi ID:"
 
 #: includes/integrations/class-gravity-forms-integration.php:738
 msgid "Process SureContact actions again"
@@ -2030,7 +2025,7 @@ msgid "Send payment transaction information to SureContact"
 msgstr "Ödeme işlem bilgilerini SureContact'a gönder"
 
 #: includes/integrations/class-latepoint-integration.php:279
-#: includes/integrations/class-surecart-integration.php:331
+#: includes/integrations/class-surecart-integration.php:319
 #: includes/integrations/class-woocommerce-integration.php:285
 msgid "Track Cancellations"
 msgstr "Iptalleri Takip Et"
@@ -2052,7 +2047,7 @@ msgid "Location"
 msgstr "Konum"
 
 #: includes/integrations/class-latepoint-integration.php:315
-#: includes/integrations/class-surecart-integration.php:356
+#: includes/integrations/class-surecart-integration.php:344
 #: includes/integrations/class-woocommerce-integration.php:408
 msgid "Coupon"
 msgstr "Kupon"
@@ -2082,7 +2077,7 @@ msgid "Booking No Show"
 msgstr "Rezervasyon Gösterim Yok"
 
 #: includes/integrations/class-latepoint-integration.php:366
-#: includes/integrations/class-surecart-integration.php:391
+#: includes/integrations/class-surecart-integration.php:379
 #: includes/integrations/class-woocommerce-integration.php:444
 msgid "Applied"
 msgstr "Uygulanan"
@@ -2126,8 +2121,8 @@ msgstr "Başlıksız Lokasyon"
 
 #: includes/integrations/class-latepoint-integration.php:1610
 #: includes/integrations/class-latepoint-integration.php:1664
-#: includes/integrations/class-surecart-integration.php:2211
-#: includes/integrations/class-surecart-integration.php:2263
+#: includes/integrations/class-surecart-integration.php:2434
+#: includes/integrations/class-surecart-integration.php:2486
 #: includes/integrations/class-woocommerce-integration.php:2063
 #: includes/integrations/class-woocommerce-integration.php:2109
 msgid "All Coupons"
@@ -2182,38 +2177,38 @@ msgstr "Tüm Videolar"
 msgid "Untitled Video"
 msgstr "Başlıksız Video"
 
-#: includes/integrations/class-surecart-integration.php:73
+#: includes/integrations/class-surecart-integration.php:61
 msgid "Sync SureCart customer contact information and track order purchases. Note: SureCart automatically creates WordPress accounts for all customers."
 msgstr "SureCart müşteri iletişim bilgilerini senkronize edin ve sipariş alımlarını takip edin. Not: SureCart, tüm müşteriler için otomatik olarak WordPress hesapları oluşturur."
 
-#: includes/integrations/class-surecart-integration.php:97
+#: includes/integrations/class-surecart-integration.php:85
 msgid "SureCart"
 msgstr "SureCart"
 
-#: includes/integrations/class-surecart-integration.php:318
+#: includes/integrations/class-surecart-integration.php:306
 msgid "Send detailed order information including subscription renewals to SureContact for revenue tracking and analytics"
 msgstr "Gelir takibi ve analiz için SureContact'a abonelik yenilemeleri de dahil olmak üzere ayrıntılı sipariş bilgilerini gönderin"
 
-#: includes/integrations/class-surecart-integration.php:325
+#: includes/integrations/class-surecart-integration.php:313
 msgid "Send refund information to SureContact when purchases are refunded"
 msgstr "Alımlar iade edildiğinde SureContact'a iade bilgilerini gönderin"
 
-#: includes/integrations/class-surecart-integration.php:332
+#: includes/integrations/class-surecart-integration.php:320
 msgid "Send cancellation information to SureContact when orders or subscriptions are cancelled"
 msgstr "Siparişler veya abonelikler iptal edildiğinde SureContact'a iptal bilgilerini gönderin"
 
-#: includes/integrations/class-surecart-integration.php:352
+#: includes/integrations/class-surecart-integration.php:340
 #: includes/integrations/class-woocommerce-integration.php:400
 msgid "Product"
 msgstr "Ürün"
 
-#: includes/integrations/class-surecart-integration.php:379
+#: includes/integrations/class-surecart-integration.php:367
 #: includes/integrations/class-woocommerce-integration.php:436
 msgid "Cancellation"
 msgstr "İptal"
 
-#: includes/integrations/class-surecart-integration.php:2018
-#: includes/integrations/class-surecart-integration.php:2261
+#: includes/integrations/class-surecart-integration.php:2241
+#: includes/integrations/class-surecart-integration.php:2484
 #: includes/integrations/class-woocommerce-integration.php:1923
 #: includes/integrations/class-woocommerce-integration.php:2105
 msgid "All Products"
@@ -2273,7 +2268,7 @@ msgstr "Tüm Alanlar"
 msgid "All Courses"
 msgstr "Tüm Kurslar"
 
-#: includes/integrations/class-sureforms-integration.php:57
+#: includes/integrations/class-sureforms-integration.php:66
 msgid "Sync SureForms submissions with per-form field mapping"
 msgstr "SureForms başvurularını form başına alan eşleştirmesi ile senkronize et"
 
@@ -2377,7 +2372,7 @@ msgstr "Senkronize edilecek müşteri bulunamadı"
 #: includes/integrations/class-woocommerce-customer-sync.php:313
 #: includes/integrations/class-wordpress-user-sync.php:313
 msgid "No valid contacts to sync in first batch"
-msgstr "İlk partide senkronize edilecek geçerli iletişim yok"
+msgstr "İlk partide senkronize edilecek geçerli kişi yok"
 
 #: includes/integrations/class-woocommerce-integration.php:70
 msgid "Sync WooCommerce customer contact information"
@@ -2561,7 +2556,7 @@ msgstr "Sipariş Durumu: %s"
 #: includes/integrations/class-woocommerce-integration.php:374
 #, php-format
 msgid "Select lists to add contacts to when order status changes to %s."
-msgstr "%s durumuna geçtiğinde, iletişimleri eklemek için listeleri seçin."
+msgstr "%s durumuna geçtiğinde, kişileri eklemek için listeleri seçin."
 
 #: includes/integrations/class-woocommerce-integration.php:404
 msgid "Product Category"
@@ -2577,15 +2572,15 @@ msgstr "SureContact: Sipariş takip edildi."
 
 #: includes/integrations/class-woocommerce-integration.php:645
 msgid "SureContact: No actions configured, contact not synced."
-msgstr "SureContact: Hiçbir işlem yapılandırılmadı, iletişim senkronize edilmedi."
+msgstr "SureContact: Hiçbir işlem yapılandırılmadı, kişi senkronize edilmedi."
 
 #: includes/integrations/class-woocommerce-integration.php:669
 msgid "SureContact: Contact sync failed."
-msgstr "SureContact: İletişim senkronizasyonu başarısız oldu."
+msgstr "SureContact: Kişi senkronizasyonu başarısız oldu."
 
 #: includes/integrations/class-woocommerce-integration.php:682
 msgid "SureContact: Contact synced and lists/tags applied."
-msgstr "SureContact: İletişim senkronize edildi ve listeler/etiketler uygulandı."
+msgstr "SureContact: Kişi senkronize edildi ve listeler/etiketler uygulandı."
 
 #: includes/integrations/class-woocommerce-integration.php:2019
 #: includes/integrations/class-woocommerce-integration.php:2107
@@ -2646,7 +2641,7 @@ msgstr "SureContact'a form girdisi senkronize ederken hata: %s"
 #: includes/integrations/class-wpforms-integration.php:466
 #, php-format
 msgid "Entry synced to SureContact (contact UUID: %s)"
-msgstr "Girdi SureContact'a senkronize edildi (iletişim UUID'si: %s)"
+msgstr "Girdi SureContact'a senkronize edildi (kişi UUID'si: %s)"
 
 #: includes/traits/class-api-retry.php:179
 msgid "Cannot queue: missing data"
@@ -3067,10 +3062,6 @@ msgstr "Hoş geldiniz"
 msgid "Automate your workflow"
 msgstr "İş akışınızı otomatikleştirin"
 
-#: src/components/AuthPage.jsx:108
-msgid "Welcome series, abandoned carts, post-purchase follow-ups — running on autopilot."
-msgstr "Hoş geldin serisi, terkedilmiş sepetler, satın alma sonrası takipler — otomatik olarak çalışıyor."
-
 #: src/components/AuthPage.jsx:113
 msgid "Signup"
 msgstr "Kayıt ol"
@@ -3123,10 +3114,6 @@ msgstr "E-posta pazarlama ve CRM "
 msgid "built for WordPress"
 msgstr "WordPress için hazır"
 
-#: src/components/AuthPage.jsx:236
-msgid "Turn your WordPress visitors into customers. Capture leads with forms, sync contacts in real-time, and send beautiful campaigns — all without leaving your dashboard."
-msgstr "WordPress ziyaretçilerinizi müşterilere dönüştürün. Formlarla potansiyel müşteri yakalayın, kişileri gerçek zamanlı senkronize edin ve güzel kampanyalar gönderin — hepsini kontrol panelinizi terk etmeden."
-
 #: src/components/AuthPage.jsx:245
 msgid "Already have an account?"
 msgstr "Zaten bir hesabınız var mı?"
@@ -3136,7 +3123,7 @@ msgid "Sign in"
 msgstr "Oturum aç"
 
 #: src/components/AuthPage.jsx:258
-#: src/screens/dashboard/Dashboard.jsx:274
+#: src/screens/dashboard/SetupScreen.jsx:229
 msgid "SureContact overview video"
 msgstr "SureContact genel bakış videosu"
 
@@ -3156,10 +3143,6 @@ msgstr "gerçekten kolay olsaydı"
 msgid "?"
 msgstr "?"
 
-#: src/components/AuthPage.jsx:279
-msgid "SureContact gives you everything you need to grow a list, send beautiful emails, and automate your follow-ups — natively inside WordPress."
-msgstr "SureContact, bir liste oluşturmak, güzel e-postalar göndermek ve takiplerinizi otomatikleştirmek için ihtiyacınız olan her şeyi WordPress içinde size sunar."
-
 #: src/components/AuthPage.jsx:311
 msgid "Get started in minutes"
 msgstr "Dakikalar içinde başlayın"
@@ -3168,19 +3151,12 @@ msgstr "Dakikalar içinde başlayın"
 msgid "How it works"
 msgstr "Nasıl çalışır"
 
-#: src/components/AuthPage.jsx:317
-msgid "From plugin activation to your first campaign — three steps, no friction."
-msgstr "Eklenti etkinleştirmeden ilk kampanyanıza — üç adım, sürtünme yok."
-
 #: src/components/AuthPage.jsx:324
 msgid "Confirm your details"
 msgstr "Bilgilerinizi onaylayın"
 
-#: src/components/AuthPage.jsx:325
-msgid "Your name, email, and site URL are auto-filled from WordPress. Just confirm and continue — no signup form to fight with."
-msgstr "Adınız, e-posta adresiniz ve site URL'niz WordPress'ten otomatik olarak doldurulur. Sadece onaylayın ve devam edin — mücadele edeceğiniz bir kayıt formu yok."
-
 #: src/components/AuthPage.jsx:328
+#: src/screens/dashboard/SetupScreen.jsx:74
 msgid "Sync your contacts"
 msgstr "Kişilerinizi senkronize edin"
 
@@ -3189,6 +3165,7 @@ msgid "SureContact pulls in existing WP users, WooCommerce customers, and form s
 msgstr "SureContact, mevcut WP kullanıcılarını, WooCommerce müşterilerini ve form gönderimlerini otomatik olarak alır. İki yönlü senkronizasyon her şeyi güncel tutar."
 
 #: src/components/AuthPage.jsx:332
+#: src/screens/dashboard/SetupScreen.jsx:92
 msgid "Send your first campaign"
 msgstr "İlk kampanyanızı gönderin"
 
@@ -3197,7 +3174,7 @@ msgid "Pick a template, drag in a few blocks, hit send. Or set up a welcome auto
 msgstr "Bir şablon seçin, birkaç blok sürükleyin, gönder butonuna tıklayın. Ya da uyurken çalışan bir hoş geldin otomasyonu kurun."
 
 #: src/components/AuthPage.jsx:362
-#: src/components/NavMenu.jsx:23
+#: src/components/NavMenu.jsx:26
 #: src/screens/integrations/IntegrationsTableCard.jsx:1513
 msgid "Integrations"
 msgstr "Entegrasyonlar"
@@ -3462,7 +3439,7 @@ msgstr "Seçenek ekle"
 
 #: src/components/CreateCustomFieldForm.jsx:342
 #: src/screens/contact-fields/components/CreateCustomFieldDialog.jsx:65
-#: src/screens/dashboard/Dashboard.jsx:306
+#: src/screens/dashboard/components/DisconnectButton.jsx:89
 #: src/screens/integrations/IntegrationSettings.jsx:553
 #: src/screens/integrations/IntegrationsTableCard.jsx:2094
 #: src/screens/logs/components/LogsHeader.jsx:92
@@ -3512,9 +3489,9 @@ msgid "Error syncing fields"
 msgstr "Alanları senkronize etme hatası"
 
 #: src/components/CustomFieldSelect.jsx:133
-#: src/components/NavMenu.jsx:22
+#: src/components/NavMenu.jsx:25
 msgid "Contact Fields"
-msgstr "İletişim Alanları"
+msgstr "Kişi Alanları"
 
 #: src/components/CustomFieldSelect.jsx:144
 msgid "Custom Fields"
@@ -3632,6 +3609,7 @@ msgid "We're having trouble loading the %s. This could be due to a network issue
 msgstr "%s yüklenirken sorun yaşıyoruz. Bu bir ağ sorunu veya sunucu problemi olabilir."
 
 #: src/components/ErrorBoundary.jsx:240
+#: src/screens/dashboard/Dashboard.jsx:127
 #: src/screens/logs/components/LogsTable.jsx:302
 msgid "Retry"
 msgstr "Tekrar Deneyin"
@@ -3672,34 +3650,34 @@ msgstr "Mevcut liste yok"
 msgid "Sync Lists & Tags"
 msgstr "Listeleri ve Etiketleri Senkronize Et"
 
-#: src/components/NavMenu.jsx:24
+#: src/components/NavMenu.jsx:27
 #: src/screens/sync-contacts/components/SyncContactsHeader.jsx:17
 msgid "Bulk Sync"
 msgstr "Toplu Senkronizasyon"
 
-#: src/components/NavMenu.jsx:25
+#: src/components/NavMenu.jsx:28
 msgid "Settings"
 msgstr "Ayarlar"
 
-#: src/components/NavMenu.jsx:26
+#: src/components/NavMenu.jsx:29
 #: src/screens/logs/components/LogsHeader.jsx:23
 msgid "Logs"
 msgstr "Loglar"
 
-#: src/components/NavMenu.jsx:146
+#: src/components/NavMenu.jsx:149
 msgid "Open navigation menu"
 msgstr "Navigasyon menüsünü aç"
 
-#: src/components/NavMenu.jsx:167
+#: src/components/NavMenu.jsx:181
 msgid "Go to dashboard"
 msgstr "Gösterge paneline git"
 
-#: src/components/NavMenu.jsx:188
+#: src/components/NavMenu.jsx:202
 msgid "Main navigation"
 msgstr "Ana navigasyon"
 
 #. translators: %s: version number
-#: src/components/NavMenu.jsx:217
+#: src/components/NavMenu.jsx:241
 #, js-format
 msgid "V %s"
 msgstr "S %s"
@@ -3888,7 +3866,7 @@ msgstr "SureContact CRM'inizde yeni bir özel alan oluşturun."
 
 #: src/screens/contact-fields/components/FieldMappingHeader.jsx:19
 msgid "Contact Fields Mapping"
-msgstr "İletişim Alanları Haritalama"
+msgstr "Kişi Alanları Haritalama"
 
 #: src/screens/contact-fields/components/FieldMappingHeader.jsx:24
 msgid "Configure field mappings between WordPress and SureContact"
@@ -3918,7 +3896,7 @@ msgstr "Senkrondan yararlanılıyor…"
 #: src/screens/contact-fields/components/FieldRow.jsx:119
 #, js-format
 msgid "Enable sync for %s"
-msgstr "%%s için senkronizasyonu etkinleştir"
+msgstr "%s için senkronizasyonu etkinleştir"
 
 #: src/screens/contact-fields/components/FieldRow.jsx:62
 msgid "Type:"
@@ -3991,101 +3969,78 @@ msgstr "Veri Yükleme Hatası"
 msgid "Failed to load field mapping data. Please refresh the page and try again."
 msgstr "Alan haritalama verileri yüklenemedi. Lütfen sayfayı yenileyin ve tekrar deneyin."
 
-#: src/screens/dashboard/Dashboard.jsx:45
+#: src/screens/dashboard/components/DisconnectButton.jsx:36
 msgid "Disconnect failed"
 msgstr "Bağlantı kesme başarısız"
 
-#: src/screens/dashboard/Dashboard.jsx:49
+#: src/screens/dashboard/components/DisconnectButton.jsx:40
 msgid "Disconnected"
 msgstr "Bağlantı kesildi"
 
-#: src/screens/dashboard/Dashboard.jsx:50
+#: src/screens/dashboard/components/DisconnectButton.jsx:41
 msgid "You have been disconnected."
 msgstr "Bağlantınız kesildi."
 
-#: src/screens/dashboard/Dashboard.jsx:58
+#: src/screens/dashboard/components/DisconnectButton.jsx:49
 msgid "Disconnect Failed"
 msgstr "Bağlantı Kesme Başarısız"
 
-#: src/screens/dashboard/Dashboard.jsx:59
+#: src/screens/dashboard/components/DisconnectButton.jsx:50
 msgid "Unable to disconnect"
 msgstr "Bağlantıyı kesmek mümkün değil"
 
-#: src/screens/dashboard/Dashboard.jsx:71
+#: src/screens/dashboard/components/QuickAccess.jsx:15
 msgid "VIP Support"
 msgstr "VIP Destek"
 
-#: src/screens/dashboard/Dashboard.jsx:76
+#: src/screens/dashboard/components/QuickAccess.jsx:16
 msgid "Help Center"
 msgstr "Yardım Merkezi"
 
-#: src/screens/dashboard/Dashboard.jsx:81
+#: src/screens/dashboard/components/QuickAccess.jsx:17
 msgid "Join the Community"
 msgstr "Topluluğa Katıl"
 
-#: src/screens/dashboard/Dashboard.jsx:86
+#: src/screens/dashboard/components/QuickAccess.jsx:18
 msgid "Rate Us"
 msgstr "Bizi Değerlendir"
 
-#: src/screens/dashboard/Dashboard.jsx:106
+#: src/screens/dashboard/SetupScreen.jsx:118
 msgid "Welcome to SureContact"
 msgstr "SureContact'a Hoş Geldiniz"
 
-#: src/screens/dashboard/Dashboard.jsx:111
-msgid "SureContact is a comprehensive CRM platform that helps you manage customer relationships and data effectively. Connect your WordPress site to centralize customer information, track interactions, and streamline your business operations."
-msgstr "SureContact, müşteri ilişkilerini ve verilerini etkili bir şekilde yönetmenize yardımcı olan kapsamlı bir CRM platformudur. Müşteri bilgilerini merkezileştirmek, etkileşimleri takip etmek ve iş operasyonlarınızı kolaylaştırmak için WordPress sitenizi bağlayın."
-
-#: src/screens/dashboard/Dashboard.jsx:116
-msgid "By visiting the CRM, you will be able to see all synced contacts and manage tags, lists, and custom fields. You can create beautiful campaigns and automations, along with many other features. Excited to get started? Please click the button below."
-msgstr "CRM'yi ziyaret ederek, tüm senkronize edilmiş kişileri görebilir ve etiketler, listeler ve özel alanları yönetebilirsiniz. Güzel kampanyalar ve otomasyonlar oluşturabilir, birçok başka özellik ile birlikte. Başlamaya heyecanlı mısınız? Lütfen aşağıdaki butona tıklayın."
-
-#: src/screens/dashboard/Dashboard.jsx:127
-msgid "Visit CRM"
-msgstr "CRM'yi Ziyaret Et"
-
-#: src/screens/dashboard/Dashboard.jsx:136
-msgid "Read Full Guide"
-msgstr "Tam Kılavuzu Oku"
-
-#: src/screens/dashboard/Dashboard.jsx:148
-msgid "Watch SureContact overview video"
-msgstr "SureContact genel video izle"
-
-#: src/screens/dashboard/Dashboard.jsx:179
-msgid "Connection Status"
-msgstr "Bağlantı Durumu"
-
-#: src/screens/dashboard/Dashboard.jsx:184
+#: src/screens/dashboard/Dashboard.jsx:84
 msgid "Your site is connected to SureContact"
 msgstr "Siteniz SureContact'a bağlı"
 
-#: src/screens/dashboard/Dashboard.jsx:195
+#: src/screens/dashboard/Dashboard.jsx:85
+#: src/screens/dashboard/SetupScreen.jsx:121
 msgid "Connected"
 msgstr "Bağlı"
 
-#: src/screens/dashboard/Dashboard.jsx:196
-#: src/screens/dashboard/Dashboard.jsx:200
-#: src/screens/dashboard/Dashboard.jsx:314
+#: src/screens/dashboard/components/DisconnectButton.jsx:60
+#: src/screens/dashboard/components/DisconnectButton.jsx:65
+#: src/screens/dashboard/components/DisconnectButton.jsx:92
 msgid "Disconnect"
 msgstr "Bağlantıyı Kes"
 
-#: src/screens/dashboard/Dashboard.jsx:228
+#: src/screens/dashboard/components/QuickAccess.jsx:30
 msgid "Quick Access"
 msgstr "Hızlı Erişim"
 
-#: src/screens/dashboard/Dashboard.jsx:288
+#: src/screens/dashboard/components/DisconnectButton.jsx:75
 msgid "Disconnect from SureContact?"
 msgstr "SureContact'tan bağlantıyı kesmek istiyor musunuz?"
 
-#: src/screens/dashboard/Dashboard.jsx:292
+#: src/screens/dashboard/components/DisconnectButton.jsx:79
 msgid "This will remove authentication and cached SureContact data from WordPress. You can reconnect anytime."
 msgstr "Bu, WordPress'ten kimlik doğrulamasını ve önbelleğe alınmış SureContact verilerini kaldıracaktır. İstediğiniz zaman yeniden bağlanabilirsiniz."
 
-#: src/screens/dashboard/Dashboard.jsx:297
+#: src/screens/dashboard/components/DisconnectButton.jsx:84
 msgid "Are you sure you want to disconnect your WordPress site from SureContact? This action will remove all cached data and authentication tokens."
 msgstr "SureContact'tan WordPress sitenizin bağlantısını kesmek istediğinize emin misiniz? Bu işlem, tüm önbelleğe alınmış verileri ve kimlik doğrulama jetonlarını kaldıracaktır."
 
-#: src/screens/dashboard/Dashboard.jsx:314
+#: src/screens/dashboard/components/DisconnectButton.jsx:92
 msgid "Disconnecting…"
 msgstr "Bağlantı Kesiliyor…"
 
@@ -4095,7 +4050,7 @@ msgstr "Önemli Not:"
 
 #: src/screens/integrations/components/IntegrationNoticeBanner.jsx:33
 msgid "Make sure to go to the Contact Fields tab first, match your plugin fields with the corresponding CRM fields, and mark them as Active. After completing this step, return here and then enable the additional settings below. If you do not complete this step, the settings below will not work as expected, and your contacts will not sync with the SureContact CRM."
-msgstr "Öncelikle İletişim Alanları sekmesine gidin, eklenti alanlarınızı ilgili CRM alanlarıyla eşleştirin ve bunları Aktif olarak işaretleyin. Bu adımı tamamladıktan sonra buraya geri dönün ve aşağıdaki ek ayarları etkinleştirin. Bu adımı tamamlamazsanız, aşağıdaki ayarlar beklenildiği gibi çalışmayacak ve kişilerinizi SureContact CRM ile senkronize edemeyeceksiniz."
+msgstr "Öncelikle Kişi Alanları sekmesine gidin, eklenti alanlarınızı ilgili CRM alanlarıyla eşleştirin ve bunları Aktif olarak işaretleyin. Bu adımı tamamladıktan sonra buraya geri dönün ve aşağıdaki ek ayarları etkinleştirin. Bu adımı tamamlamazsanız, aşağıdaki ayarlar beklenildiği gibi çalışmayacak ve kişilerinizi SureContact CRM ile senkronize edemeyeceksiniz."
 
 #: src/screens/integrations/components/IntegrationsHeader.jsx:19
 msgid "Plugin Integrations"
@@ -4582,6 +4537,7 @@ msgstr "Bu eylemleri tetikleyecek olayı seçin."
 msgid "Title"
 msgstr "Başlık"
 
+#: src/screens/dashboard/SetupScreen.jsx:174
 #: src/screens/integrations/IntegrationsTableCard.jsx:1964
 #: src/screens/integrations/IntegrationsTableCard.jsx:1982
 msgid "Optional"
@@ -4665,6 +4621,7 @@ msgstr "Başarı"
 msgid "Error"
 msgstr "Hata"
 
+#: src/screens/dashboard/components/ThisSiteCard.jsx:63
 #: src/screens/logs/components/LogsFilter.jsx:15
 #: src/screens/logs/components/LogsStats.jsx:53
 #: src/screens/sync-contacts/JobHistory.jsx:24
@@ -4717,6 +4674,7 @@ msgstr "Tüm Başarısızları Yeniden Deneyin?"
 msgid "This will reset all failed and errored entries and queue them for retry via background processing."
 msgstr "Bu, tüm başarısız ve hata veren girişleri sıfırlayacak ve arka planda işleme için yeniden denemeye almak üzere kuyruklayacaktır."
 
+#: src/screens/dashboard/Dashboard.jsx:127
 #: src/screens/logs/components/LogsHeader.jsx:104
 msgid "Retrying…"
 msgstr "Yeniden deniyoruz…"
@@ -4923,7 +4881,7 @@ msgstr "Eşitleme öncesinde e-posta alanı eşleştirmesi gerekmektedir."
 
 #: src/screens/sync-contacts/IntegrationSyncCard.jsx:125
 msgid "Configure Contact Fields"
-msgstr "İletişim Alanlarını Yapılandır"
+msgstr "Kişi Alanlarını Yapılandır"
 
 #: src/screens/sync-contacts/JobHistory.jsx:13
 #: src/screens/sync-contacts/JobProgress.jsx:41
@@ -4934,6 +4892,7 @@ msgstr "Beklemede"
 msgid "Cancelled"
 msgstr "İptal Edildi"
 
+#: src/screens/dashboard/components/ThisSiteCard.jsx:61
 #: src/screens/sync-contacts/JobHistory.jsx:21
 #: src/screens/sync-contacts/JobHistory.jsx:36
 #: src/screens/sync-contacts/JobProgress.jsx:99
@@ -5035,61 +4994,721 @@ msgstr "Başladı: %s"
 msgid "A sync job is already running. Please wait for it to complete before starting a new one."
 msgstr "Zaten bir senkronizasyon işi çalışıyor. Yeni bir iş başlatmadan önce tamamlanmasını bekleyin."
 
-#: src/screens/sync-contacts/SyncContacts.jsx:41
+#: src/screens/sync-contacts/SyncContacts.jsx:42
 msgid "Sync in Progress"
 msgstr "Senkronizasyon Devam Ediyor"
 
-#: src/screens/sync-contacts/SyncContacts.jsx:41
+#: src/screens/sync-contacts/SyncContacts.jsx:42
 msgid "A sync job is currently running in the background"
 msgstr "Arka planda şu anda bir senkronizasyon işi çalışıyor"
 
-#: src/screens/sync-contacts/SyncContacts.jsx:69
+#: src/screens/sync-contacts/SyncContacts.jsx:70
 msgid "Sync Completed"
 msgstr "Senkronizasyon Tamamlandı"
 
 #. translators: 1: synced count, 2: created count, 3: updated count, 4: failed count
-#: src/screens/sync-contacts/SyncContacts.jsx:70
+#: src/screens/sync-contacts/SyncContacts.jsx:71
 #, js-format
 msgid "%1$s records synced (%2$s created, %3$s updated, %4$s failed)"
 msgstr "%1$s kayıt senkronize edildi (%2$s oluşturuldu, %3$s güncellendi, %4$s başarısız oldu)"
 
-#: src/screens/sync-contacts/SyncContacts.jsx:73
+#: src/screens/sync-contacts/SyncContacts.jsx:74
 msgid "Sync Cancelled"
 msgstr "Senkronizasyon İptal Edildi"
 
-#: src/screens/sync-contacts/SyncContacts.jsx:73
+#: src/screens/sync-contacts/SyncContacts.jsx:74
 msgid "Sync job was cancelled"
 msgstr "Senkronizasyon işi iptal edildi"
 
-#: src/screens/sync-contacts/SyncContacts.jsx:75
+#: src/screens/sync-contacts/SyncContacts.jsx:76
 msgid "Sync Timeout"
 msgstr "Senkronizasyon Zaman Aşımı"
 
-#: src/screens/sync-contacts/SyncContacts.jsx:75
+#: src/screens/sync-contacts/SyncContacts.jsx:76
 msgid "Sync job timed out after 30 minutes. Please try again or contact support."
 msgstr "Senkronizasyon işi 30 dakika sonra zaman aşımına uğradı. Lütfen tekrar deneyin veya destekle iletişime geçin."
 
-#: src/screens/sync-contacts/SyncContacts.jsx:77
-#: src/screens/sync-contacts/SyncContacts.jsx:102
+#: src/screens/sync-contacts/SyncContacts.jsx:78
+#: src/screens/sync-contacts/SyncContacts.jsx:103
 msgid "Sync Failed"
 msgstr "Senkronizasyon Başarısız"
 
-#: src/screens/sync-contacts/SyncContacts.jsx:77
+#: src/screens/sync-contacts/SyncContacts.jsx:78
 msgid "Sync job failed. Please try again or contact support."
 msgstr "Senkronizasyon işi başarısız oldu. Lütfen tekrar deneyin veya destekle iletişime geçin."
 
-#: src/screens/sync-contacts/SyncContacts.jsx:95
+#: src/screens/sync-contacts/SyncContacts.jsx:96
 msgid "Nothing to Sync"
 msgstr "Senkronize Edilecek Hiçbir Şey Yok"
 
-#: src/screens/sync-contacts/SyncContacts.jsx:95
+#: src/screens/sync-contacts/SyncContacts.jsx:96
 msgid "No records found to sync"
 msgstr "Senkronize edilecek kayıt bulunamadı"
 
-#: src/screens/sync-contacts/SyncContacts.jsx:100
+#: src/screens/sync-contacts/SyncContacts.jsx:101
 msgid "Sync Started"
 msgstr "Senkronizasyon Başlatıldı"
 
-#: src/screens/sync-contacts/SyncContacts.jsx:100
+#: src/screens/sync-contacts/SyncContacts.jsx:101
 msgid "Sync job started successfully!"
 msgstr "Senk işi başarıyla başlatıldı!"
+
+#. Plugin Name of the plugin
+#: surecontact.php
+msgid "SureContact – CRM, Email Marketing & Automation"
+msgstr "SureContact – CRM, E-posta Pazarlama ve Otomasyon"
+
+#. Description of the plugin
+#: surecontact.php
+msgid "A WordPress CRM plugin to manage contacts, capture leads, send email campaigns, and automate follow-ups with SureContact."
+msgstr "SureContact ile kişileri yönetmek, potansiyel müşteri toplamak, e-posta kampanyaları göndermek ve takipleri otomatikleştirmek için bir WordPress CRM eklentisi."
+
+#: includes/api-wp/class-addons-api.php:185
+#: src/components/addons/AddonsModal.jsx:418
+msgid "Could not load add-ons. Please try again."
+msgstr "Ek paketler yüklenemedi. Lütfen tekrar deneyin."
+
+#: includes/api-wp/class-addons-api.php:265
+msgid "This add-on is not available."
+msgstr "Bu ek paket kullanılamıyor."
+
+#: includes/api-wp/class-addons-api.php:275
+#: src/components/addons/AddonsModal.jsx:70
+msgid "Unable to create checkout link. Please try again."
+msgstr "Ödeme bağlantısı oluşturulamadı. Lütfen tekrar deneyin."
+
+#: includes/api-wp/class-addons-api.php:361
+#: includes/class-dashboard-overview.php:96
+#: includes/class-dashboard-overview.php:126
+msgid "Connect your site to SureContact first."
+msgstr "Önce sitenizi SureContact'a bağlayın."
+
+#: includes/class-dashboard-overview.php:107
+msgid "Account numbers are not available right now."
+msgstr "Hesap verileri şu anda kullanılamıyor."
+
+#: includes/class-dashboard-overview.php:137
+msgid "Recent contacts are not available right now."
+msgstr "Son kişiler şu anda kullanılamıyor."
+
+#: includes/integrations/class-wsforms-integration.php:78
+msgid "Sync WS Form submissions with per-form field mapping"
+msgstr "WS Form gönderimlerini form bazında alan eşlemesiyle senkronize edin"
+
+#: src/components/addons/AddonsModal.jsx:26
+msgid "/mo"
+msgstr "/ay"
+
+#: src/components/addons/AddonsModal.jsx:27
+msgid "/yr"
+msgstr "/yıl"
+
+#: src/components/addons/AddonsModal.jsx:28
+msgid " one-time"
+msgstr " tek seferlik"
+
+#: src/components/addons/AddonsModal.jsx:32
+msgid "Monthly"
+msgstr "Aylık"
+
+#: src/components/addons/AddonsModal.jsx:33
+msgid "Yearly"
+msgstr "Yıllık"
+
+#: src/components/addons/AddonsModal.jsx:34
+msgid "Lifetime"
+msgstr "Ömür boyu"
+
+#: src/components/addons/AddonsModal.jsx:79
+msgid "Processing..."
+msgstr "İşleniyor..."
+
+#: src/components/addons/AddonsModal.jsx:86
+msgid "Payment methods: PayPal, Stripe, Visa"
+msgstr "Ödeme yöntemleri: PayPal, Stripe, Visa"
+
+#: src/components/addons/AddonsModal.jsx:113
+msgid "Turn contacts into customers with Sales"
+msgstr "Sales ile kişileri müşteriye dönüştürün"
+
+#: src/components/addons/AddonsModal.jsx:114
+msgid "Deals, pipelines, tasks and conversations next to your contacts. Add it to any plan."
+msgstr "Fırsatlar, satış hatları, görevler ve konuşmalar kişilerinizin hemen yanında. Herhangi bir plana ekleyin."
+
+#: src/components/addons/AddonsModal.jsx:116
+msgid "Sales is included in your plan"
+msgstr "Sales planınıza dahil"
+
+#: src/components/addons/AddonsModal.jsx:117
+msgid "You have everything Sales offers: deals, pipelines, tasks and conversations."
+msgstr "Sales'in sunduğu her şeye sahipsiniz: fırsatlar, satış hatları, görevler ve konuşmalar."
+
+#: src/components/addons/AddonsModal.jsx:119
+msgid "Ready to close more deals?"
+msgstr "Daha fazla satış kapatmaya hazır mısınız?"
+
+#: src/components/addons/AddonsModal.jsx:120
+msgid "Go unlimited with the Sales add-on: no caps on deals or pipelines, so your pipeline can keep growing."
+msgstr "Sales ek paketiyle sınırsız olun: fırsatlarda veya satış hatlarında sınır yok, böylece satış hattınız büyümeye devam edebilir."
+
+#: src/components/addons/AddonsModal.jsx:129
+msgid "No Sales plans available at this time."
+msgstr "Şu anda kullanılabilir Sales planı yok."
+
+#: src/components/addons/AddonsModal.jsx:142
+msgid "Get Sales add-on"
+msgstr "Sales ek paketini edinin"
+
+#: src/components/addons/AddonsModal.jsx:144
+msgid "Your current plan"
+msgstr "Mevcut planınız"
+
+#: src/components/addons/AddonsModal.jsx:146
+msgid "Included in your plan"
+msgstr "Planınıza dahil"
+
+#: src/components/addons/AddonsModal.jsx:165
+msgid "Current plan"
+msgstr "Mevcut plan"
+
+#: src/components/addons/AddonsModal.jsx:189
+msgid "Only organization owners can buy add-ons. Ask your organization owner to add Sales to your plan."
+msgstr "Yalnızca kuruluş sahipleri ek paket satın alabilir. Kuruluş sahibinizden planınıza Sales eklemesini isteyin."
+
+#: src/components/addons/AddonsModal.jsx:195
+msgid "Flat price per organization. All pricing is in USD. Your data is never deleted if you cancel."
+msgstr "Kuruluş başına sabit fiyat. Tüm fiyatlar USD cinsindendir. İptal etseniz bile verileriniz asla silinmez."
+
+#: src/components/addons/AddonsModal.jsx:234
+msgid "Recommended"
+msgstr "Önerilen"
+
+#: src/components/addons/AddonsModal.jsx:261
+#: src/components/addons/AddonsModal.jsx:294
+msgid "Get Started"
+msgstr "Başlayın"
+
+#: src/components/addons/AddonsModal.jsx:271
+msgid "Best Value"
+msgstr "En İyi Değer"
+
+#: src/components/addons/AddonsModal.jsx:308
+msgid "Email Delivery Built for You and Pay for What You Send."
+msgstr "Size Göre Tasarlanmış E-posta Teslimatı: Yalnızca Gönderdiğiniz Kadar Ödeyin."
+
+#: src/components/addons/AddonsModal.jsx:309
+msgid "No IP warming, no separate billing. Pick a monthly SMTP plan or buy non-expiring credits and start sending emails today."
+msgstr "IP ısıtma yok, ayrı faturalandırma yok. Aylık bir SMTP planı seçin veya süresi dolmayan krediler satın alın ve bugün e-posta göndermeye başlayın."
+
+#: src/components/addons/AddonsModal.jsx:314
+msgid "Only organization owners can buy add-ons. Ask your organization owner to add SMTP to your plan."
+msgstr "Yalnızca kuruluş sahipleri ek paket satın alabilir. Kuruluş sahibinizden planınıza SMTP eklemesini isteyin."
+
+#: src/components/addons/AddonsModal.jsx:331
+msgid "OR"
+msgstr "VEYA"
+
+#: src/components/addons/AddonsModal.jsx:335
+msgid "One-time Credit Packs"
+msgstr "Tek Seferlik Kredi Paketleri"
+
+#: src/components/addons/AddonsModal.jsx:349
+msgid "Could not load SMTP plans. Please try again."
+msgstr "SMTP planları yüklenemedi. Lütfen tekrar deneyin."
+
+#: src/components/addons/AddonsModal.jsx:350
+msgid "No SMTP plans available at this time."
+msgstr "Şu anda kullanılabilir SMTP planı yok."
+
+#: src/components/addons/AddonsModal.jsx:357
+msgid "SureContact allows unlimited email sending on every plan when you connect your own SMTP."
+msgstr "SureContact, kendi SMTP'nizi bağladığınızda her planda sınırsız e-posta gönderimine izin verir."
+
+#: src/components/addons/AddonsModal.jsx:360
+msgid "All pricing is in USD. You can change plans or cancel your account at any time."
+msgstr "Tüm fiyatlar USD cinsindendir. Planınızı istediğiniz zaman değiştirebilir veya hesabınızı iptal edebilirsiniz."
+
+#: src/components/addons/AddonsModal.jsx:420
+msgid "Try again"
+msgstr "Tekrar dene"
+
+#: src/components/addons/AddonsModal.jsx:446
+msgid "Explore more with SureContact add-ons"
+msgstr "SureContact ek paketleriyle daha fazlasını keşfedin"
+
+#: src/components/addons/AddonsModal.jsx:449
+msgid "Add-on plans made to grow with you. Turn contacts into customers with Sales, or send at scale with SMTP, on top of the plan you already have."
+msgstr "Sizinle birlikte büyüyen ek paket planları. Mevcut planınızın üzerine Sales ile kişileri müşteriye dönüştürün veya SMTP ile büyük ölçekte gönderim yapın."
+
+#: src/components/addons/AddonsModal.jsx:456
+msgid "Sales"
+msgstr "Sales"
+
+#: src/components/addons/AddonsModal.jsx:457
+msgid "SMTP"
+msgstr "SMTP"
+
+#: src/components/AuthPage.jsx:108
+msgid "Welcome series, abandoned carts and post-purchase follow-ups, running on autopilot."
+msgstr "Hoş geldin serileri, terk edilmiş sepetler ve satın alma sonrası takipler, otomatik pilotta."
+
+#: src/components/AuthPage.jsx:236
+msgid "Turn your WordPress visitors into customers. Capture leads with forms, sync contacts in real-time, and send beautiful campaigns, all without leaving your dashboard."
+msgstr "WordPress ziyaretçilerinizi müşteriye dönüştürün. Formlarla potansiyel müşteri toplayın, kişileri gerçek zamanlı senkronize edin ve şık kampanyalar gönderin; hem de panelinizden ayrılmadan."
+
+#: src/components/AuthPage.jsx:279
+msgid "SureContact gives you everything you need to grow a list, send beautiful emails, and automate your follow-ups, natively inside WordPress."
+msgstr "SureContact, listenizi büyütmek, şık e-postalar göndermek ve takiplerinizi otomatikleştirmek için ihtiyacınız olan her şeyi doğrudan WordPress içinde sunar."
+
+#: src/components/AuthPage.jsx:317
+msgid "From plugin activation to your first campaign in three steps, no friction."
+msgstr "Eklenti etkinleştirmeden ilk kampanyanıza üç adımda, zahmetsizce."
+
+#: src/components/AuthPage.jsx:325
+msgid "Your name, email, and site URL are auto-filled from WordPress. Just confirm and continue. No signup form to fight with."
+msgstr "Adınız, e-posta adresiniz ve site URL'niz WordPress'ten otomatik olarak doldurulur. Sadece onaylayın ve devam edin. Uğraşmanız gereken bir kayıt formu yok."
+
+#: src/components/NavMenu.jsx:20
+msgid "New"
+msgstr "Yeni"
+
+#: src/components/NavMenu.jsx:170
+#: src/components/NavMenu.jsx:230
+msgid "Add-ons"
+msgstr "Ek Paketler"
+
+#. translators: %d: number of days
+#: src/screens/dashboard/components/AccountKpis.jsx:37
+#, js-format
+msgid "vs previous %d days"
+msgstr "önceki %d güne göre"
+
+#: src/screens/dashboard/components/AccountKpis.jsx:42
+msgid "Key numbers"
+msgstr "Temel rakamlar"
+
+#: src/screens/dashboard/components/AccountKpis.jsx:44
+msgid "Total contacts"
+msgstr "Toplam kişi"
+
+#: src/screens/dashboard/components/AccountKpis.jsx:47
+msgid "new in this period"
+msgstr "bu dönemde yeni"
+
+#: src/screens/dashboard/components/AccountKpis.jsx:50
+msgid "Emails sent"
+msgstr "Gönderilen e-postalar"
+
+#: src/screens/dashboard/components/AccountKpis.jsx:56
+msgid "Open rate"
+msgstr "Açılma oranı"
+
+#: src/screens/dashboard/components/AccountKpis.jsx:62
+msgid "Click rate"
+msgstr "Tıklama oranı"
+
+#: src/screens/dashboard/components/AccountKpis.jsx:68
+msgid "Revenue tracked"
+msgstr "İzlenen gelir"
+
+#. translators: %s: number of orders
+#: src/screens/dashboard/components/AccountKpis.jsx:72
+#, js-format
+msgid "%s orders from your contacts"
+msgstr "Kişilerinizden %s sipariş"
+
+#: src/screens/dashboard/components/AutomationsCard.jsx:18
+msgid "Automations"
+msgstr "Otomasyonlar"
+
+#. translators: %d: number of running automations
+#: src/screens/dashboard/components/AutomationsCard.jsx:23
+#, js-format
+msgid "%d running"
+msgid_plural "%d running"
+msgstr[0] "%d çalışıyor"
+msgstr[1] "%d çalışıyor"
+
+#. translators: %s: number of runs
+#: src/screens/dashboard/components/AutomationsCard.jsx:44
+#, js-format
+msgid "%s runs"
+msgstr "%s çalıştırma"
+
+#: src/screens/dashboard/components/AutomationsCard.jsx:52
+msgid "No automation is running yet."
+msgstr "Henüz çalışan otomasyon yok."
+
+#: src/screens/dashboard/components/AutomationsCard.jsx:55
+msgid "Manage automations →"
+msgstr "Otomasyonları yönet →"
+
+#: src/screens/dashboard/components/AutomationsCard.jsx:55
+msgid "Browse ready-made automations →"
+msgstr "Hazır otomasyonlara göz atın →"
+
+#: src/screens/dashboard/components/format.js:77
+#, js-format
+msgid "%1$s%2$s pts"
+msgstr "%1$s%2$s puan"
+
+#. translators: %d: minutes
+#: src/screens/dashboard/components/format.js:96
+#, js-format
+msgid "%d min ago"
+msgid_plural "%d min ago"
+msgstr[0] "%d dk önce"
+msgstr[1] "%d dk önce"
+
+#. translators: %d: hours
+#: src/screens/dashboard/components/format.js:101
+#, js-format
+msgid "%d hr ago"
+msgid_plural "%d hr ago"
+msgstr[0] "%d sa önce"
+msgstr[1] "%d sa önce"
+
+#. translators: %d: days
+#: src/screens/dashboard/components/format.js:105
+#, js-format
+msgid "%d day ago"
+msgid_plural "%d days ago"
+msgstr[0] "%d gün önce"
+msgstr[1] "%d gün önce"
+
+#. translators: %s: number of new contacts
+#: src/screens/dashboard/components/GrowthCard.jsx:27
+#, js-format
+msgid "%s new contact"
+msgid_plural "%s new contacts"
+msgstr[0] "%s yeni kişi"
+msgstr[1] "%s yeni kişi"
+
+#: src/screens/dashboard/components/GrowthCard.jsx:36
+msgid "Audience growth"
+msgstr "Kitle büyümesi"
+
+#: src/screens/dashboard/components/GrowthCard.jsx:39
+msgid "View contacts →"
+msgstr "Kişileri görüntüle →"
+
+#. translators: 1: number of new contacts, 2: number of days
+#: src/screens/dashboard/components/GrowthCard.jsx:47
+#, js-format
+msgid "%1$s new contacts in the last %2$d days"
+msgstr "Son %2$d günde %1$s yeni kişi"
+
+#: src/screens/dashboard/components/GrowthCard.jsx:55
+msgid "No new contacts in this period"
+msgstr "Bu dönemde yeni kişi yok"
+
+#: src/screens/dashboard/components/GrowthCard.jsx:56
+msgid "New sign-ups, orders and form entries from your site will show up here."
+msgstr "Sitenizden gelen yeni kayıtlar, siparişler ve form gönderimleri burada görünecek."
+
+#. translators: 1: number of new contacts, 2: number of days
+#: src/screens/dashboard/components/GrowthCard.jsx:72
+#, js-format
+msgid "Bar chart: %1$s new contacts over %2$d days"
+msgstr "Çubuk grafik: %2$d günde %1$s yeni kişi"
+
+#: src/screens/dashboard/components/HelpLinks.jsx:14
+msgid "Help"
+msgstr "Yardım"
+
+#: src/screens/dashboard/components/LastCampaignCard.jsx:25
+msgid "Last campaign"
+msgstr "Son kampanya"
+
+#. translators: %s: date the campaign was sent
+#: src/screens/dashboard/components/LastCampaignCard.jsx:30
+#, js-format
+msgid "Sent %s"
+msgstr "Gönderildi: %s"
+
+#: src/screens/dashboard/components/LastCampaignCard.jsx:44
+msgid "Recipients"
+msgstr "Alıcılar"
+
+#: src/screens/dashboard/components/LastCampaignCard.jsx:45
+msgid "Opened"
+msgstr "Açılan"
+
+#: src/screens/dashboard/components/LastCampaignCard.jsx:46
+msgid "Clicked"
+msgstr "Tıklanan"
+
+#: src/screens/dashboard/components/LastCampaignCard.jsx:49
+msgid "See all campaigns →"
+msgstr "Tüm kampanyaları görüntüle →"
+
+#: src/screens/dashboard/components/LastCampaignCard.jsx:54
+msgid "No campaign sent yet."
+msgstr "Henüz kampanya gönderilmedi."
+
+#: src/screens/dashboard/components/LastCampaignCard.jsx:56
+msgid "Create your first campaign →"
+msgstr "İlk kampanyanızı oluşturun →"
+
+#. translators: %s: amount used
+#: src/screens/dashboard/components/PlanUsageCard.jsx:27
+#, js-format
+msgid "%s of unlimited"
+msgstr "%s / sınırsız"
+
+#. translators: 1: amount used, 2: plan limit
+#: src/screens/dashboard/components/PlanUsageCard.jsx:32
+#, js-format
+msgid "%1$s of %2$s"
+msgstr "%1$s / %2$s"
+
+#: src/screens/dashboard/components/PlanUsageCard.jsx:58
+msgid "Plan & usage"
+msgstr "Plan ve kullanım"
+
+#: src/screens/dashboard/components/PlanUsageCard.jsx:62
+msgid "Emails this month"
+msgstr "Bu ayki e-postalar"
+
+#. translators: %d: percent of the contact limit used
+#: src/screens/dashboard/components/PlanUsageCard.jsx:67
+#, js-format
+msgid "You have used %d%% of your contact limit. New contacts pause at 100%%."
+msgstr "Kişi limitinizin %%%d kadarını kullandınız. Yeni kişiler %%100'de duraklatılır."
+
+#: src/screens/dashboard/components/PlanUsageCard.jsx:74
+#: src/screens/sync-contacts/PlanLimitNotice.jsx:58
+msgid "Upgrade plan"
+msgstr "Planı yükselt"
+
+#: src/screens/dashboard/components/PlanUsageCard.jsx:77
+msgid "See add-ons"
+msgstr "Ek paketleri gör"
+
+#: src/screens/dashboard/components/QuickActions.jsx:18
+msgid "Send a campaign"
+msgstr "Kampanya gönderin"
+
+#: src/screens/dashboard/components/QuickActions.jsx:18
+msgid "Email your contacts"
+msgstr "Kişilerinize e-posta gönderin"
+
+#: src/screens/dashboard/components/QuickActions.jsx:19
+msgid "Build an automation"
+msgstr "Otomasyon oluşturun"
+
+#: src/screens/dashboard/components/QuickActions.jsx:19
+msgid "Welcome emails, abandoned carts"
+msgstr "Hoş geldin e-postaları, terk edilmiş sepetler"
+
+#: src/screens/dashboard/components/QuickActions.jsx:20
+msgid "Sync existing contacts"
+msgstr "Mevcut kişileri senkronize edin"
+
+#: src/screens/dashboard/components/QuickActions.jsx:20
+msgid "Bulk Sync from this site"
+msgstr "Bu siteden Toplu Senkronizasyon"
+
+#: src/screens/dashboard/components/QuickActions.jsx:21
+msgid "Create a form"
+msgstr "Form oluşturun"
+
+#: src/screens/dashboard/components/QuickActions.jsx:21
+msgid "Grow your list"
+msgstr "Listenizi büyütün"
+
+#: src/screens/dashboard/components/QuickActions.jsx:25
+msgid "Quick actions"
+msgstr "Hızlı işlemler"
+
+#: src/screens/dashboard/components/RecentContactsCard.jsx:21
+#: src/screens/dashboard/components/ThisSiteCard.jsx:39
+msgid "This site"
+msgstr "Bu site"
+
+#: src/screens/dashboard/components/RecentContactsCard.jsx:38
+msgid "Newest contacts from this site"
+msgstr "Bu siteden en yeni kişiler"
+
+#: src/screens/dashboard/components/ThisSiteCard.jsx:55
+msgid "No integrations are turned on."
+msgstr "Etkin entegrasyon yok."
+
+#: src/screens/dashboard/components/ThisSiteCard.jsx:56
+msgid "Turn one on"
+msgstr "Birini etkinleştirin"
+
+#: src/screens/dashboard/components/ThisSiteCard.jsx:62
+msgid "Waiting"
+msgstr "Bekliyor"
+
+#: src/screens/dashboard/components/ThisSiteCard.jsx:65
+msgid "From the sync log on this site."
+msgstr "Bu sitedeki senkronizasyon günlüğünden."
+
+#. translators: %d: number of failed syncs
+#: src/screens/dashboard/components/ThisSiteCard.jsx:71
+#, js-format
+msgid "Review %d failed syncs in Logs →"
+msgstr "Loglar'da %d başarısız senkronizasyonu inceleyin →"
+
+#: src/screens/dashboard/Dashboard.jsx:33
+msgid "Last 7 days"
+msgstr "Son 7 gün"
+
+#: src/screens/dashboard/Dashboard.jsx:34
+msgid "Last 30 days"
+msgstr "Son 30 gün"
+
+#: src/screens/dashboard/Dashboard.jsx:35
+msgid "Last 90 days"
+msgstr "Son 90 gün"
+
+#. translators: %s: the admin's first name
+#: src/screens/dashboard/Dashboard.jsx:69
+#, js-format
+msgid "Welcome back, %s"
+msgstr "Tekrar hoş geldiniz, %s"
+
+#: src/screens/dashboard/Dashboard.jsx:72
+msgid "Welcome back"
+msgstr "Tekrar hoş geldiniz"
+
+#: src/screens/dashboard/Dashboard.jsx:92
+msgid "Showing"
+msgstr "Gösterilen"
+
+#: src/screens/dashboard/Dashboard.jsx:96
+msgid "Date range"
+msgstr "Tarih aralığı"
+
+#: src/screens/dashboard/Dashboard.jsx:115
+#: src/screens/dashboard/SetupScreen.jsx:136
+msgid "Open SureContact"
+msgstr "SureContact'ı aç"
+
+#: src/screens/dashboard/Dashboard.jsx:124
+msgid "Account numbers could not load"
+msgstr "Hesap verileri yüklenemedi"
+
+#: src/screens/dashboard/Dashboard.jsx:125
+msgid "SureContact did not respond. Cards using this site's data are still shown below."
+msgstr "SureContact yanıt vermedi. Bu sitenin verilerini kullanan kartlar aşağıda gösterilmeye devam ediyor."
+
+#: src/screens/dashboard/SetupScreen.jsx:58
+msgid "Connect your site"
+msgstr "Sitenizi bağlayın"
+
+#: src/screens/dashboard/SetupScreen.jsx:59
+msgid "Done. This site is linked to your SureContact workspace."
+msgstr "Tamamlandı. Bu site SureContact çalışma alanınıza bağlandı."
+
+#: src/screens/dashboard/SetupScreen.jsx:64
+msgid "Turn on an integration"
+msgstr "Bir entegrasyonu etkinleştirin"
+
+#: src/screens/dashboard/SetupScreen.jsx:66
+msgid "Done. Contacts are coming in from your site."
+msgstr "Tamamlandı. Kişiler sitenizden gelmeye başladı."
+
+#: src/screens/dashboard/SetupScreen.jsx:67
+msgid "Choose which plugins send contacts to SureContact, like WooCommerce or your forms."
+msgstr "WooCommerce veya formlarınız gibi hangi eklentilerin SureContact'a kişi göndereceğini seçin."
+
+#: src/screens/dashboard/SetupScreen.jsx:69
+msgid "Set up integrations"
+msgstr "Entegrasyonları ayarla"
+
+#: src/screens/dashboard/SetupScreen.jsx:76
+msgid "Done. Your first contacts are in SureContact."
+msgstr "Tamamlandı. İlk kişileriniz SureContact'ta."
+
+#: src/screens/dashboard/SetupScreen.jsx:77
+msgid "Bring in the customers, users and subscribers you already have."
+msgstr "Mevcut müşterilerinizi, kullanıcılarınızı ve abonelerinizi getirin."
+
+#: src/screens/dashboard/SetupScreen.jsx:79
+msgid "Start Bulk Sync"
+msgstr "Toplu Senkronizasyonu Başlat"
+
+#: src/screens/dashboard/SetupScreen.jsx:84
+msgid "Turn on your first automation"
+msgstr "İlk otomasyonunuzu etkinleştirin"
+
+#: src/screens/dashboard/SetupScreen.jsx:85
+msgid "Welcome new contacts or recover abandoned carts automatically."
+msgstr "Yeni kişileri karşılayın veya terk edilmiş sepetleri otomatik olarak kurtarın."
+
+#: src/screens/dashboard/SetupScreen.jsx:87
+msgid "Browse automations"
+msgstr "Otomasyonlara göz atın"
+
+#: src/screens/dashboard/SetupScreen.jsx:93
+msgid "Pick a template and email your contacts."
+msgstr "Bir şablon seçin ve kişilerinize e-posta gönderin."
+
+#: src/screens/dashboard/SetupScreen.jsx:95
+msgid "Create campaign"
+msgstr "Kampanya oluştur"
+
+#: src/screens/dashboard/SetupScreen.jsx:109
+msgid "Could not skip setup. Please try again."
+msgstr "Kurulum atlanamadı. Lütfen tekrar deneyin."
+
+#: src/screens/dashboard/SetupScreen.jsx:120
+msgid "A couple of steps and your contacts start syncing on their own."
+msgstr "Birkaç adım sonra kişileriniz kendiliğinden senkronize olmaya başlar."
+
+#: src/screens/dashboard/SetupScreen.jsx:127
+msgid "Skip setup, go to dashboard"
+msgstr "Kurulumu atla, panele git"
+
+#: src/screens/dashboard/SetupScreen.jsx:145
+msgid "Get set up"
+msgstr "Kurulumu tamamlayın"
+
+#. translators: 1: steps done, 2: total required steps
+#: src/screens/dashboard/SetupScreen.jsx:149
+#, js-format
+msgid "%1$d of %2$d done"
+msgstr "%1$d / %2$d tamamlandı"
+
+#: src/screens/dashboard/SetupScreen.jsx:161
+msgid "Setup progress"
+msgstr "Kurulum ilerlemesi"
+
+#: src/screens/dashboard/SetupScreen.jsx:199
+msgid "Found on this site"
+msgstr "Bu sitede bulunanlar"
+
+#: src/screens/dashboard/SetupScreen.jsx:200
+msgid "These plugins can send contacts to SureContact."
+msgstr "Bu eklentiler SureContact'a kişi gönderebilir."
+
+#: src/screens/dashboard/SetupScreen.jsx:202
+msgid "No supported plugins found yet. WordPress user sign-ups can still sync."
+msgstr "Henüz desteklenen eklenti bulunamadı. WordPress kullanıcı kayıtları yine de senkronize edilebilir."
+
+#: src/screens/dashboard/SetupScreen.jsx:216
+msgid "Active"
+msgstr "Etkin"
+
+#: src/screens/dashboard/SetupScreen.jsx:216
+msgid "Not set up"
+msgstr "Ayarlanmadı"
+
+#: src/screens/dashboard/SetupScreen.jsx:224
+msgid "See how it works"
+msgstr "Nasıl çalıştığını görün"
+
+#: src/screens/sync-contacts/PlanLimitNotice.jsx:42
+msgid "Contact sync paused"
+msgstr "Kişi senkronizasyonu duraklatıldı"
+
+#: src/screens/sync-contacts/PlanLimitNotice.jsx:43
+msgid "Plan limit reached"
+msgstr "Plan limitine ulaşıldı"
+
+#: src/screens/sync-contacts/PlanLimitNotice.jsx:50
+msgid "Your plan’s limit is full, so the rest of your contacts are waiting to sync. Upgrade your plan to keep syncing."
+msgstr "Planınızın limiti doldu, bu yüzden kalan kişileriniz senkronize edilmeyi bekliyor. Senkronizasyona devam etmek için planınızı yükseltin."

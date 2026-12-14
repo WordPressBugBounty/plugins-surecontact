@@ -2,21 +2,21 @@
 # This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: SureContact – Newsletters, Email Marketing, Automation, Revenue Tracking & CRM 1.5.1\n"
+"Project-Id-Version: SureContact – CRM, Email Marketing & Automation 1.6.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/surecontact\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-06-16T08:02:05+00:00\n"
+"POT-Creation-Date: 2026-12-11T13:31:07+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: surecontact\n"
 
 #. Plugin Name of the plugin
 #: surecontact.php
-msgid "SureContact – Newsletters, Email Marketing, Automation, Revenue Tracking & CRM"
+msgid "SureContact – CRM, Email Marketing & Automation"
 msgstr ""
 
 #. Plugin URI of the plugin
@@ -26,7 +26,7 @@ msgstr ""
 
 #. Description of the plugin
 #: surecontact.php
-msgid "Send newsletters, set up email automations, manage contacts and track ecommerce revenue in a CRM for WordPress."
+msgid "A WordPress CRM plugin to manage contacts, capture leads, send email campaigns, and automate follow-ups with SureContact."
 msgstr ""
 
 #. Author of the plugin
@@ -454,7 +454,7 @@ msgstr ""
 
 #: includes/admin/class-admin-menu.php:81
 #: includes/admin/class-admin-menu.php:82
-#: src/components/NavMenu.jsx:21
+#: src/components/NavMenu.jsx:24
 msgid "Dashboard"
 msgstr ""
 
@@ -505,6 +505,26 @@ msgstr ""
 
 #: includes/admin/wordpress-fields.php:91
 msgid "Language/Locale"
+msgstr ""
+
+#: includes/api-wp/class-addons-api.php:185
+#: src/components/addons/AddonsModal.jsx:418
+msgid "Could not load add-ons. Please try again."
+msgstr ""
+
+#: includes/api-wp/class-addons-api.php:265
+msgid "This add-on is not available."
+msgstr ""
+
+#: includes/api-wp/class-addons-api.php:275
+#: src/components/addons/AddonsModal.jsx:70
+msgid "Unable to create checkout link. Please try again."
+msgstr ""
+
+#: includes/api-wp/class-addons-api.php:361
+#: includes/class-dashboard-overview.php:96
+#: includes/class-dashboard-overview.php:126
+msgid "Connect your site to SureContact first."
 msgstr ""
 
 #: includes/api-wp/class-api-base.php:69
@@ -782,48 +802,48 @@ msgstr ""
 msgid "%d queue items deleted."
 msgstr ""
 
-#: includes/api-wp/class-rest-controller.php:173
+#: includes/api-wp/class-rest-controller.php:174
 msgid "Authorization header is required."
 msgstr ""
 
-#: includes/api-wp/class-rest-controller.php:182
+#: includes/api-wp/class-rest-controller.php:183
 msgid "Invalid authorization header format. Expected: Bearer {token}"
 msgstr ""
 
-#: includes/api-wp/class-rest-controller.php:196
+#: includes/api-wp/class-rest-controller.php:197
 msgid "No active connection found."
 msgstr ""
 
-#: includes/api-wp/class-rest-controller.php:205
+#: includes/api-wp/class-rest-controller.php:206
 msgid "Invalid bearer token."
 msgstr ""
 
-#: includes/api-wp/class-rest-controller.php:246
+#: includes/api-wp/class-rest-controller.php:247
 msgid "Name must be between 1 and 60 characters."
 msgstr ""
 
-#: includes/api-wp/class-rest-controller.php:266
+#: includes/api-wp/class-rest-controller.php:267
 #: includes/class-auth-manager.php:367
 msgid "A valid email address is required."
 msgstr ""
 
-#: includes/api-wp/class-rest-controller.php:293
+#: includes/api-wp/class-rest-controller.php:294
 msgid "This site is already connected to SureContact."
 msgstr ""
 
-#: includes/api-wp/class-rest-controller.php:311
+#: includes/api-wp/class-rest-controller.php:312
 msgid "Account created and connected to SureContact."
 msgstr ""
 
-#: includes/api-wp/class-rest-controller.php:329
+#: includes/api-wp/class-rest-controller.php:330
 msgid "Successfully disconnected from SureContact."
 msgstr ""
 
-#: includes/api-wp/class-rest-controller.php:354
+#: includes/api-wp/class-rest-controller.php:355
 msgid "Workspace UUID does not match."
 msgstr ""
 
-#: includes/api-wp/class-rest-controller.php:364
+#: includes/api-wp/class-rest-controller.php:365
 msgid "Connection successfully disconnected by SaaS platform."
 msgstr ""
 
@@ -1104,6 +1124,14 @@ msgstr ""
 msgid "Note was created but no UUID was returned."
 msgstr ""
 
+#: includes/class-dashboard-overview.php:107
+msgid "Account numbers are not available right now."
+msgstr ""
+
+#: includes/class-dashboard-overview.php:137
+msgid "Recent contacts are not available right now."
+msgstr ""
+
 #: includes/class-field-mapper.php:276
 #: src/components/CreateCustomFieldForm.jsx:21
 msgid "Phone Number"
@@ -1177,25 +1205,25 @@ msgid "%s ago"
 msgstr ""
 
 #. translators: %1$s: provided slug, %2$s: comma-separated valid slugs
-#: includes/class-integrations-loader.php:834
+#: includes/class-integrations-loader.php:843
 #, php-format
 msgid "Integration not found: \"%1$s\". Available integrations: %2$s"
 msgstr ""
 
 #. translators: %1$s: provided item type, %2$s: comma-separated valid types
-#: includes/class-integrations-loader.php:859
+#: includes/class-integrations-loader.php:868
 #, php-format
 msgid "Invalid item type \"%1$s\". Valid types: %2$s"
 msgstr ""
 
 #. translators: %1$s: provided item ID, %2$s: item type
-#: includes/class-integrations-loader.php:879
+#: includes/class-integrations-loader.php:888
 #, php-format
 msgid "Item ID \"%1$s\" not found for item type \"%2$s\"."
 msgstr ""
 
 #. translators: %1$s: provided event, %2$s: item type, %3$s: comma-separated valid events
-#: includes/class-integrations-loader.php:899
+#: includes/class-integrations-loader.php:908
 #, php-format
 msgid "Invalid event \"%1$s\" for item type \"%2$s\". Valid events: %3$s"
 msgstr ""
@@ -1250,68 +1278,68 @@ msgstr ""
 msgid "Sync Custom Field"
 msgstr ""
 
-#: includes/class-queue-manager.php:142
+#: includes/class-queue-manager.php:177
 msgid "This log entry is not an API request and cannot be retried."
 msgstr ""
 
-#: includes/class-queue-manager.php:146
+#: includes/class-queue-manager.php:181
 msgid "Retry failed. Check the log entry for details."
 msgstr ""
 
-#: includes/class-saas-client.php:247
-#: includes/class-saas-client.php:310
-#: includes/class-saas-client.php:374
-#: includes/class-saas-client.php:491
+#: includes/class-saas-client.php:301
+#: includes/class-saas-client.php:367
+#: includes/class-saas-client.php:431
+#: includes/class-saas-client.php:548
 msgid "Invalid JSON response from API"
 msgstr ""
 
 #. translators: %s: exception message
-#: includes/class-saas-client.php:255
-#: includes/class-saas-client.php:318
-#: includes/class-saas-client.php:382
-#: includes/class-saas-client.php:435
-#: includes/class-saas-client.php:499
+#: includes/class-saas-client.php:309
+#: includes/class-saas-client.php:375
+#: includes/class-saas-client.php:439
+#: includes/class-saas-client.php:492
+#: includes/class-saas-client.php:556
 #, php-format
 msgid "Exception during API request: %s"
 msgstr ""
 
 #. translators: %d: HTTP status code
-#: includes/class-saas-client.php:556
+#: includes/class-saas-client.php:613
 #, php-format
 msgid "Request failed (error %d). Please try again."
 msgstr ""
 
-#: includes/integrations/class-base-integration.php:1164
+#: includes/integrations/class-base-integration.php:1227
 #: includes/integrations/class-fluentcrm-integration.php:338
 msgid "Add to Lists"
 msgstr ""
 
-#: includes/integrations/class-base-integration.php:1165
+#: includes/integrations/class-base-integration.php:1228
 msgid "Select lists to add contacts to"
 msgstr ""
 
-#: includes/integrations/class-base-integration.php:1170
+#: includes/integrations/class-base-integration.php:1233
 #: includes/integrations/class-fluentcrm-integration.php:344
 msgid "Add Tags"
 msgstr ""
 
-#: includes/integrations/class-base-integration.php:1171
+#: includes/integrations/class-base-integration.php:1234
 msgid "Select tags to add to contacts"
 msgstr ""
 
-#: includes/integrations/class-base-integration.php:1176
+#: includes/integrations/class-base-integration.php:1239
 msgid "Remove from Lists"
 msgstr ""
 
-#: includes/integrations/class-base-integration.php:1177
+#: includes/integrations/class-base-integration.php:1240
 msgid "Select lists to remove contacts from"
 msgstr ""
 
-#: includes/integrations/class-base-integration.php:1182
+#: includes/integrations/class-base-integration.php:1245
 msgid "Remove Tags"
 msgstr ""
 
-#: includes/integrations/class-base-integration.php:1183
+#: includes/integrations/class-base-integration.php:1246
 msgid "Select tags to remove from contacts"
 msgstr ""
 
@@ -1476,43 +1504,47 @@ msgstr ""
 
 #: includes/integrations/class-contact-form-7-integration.php:87
 #: includes/integrations/class-elementor-forms-integration.php:277
-#: includes/integrations/class-fluent-forms-integration.php:66
+#: includes/integrations/class-fluent-forms-integration.php:86
 #: includes/integrations/class-gravity-forms-integration.php:130
 #: includes/integrations/class-jetformbuilder-integration.php:90
-#: includes/integrations/class-sureforms-integration.php:85
+#: includes/integrations/class-sureforms-integration.php:94
 #: includes/integrations/class-wpforms-integration.php:80
+#: includes/integrations/class-wsforms-integration.php:106
 msgid "Form"
 msgstr ""
 
 #: includes/integrations/class-contact-form-7-integration.php:106
 #: includes/integrations/class-convert-pro-integration.php:138
 #: includes/integrations/class-elementor-forms-integration.php:296
-#: includes/integrations/class-fluent-forms-integration.php:85
+#: includes/integrations/class-fluent-forms-integration.php:105
 #: includes/integrations/class-gravity-forms-integration.php:149
 #: includes/integrations/class-jetformbuilder-integration.php:109
-#: includes/integrations/class-sureforms-integration.php:104
+#: includes/integrations/class-sureforms-integration.php:113
 #: includes/integrations/class-wpforms-integration.php:99
+#: includes/integrations/class-wsforms-integration.php:125
 msgid "Submission"
 msgstr ""
 
 #: includes/integrations/class-contact-form-7-integration.php:132
 #: includes/integrations/class-convert-pro-integration.php:159
 #: includes/integrations/class-elementor-forms-integration.php:319
-#: includes/integrations/class-fluent-forms-integration.php:109
+#: includes/integrations/class-fluent-forms-integration.php:129
 #: includes/integrations/class-gravity-forms-integration.php:175
 #: includes/integrations/class-jetformbuilder-integration.php:131
-#: includes/integrations/class-sureforms-integration.php:130
+#: includes/integrations/class-sureforms-integration.php:139
 #: includes/integrations/class-wpforms-integration.php:125
+#: includes/integrations/class-wsforms-integration.php:151
 msgid "Field Mapping"
 msgstr ""
 
 #: includes/integrations/class-contact-form-7-integration.php:133
 #: includes/integrations/class-elementor-forms-integration.php:320
-#: includes/integrations/class-fluent-forms-integration.php:110
+#: includes/integrations/class-fluent-forms-integration.php:130
 #: includes/integrations/class-gravity-forms-integration.php:176
 #: includes/integrations/class-jetformbuilder-integration.php:132
-#: includes/integrations/class-sureforms-integration.php:131
+#: includes/integrations/class-sureforms-integration.php:140
 #: includes/integrations/class-wpforms-integration.php:126
+#: includes/integrations/class-wsforms-integration.php:152
 msgid "Map form fields to CRM fields. At minimum, you should map the email field."
 msgstr ""
 
@@ -1534,7 +1566,7 @@ msgstr ""
 
 #: includes/integrations/class-edd-integration.php:90
 #: includes/integrations/class-latepoint-integration.php:265
-#: includes/integrations/class-surecart-integration.php:317
+#: includes/integrations/class-surecart-integration.php:305
 #: includes/integrations/class-woocommerce-integration.php:271
 msgid "Track Order Data"
 msgstr ""
@@ -1545,7 +1577,7 @@ msgstr ""
 
 #: includes/integrations/class-edd-integration.php:97
 #: includes/integrations/class-latepoint-integration.php:286
-#: includes/integrations/class-surecart-integration.php:324
+#: includes/integrations/class-surecart-integration.php:312
 #: includes/integrations/class-woocommerce-integration.php:278
 msgid "Track Refunds"
 msgstr ""
@@ -1634,13 +1666,13 @@ msgid "Discount Code"
 msgstr ""
 
 #: includes/integrations/class-edd-integration.php:204
-#: includes/integrations/class-surecart-integration.php:375
+#: includes/integrations/class-surecart-integration.php:363
 #: includes/integrations/class-woocommerce-integration.php:428
 msgid "Purchase"
 msgstr ""
 
 #: includes/integrations/class-edd-integration.php:208
-#: includes/integrations/class-surecart-integration.php:383
+#: includes/integrations/class-surecart-integration.php:371
 #: includes/integrations/class-woocommerce-integration.php:432
 msgid "Refund"
 msgstr ""
@@ -1694,14 +1726,14 @@ msgstr ""
 
 #: includes/integrations/class-edd-order-sync.php:487
 #: includes/integrations/class-latepoint-integration.php:704
-#: includes/integrations/class-surecart-integration.php:1479
+#: includes/integrations/class-surecart-integration.php:1684
 #: includes/integrations/class-surecart-order-sync.php:528
 #: includes/integrations/class-woocommerce-order-sync.php:481
 msgid "Order cancelled"
 msgstr ""
 
 #: includes/integrations/class-edd-order-sync.php:557
-#: includes/integrations/class-surecart-integration.php:1315
+#: includes/integrations/class-surecart-integration.php:1520
 #: includes/integrations/class-surecart-order-sync.php:598
 #: includes/integrations/class-woocommerce-order-sync.php:539
 msgid "Order refunded"
@@ -1711,7 +1743,7 @@ msgstr ""
 msgid "Sync Elementor Forms submissions with per-form field mapping"
 msgstr ""
 
-#: includes/integrations/class-fluent-forms-integration.php:39
+#: includes/integrations/class-fluent-forms-integration.php:59
 msgid "Sync Fluent Forms submissions with per-form field mapping"
 msgstr ""
 
@@ -1740,6 +1772,7 @@ msgid "Failed to retrieve job status."
 msgstr ""
 
 #: includes/integrations/class-fluentcrm-contact-sync.php:88
+#: src/screens/dashboard/components/PlanUsageCard.jsx:61
 msgid "Contacts"
 msgstr ""
 
@@ -1805,37 +1838,37 @@ msgstr ""
 
 #: includes/integrations/class-fluentcrm-integration.php:215
 #: includes/integrations/class-latepoint-integration.php:125
-#: includes/integrations/class-surecart-integration.php:140
+#: includes/integrations/class-surecart-integration.php:128
 msgid "Phone"
 msgstr ""
 
 #: includes/integrations/class-fluentcrm-integration.php:219
-#: includes/integrations/class-surecart-integration.php:116
+#: includes/integrations/class-surecart-integration.php:104
 msgid "Address Line 1"
 msgstr ""
 
 #: includes/integrations/class-fluentcrm-integration.php:223
-#: includes/integrations/class-surecart-integration.php:120
+#: includes/integrations/class-surecart-integration.php:108
 msgid "Address Line 2"
 msgstr ""
 
 #: includes/integrations/class-fluentcrm-integration.php:227
-#: includes/integrations/class-surecart-integration.php:124
+#: includes/integrations/class-surecart-integration.php:112
 msgid "City"
 msgstr ""
 
 #: includes/integrations/class-fluentcrm-integration.php:231
-#: includes/integrations/class-surecart-integration.php:128
+#: includes/integrations/class-surecart-integration.php:116
 msgid "State"
 msgstr ""
 
 #: includes/integrations/class-fluentcrm-integration.php:235
-#: includes/integrations/class-surecart-integration.php:136
+#: includes/integrations/class-surecart-integration.php:124
 msgid "Postal Code"
 msgstr ""
 
 #: includes/integrations/class-fluentcrm-integration.php:239
-#: includes/integrations/class-surecart-integration.php:132
+#: includes/integrations/class-surecart-integration.php:120
 msgid "Country"
 msgstr ""
 
@@ -2030,7 +2063,7 @@ msgid "Send payment transaction information to SureContact"
 msgstr ""
 
 #: includes/integrations/class-latepoint-integration.php:279
-#: includes/integrations/class-surecart-integration.php:331
+#: includes/integrations/class-surecart-integration.php:319
 #: includes/integrations/class-woocommerce-integration.php:285
 msgid "Track Cancellations"
 msgstr ""
@@ -2052,7 +2085,7 @@ msgid "Location"
 msgstr ""
 
 #: includes/integrations/class-latepoint-integration.php:315
-#: includes/integrations/class-surecart-integration.php:356
+#: includes/integrations/class-surecart-integration.php:344
 #: includes/integrations/class-woocommerce-integration.php:408
 msgid "Coupon"
 msgstr ""
@@ -2082,7 +2115,7 @@ msgid "Booking No Show"
 msgstr ""
 
 #: includes/integrations/class-latepoint-integration.php:366
-#: includes/integrations/class-surecart-integration.php:391
+#: includes/integrations/class-surecart-integration.php:379
 #: includes/integrations/class-woocommerce-integration.php:444
 msgid "Applied"
 msgstr ""
@@ -2126,8 +2159,8 @@ msgstr ""
 
 #: includes/integrations/class-latepoint-integration.php:1610
 #: includes/integrations/class-latepoint-integration.php:1664
-#: includes/integrations/class-surecart-integration.php:2211
-#: includes/integrations/class-surecart-integration.php:2263
+#: includes/integrations/class-surecart-integration.php:2434
+#: includes/integrations/class-surecart-integration.php:2486
 #: includes/integrations/class-woocommerce-integration.php:2063
 #: includes/integrations/class-woocommerce-integration.php:2109
 msgid "All Coupons"
@@ -2182,38 +2215,38 @@ msgstr ""
 msgid "Untitled Video"
 msgstr ""
 
-#: includes/integrations/class-surecart-integration.php:73
+#: includes/integrations/class-surecart-integration.php:61
 msgid "Sync SureCart customer contact information and track order purchases. Note: SureCart automatically creates WordPress accounts for all customers."
 msgstr ""
 
-#: includes/integrations/class-surecart-integration.php:97
+#: includes/integrations/class-surecart-integration.php:85
 msgid "SureCart"
 msgstr ""
 
-#: includes/integrations/class-surecart-integration.php:318
+#: includes/integrations/class-surecart-integration.php:306
 msgid "Send detailed order information including subscription renewals to SureContact for revenue tracking and analytics"
 msgstr ""
 
-#: includes/integrations/class-surecart-integration.php:325
+#: includes/integrations/class-surecart-integration.php:313
 msgid "Send refund information to SureContact when purchases are refunded"
 msgstr ""
 
-#: includes/integrations/class-surecart-integration.php:332
+#: includes/integrations/class-surecart-integration.php:320
 msgid "Send cancellation information to SureContact when orders or subscriptions are cancelled"
 msgstr ""
 
-#: includes/integrations/class-surecart-integration.php:352
+#: includes/integrations/class-surecart-integration.php:340
 #: includes/integrations/class-woocommerce-integration.php:400
 msgid "Product"
 msgstr ""
 
-#: includes/integrations/class-surecart-integration.php:379
+#: includes/integrations/class-surecart-integration.php:367
 #: includes/integrations/class-woocommerce-integration.php:436
 msgid "Cancellation"
 msgstr ""
 
-#: includes/integrations/class-surecart-integration.php:2018
-#: includes/integrations/class-surecart-integration.php:2261
+#: includes/integrations/class-surecart-integration.php:2241
+#: includes/integrations/class-surecart-integration.php:2484
 #: includes/integrations/class-woocommerce-integration.php:1923
 #: includes/integrations/class-woocommerce-integration.php:2105
 msgid "All Products"
@@ -2273,7 +2306,7 @@ msgstr ""
 msgid "All Courses"
 msgstr ""
 
-#: includes/integrations/class-sureforms-integration.php:57
+#: includes/integrations/class-sureforms-integration.php:66
 msgid "Sync SureForms submissions with per-form field mapping"
 msgstr ""
 
@@ -2646,6 +2679,10 @@ msgstr ""
 #: includes/integrations/class-wpforms-integration.php:466
 #, php-format
 msgid "Entry synced to SureContact (contact UUID: %s)"
+msgstr ""
+
+#: includes/integrations/class-wsforms-integration.php:78
+msgid "Sync WS Form submissions with per-form field mapping"
 msgstr ""
 
 #: includes/traits/class-api-retry.php:179
@@ -3026,6 +3063,159 @@ msgstr ""
 msgid "Custom fields synced successfully!"
 msgstr ""
 
+#: src/components/addons/AddonsModal.jsx:26
+msgid "/mo"
+msgstr ""
+
+#: src/components/addons/AddonsModal.jsx:27
+msgid "/yr"
+msgstr ""
+
+#: src/components/addons/AddonsModal.jsx:28
+msgid " one-time"
+msgstr ""
+
+#: src/components/addons/AddonsModal.jsx:32
+msgid "Monthly"
+msgstr ""
+
+#: src/components/addons/AddonsModal.jsx:33
+msgid "Yearly"
+msgstr ""
+
+#: src/components/addons/AddonsModal.jsx:34
+msgid "Lifetime"
+msgstr ""
+
+#: src/components/addons/AddonsModal.jsx:79
+msgid "Processing..."
+msgstr ""
+
+#: src/components/addons/AddonsModal.jsx:86
+msgid "Payment methods: PayPal, Stripe, Visa"
+msgstr ""
+
+#: src/components/addons/AddonsModal.jsx:113
+msgid "Turn contacts into customers with Sales"
+msgstr ""
+
+#: src/components/addons/AddonsModal.jsx:114
+msgid "Deals, pipelines, tasks and conversations next to your contacts. Add it to any plan."
+msgstr ""
+
+#: src/components/addons/AddonsModal.jsx:116
+msgid "Sales is included in your plan"
+msgstr ""
+
+#: src/components/addons/AddonsModal.jsx:117
+msgid "You have everything Sales offers: deals, pipelines, tasks and conversations."
+msgstr ""
+
+#: src/components/addons/AddonsModal.jsx:119
+msgid "Ready to close more deals?"
+msgstr ""
+
+#: src/components/addons/AddonsModal.jsx:120
+msgid "Go unlimited with the Sales add-on: no caps on deals or pipelines, so your pipeline can keep growing."
+msgstr ""
+
+#: src/components/addons/AddonsModal.jsx:129
+msgid "No Sales plans available at this time."
+msgstr ""
+
+#: src/components/addons/AddonsModal.jsx:142
+msgid "Get Sales add-on"
+msgstr ""
+
+#: src/components/addons/AddonsModal.jsx:144
+msgid "Your current plan"
+msgstr ""
+
+#: src/components/addons/AddonsModal.jsx:146
+msgid "Included in your plan"
+msgstr ""
+
+#: src/components/addons/AddonsModal.jsx:165
+msgid "Current plan"
+msgstr ""
+
+#: src/components/addons/AddonsModal.jsx:189
+msgid "Only organization owners can buy add-ons. Ask your organization owner to add Sales to your plan."
+msgstr ""
+
+#: src/components/addons/AddonsModal.jsx:195
+msgid "Flat price per organization. All pricing is in USD. Your data is never deleted if you cancel."
+msgstr ""
+
+#: src/components/addons/AddonsModal.jsx:234
+msgid "Recommended"
+msgstr ""
+
+#: src/components/addons/AddonsModal.jsx:261
+#: src/components/addons/AddonsModal.jsx:294
+msgid "Get Started"
+msgstr ""
+
+#: src/components/addons/AddonsModal.jsx:271
+msgid "Best Value"
+msgstr ""
+
+#: src/components/addons/AddonsModal.jsx:308
+msgid "Email Delivery Built for You and Pay for What You Send."
+msgstr ""
+
+#: src/components/addons/AddonsModal.jsx:309
+msgid "No IP warming, no separate billing. Pick a monthly SMTP plan or buy non-expiring credits and start sending emails today."
+msgstr ""
+
+#: src/components/addons/AddonsModal.jsx:314
+msgid "Only organization owners can buy add-ons. Ask your organization owner to add SMTP to your plan."
+msgstr ""
+
+#: src/components/addons/AddonsModal.jsx:331
+msgid "OR"
+msgstr ""
+
+#: src/components/addons/AddonsModal.jsx:335
+msgid "One-time Credit Packs"
+msgstr ""
+
+#: src/components/addons/AddonsModal.jsx:349
+msgid "Could not load SMTP plans. Please try again."
+msgstr ""
+
+#: src/components/addons/AddonsModal.jsx:350
+msgid "No SMTP plans available at this time."
+msgstr ""
+
+#: src/components/addons/AddonsModal.jsx:357
+msgid "SureContact allows unlimited email sending on every plan when you connect your own SMTP."
+msgstr ""
+
+#: src/components/addons/AddonsModal.jsx:360
+msgid "All pricing is in USD. You can change plans or cancel your account at any time."
+msgstr ""
+
+#: src/components/addons/AddonsModal.jsx:420
+msgid "Try again"
+msgstr ""
+
+#: src/components/addons/AddonsModal.jsx:446
+msgid "Explore more with SureContact add-ons"
+msgstr ""
+
+#: src/components/addons/AddonsModal.jsx:449
+msgid "Add-on plans made to grow with you. Turn contacts into customers with Sales, or send at scale with SMTP, on top of the plan you already have."
+msgstr ""
+
+#: src/components/addons/AddonsModal.jsx:456
+msgid "Sales"
+msgstr ""
+
+#: src/components/addons/AddonsModal.jsx:457
+msgid "SMTP"
+msgstr ""
+
 #: src/components/AuthPage.jsx:67
 msgid "Capture leads with forms"
 msgstr ""
@@ -3068,7 +3258,7 @@ msgid "Automate your workflow"
 msgstr ""
 
 #: src/components/AuthPage.jsx:108
-msgid "Welcome series, abandoned carts, post-purchase follow-ups — running on autopilot."
+msgid "Welcome series, abandoned carts and post-purchase follow-ups, running on autopilot."
 msgstr ""
 
 #: src/components/AuthPage.jsx:113
@@ -3124,7 +3314,7 @@ msgid "built for WordPress"
 msgstr ""
 
 #: src/components/AuthPage.jsx:236
-msgid "Turn your WordPress visitors into customers. Capture leads with forms, sync contacts in real-time, and send beautiful campaigns — all without leaving your dashboard."
+msgid "Turn your WordPress visitors into customers. Capture leads with forms, sync contacts in real-time, and send beautiful campaigns, all without leaving your dashboard."
 msgstr ""
 
 #: src/components/AuthPage.jsx:245
@@ -3136,7 +3326,7 @@ msgid "Sign in"
 msgstr ""
 
 #: src/components/AuthPage.jsx:258
-#: src/screens/dashboard/Dashboard.jsx:274
+#: src/screens/dashboard/SetupScreen.jsx:229
 msgid "SureContact overview video"
 msgstr ""
 
@@ -3157,7 +3347,7 @@ msgid "?"
 msgstr ""
 
 #: src/components/AuthPage.jsx:279
-msgid "SureContact gives you everything you need to grow a list, send beautiful emails, and automate your follow-ups — natively inside WordPress."
+msgid "SureContact gives you everything you need to grow a list, send beautiful emails, and automate your follow-ups, natively inside WordPress."
 msgstr ""
 
 #: src/components/AuthPage.jsx:311
@@ -3169,7 +3359,7 @@ msgid "How it works"
 msgstr ""
 
 #: src/components/AuthPage.jsx:317
-msgid "From plugin activation to your first campaign — three steps, no friction."
+msgid "From plugin activation to your first campaign in three steps, no friction."
 msgstr ""
 
 #: src/components/AuthPage.jsx:324
@@ -3177,10 +3367,11 @@ msgid "Confirm your details"
 msgstr ""
 
 #: src/components/AuthPage.jsx:325
-msgid "Your name, email, and site URL are auto-filled from WordPress. Just confirm and continue — no signup form to fight with."
+msgid "Your name, email, and site URL are auto-filled from WordPress. Just confirm and continue. No signup form to fight with."
 msgstr ""
 
 #: src/components/AuthPage.jsx:328
+#: src/screens/dashboard/SetupScreen.jsx:74
 msgid "Sync your contacts"
 msgstr ""
 
@@ -3189,6 +3380,7 @@ msgid "SureContact pulls in existing WP users, WooCommerce customers, and form s
 msgstr ""
 
 #: src/components/AuthPage.jsx:332
+#: src/screens/dashboard/SetupScreen.jsx:92
 msgid "Send your first campaign"
 msgstr ""
 
@@ -3197,7 +3389,7 @@ msgid "Pick a template, drag in a few blocks, hit send. Or set up a welcome auto
 msgstr ""
 
 #: src/components/AuthPage.jsx:362
-#: src/components/NavMenu.jsx:23
+#: src/components/NavMenu.jsx:26
 #: src/screens/integrations/IntegrationsTableCard.jsx:1513
 msgid "Integrations"
 msgstr ""
@@ -3462,7 +3654,7 @@ msgstr ""
 
 #: src/components/CreateCustomFieldForm.jsx:342
 #: src/screens/contact-fields/components/CreateCustomFieldDialog.jsx:65
-#: src/screens/dashboard/Dashboard.jsx:306
+#: src/screens/dashboard/components/DisconnectButton.jsx:89
 #: src/screens/integrations/IntegrationSettings.jsx:553
 #: src/screens/integrations/IntegrationsTableCard.jsx:2094
 #: src/screens/logs/components/LogsHeader.jsx:92
@@ -3512,7 +3704,7 @@ msgid "Error syncing fields"
 msgstr ""
 
 #: src/components/CustomFieldSelect.jsx:133
-#: src/components/NavMenu.jsx:22
+#: src/components/NavMenu.jsx:25
 msgid "Contact Fields"
 msgstr ""
 
@@ -3632,6 +3824,7 @@ msgid "We're having trouble loading the %s. This could be due to a network issue
 msgstr ""
 
 #: src/components/ErrorBoundary.jsx:240
+#: src/screens/dashboard/Dashboard.jsx:127
 #: src/screens/logs/components/LogsTable.jsx:302
 msgid "Retry"
 msgstr ""
@@ -3672,34 +3865,43 @@ msgstr ""
 msgid "Sync Lists & Tags"
 msgstr ""
 
-#: src/components/NavMenu.jsx:24
+#: src/components/NavMenu.jsx:20
+msgid "New"
+msgstr ""
+
+#: src/components/NavMenu.jsx:27
 #: src/screens/sync-contacts/components/SyncContactsHeader.jsx:17
 msgid "Bulk Sync"
 msgstr ""
 
-#: src/components/NavMenu.jsx:25
+#: src/components/NavMenu.jsx:28
 msgid "Settings"
 msgstr ""
 
-#: src/components/NavMenu.jsx:26
+#: src/components/NavMenu.jsx:29
 #: src/screens/logs/components/LogsHeader.jsx:23
 msgid "Logs"
 msgstr ""
 
-#: src/components/NavMenu.jsx:146
+#: src/components/NavMenu.jsx:149
 msgid "Open navigation menu"
 msgstr ""
 
-#: src/components/NavMenu.jsx:167
+#: src/components/NavMenu.jsx:170
+#: src/components/NavMenu.jsx:230
+msgid "Add-ons"
+msgstr ""
+
+#: src/components/NavMenu.jsx:181
 msgid "Go to dashboard"
 msgstr ""
 
-#: src/components/NavMenu.jsx:188
+#: src/components/NavMenu.jsx:202
 msgid "Main navigation"
 msgstr ""
 
 #. translators: %s: version number
-#: src/components/NavMenu.jsx:217
+#: src/components/NavMenu.jsx:241
 #, js-format
 msgid "V %s"
 msgstr ""
@@ -3991,102 +4193,532 @@ msgstr ""
 msgid "Failed to load field mapping data. Please refresh the page and try again."
 msgstr ""
 
-#: src/screens/dashboard/Dashboard.jsx:45
+#. translators: %d: number of days
+#: src/screens/dashboard/components/AccountKpis.jsx:37
+#, js-format
+msgid "vs previous %d days"
+msgstr ""
+
+#: src/screens/dashboard/components/AccountKpis.jsx:42
+msgid "Key numbers"
+msgstr ""
+
+#: src/screens/dashboard/components/AccountKpis.jsx:44
+msgid "Total contacts"
+msgstr ""
+
+#: src/screens/dashboard/components/AccountKpis.jsx:47
+msgid "new in this period"
+msgstr ""
+
+#: src/screens/dashboard/components/AccountKpis.jsx:50
+msgid "Emails sent"
+msgstr ""
+
+#: src/screens/dashboard/components/AccountKpis.jsx:56
+msgid "Open rate"
+msgstr ""
+
+#: src/screens/dashboard/components/AccountKpis.jsx:62
+msgid "Click rate"
+msgstr ""
+
+#: src/screens/dashboard/components/AccountKpis.jsx:68
+msgid "Revenue tracked"
+msgstr ""
+
+#. translators: %s: number of orders
+#: src/screens/dashboard/components/AccountKpis.jsx:72
+#, js-format
+msgid "%s orders from your contacts"
+msgstr ""
+
+#: src/screens/dashboard/components/AutomationsCard.jsx:18
+msgid "Automations"
+msgstr ""
+
+#. translators: %d: number of running automations
+#: src/screens/dashboard/components/AutomationsCard.jsx:23
+#, js-format
+msgid "%d running"
+msgid_plural "%d running"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of runs
+#: src/screens/dashboard/components/AutomationsCard.jsx:44
+#, js-format
+msgid "%s runs"
+msgstr ""
+
+#: src/screens/dashboard/components/AutomationsCard.jsx:52
+msgid "No automation is running yet."
+msgstr ""
+
+#: src/screens/dashboard/components/AutomationsCard.jsx:55
+msgid "Manage automations →"
+msgstr ""
+
+#: src/screens/dashboard/components/AutomationsCard.jsx:55
+msgid "Browse ready-made automations →"
+msgstr ""
+
+#: src/screens/dashboard/components/DisconnectButton.jsx:36
 msgid "Disconnect failed"
 msgstr ""
 
-#: src/screens/dashboard/Dashboard.jsx:49
+#: src/screens/dashboard/components/DisconnectButton.jsx:40
 msgid "Disconnected"
 msgstr ""
 
-#: src/screens/dashboard/Dashboard.jsx:50
+#: src/screens/dashboard/components/DisconnectButton.jsx:41
 msgid "You have been disconnected."
 msgstr ""
 
-#: src/screens/dashboard/Dashboard.jsx:58
+#: src/screens/dashboard/components/DisconnectButton.jsx:49
 msgid "Disconnect Failed"
 msgstr ""
 
-#: src/screens/dashboard/Dashboard.jsx:59
+#: src/screens/dashboard/components/DisconnectButton.jsx:50
 msgid "Unable to disconnect"
 msgstr ""
 
-#: src/screens/dashboard/Dashboard.jsx:71
-msgid "VIP Support"
-msgstr ""
-
-#: src/screens/dashboard/Dashboard.jsx:76
-msgid "Help Center"
-msgstr ""
-
-#: src/screens/dashboard/Dashboard.jsx:81
-msgid "Join the Community"
-msgstr ""
-
-#: src/screens/dashboard/Dashboard.jsx:86
-msgid "Rate Us"
-msgstr ""
-
-#: src/screens/dashboard/Dashboard.jsx:106
-msgid "Welcome to SureContact"
-msgstr ""
-
-#: src/screens/dashboard/Dashboard.jsx:111
-msgid "SureContact is a comprehensive CRM platform that helps you manage customer relationships and data effectively. Connect your WordPress site to centralize customer information, track interactions, and streamline your business operations."
-msgstr ""
-
-#: src/screens/dashboard/Dashboard.jsx:116
-msgid "By visiting the CRM, you will be able to see all synced contacts and manage tags, lists, and custom fields. You can create beautiful campaigns and automations, along with many other features. Excited to get started? Please click the button below."
-msgstr ""
-
-#: src/screens/dashboard/Dashboard.jsx:127
-msgid "Visit CRM"
-msgstr ""
-
-#: src/screens/dashboard/Dashboard.jsx:136
-msgid "Read Full Guide"
-msgstr ""
-
-#: src/screens/dashboard/Dashboard.jsx:148
-msgid "Watch SureContact overview video"
-msgstr ""
-
-#: src/screens/dashboard/Dashboard.jsx:179
-msgid "Connection Status"
-msgstr ""
-
-#: src/screens/dashboard/Dashboard.jsx:184
-msgid "Your site is connected to SureContact"
-msgstr ""
-
-#: src/screens/dashboard/Dashboard.jsx:195
-msgid "Connected"
-msgstr ""
-
-#: src/screens/dashboard/Dashboard.jsx:196
-#: src/screens/dashboard/Dashboard.jsx:200
-#: src/screens/dashboard/Dashboard.jsx:314
+#: src/screens/dashboard/components/DisconnectButton.jsx:60
+#: src/screens/dashboard/components/DisconnectButton.jsx:65
+#: src/screens/dashboard/components/DisconnectButton.jsx:92
 msgid "Disconnect"
 msgstr ""
 
-#: src/screens/dashboard/Dashboard.jsx:228
-msgid "Quick Access"
-msgstr ""
-
-#: src/screens/dashboard/Dashboard.jsx:288
+#: src/screens/dashboard/components/DisconnectButton.jsx:75
 msgid "Disconnect from SureContact?"
 msgstr ""
 
-#: src/screens/dashboard/Dashboard.jsx:292
+#: src/screens/dashboard/components/DisconnectButton.jsx:79
 msgid "This will remove authentication and cached SureContact data from WordPress. You can reconnect anytime."
 msgstr ""
 
-#: src/screens/dashboard/Dashboard.jsx:297
+#: src/screens/dashboard/components/DisconnectButton.jsx:84
 msgid "Are you sure you want to disconnect your WordPress site from SureContact? This action will remove all cached data and authentication tokens."
 msgstr ""
 
-#: src/screens/dashboard/Dashboard.jsx:314
+#: src/screens/dashboard/components/DisconnectButton.jsx:92
 msgid "Disconnecting…"
+msgstr ""
+
+#: src/screens/dashboard/components/format.js:77
+#, js-format
+msgid "%1$s%2$s pts"
+msgstr ""
+
+#. translators: %d: minutes
+#: src/screens/dashboard/components/format.js:96
+#, js-format
+msgid "%d min ago"
+msgid_plural "%d min ago"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: hours
+#: src/screens/dashboard/components/format.js:101
+#, js-format
+msgid "%d hr ago"
+msgid_plural "%d hr ago"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: days
+#: src/screens/dashboard/components/format.js:105
+#, js-format
+msgid "%d day ago"
+msgid_plural "%d days ago"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of new contacts
+#: src/screens/dashboard/components/GrowthCard.jsx:27
+#, js-format
+msgid "%s new contact"
+msgid_plural "%s new contacts"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/screens/dashboard/components/GrowthCard.jsx:36
+msgid "Audience growth"
+msgstr ""
+
+#: src/screens/dashboard/components/GrowthCard.jsx:39
+msgid "View contacts →"
+msgstr ""
+
+#. translators: 1: number of new contacts, 2: number of days
+#: src/screens/dashboard/components/GrowthCard.jsx:47
+#, js-format
+msgid "%1$s new contacts in the last %2$d days"
+msgstr ""
+
+#: src/screens/dashboard/components/GrowthCard.jsx:55
+msgid "No new contacts in this period"
+msgstr ""
+
+#: src/screens/dashboard/components/GrowthCard.jsx:56
+msgid "New sign-ups, orders and form entries from your site will show up here."
+msgstr ""
+
+#. translators: 1: number of new contacts, 2: number of days
+#: src/screens/dashboard/components/GrowthCard.jsx:72
+#, js-format
+msgid "Bar chart: %1$s new contacts over %2$d days"
+msgstr ""
+
+#: src/screens/dashboard/components/HelpLinks.jsx:14
+msgid "Help"
+msgstr ""
+
+#: src/screens/dashboard/components/LastCampaignCard.jsx:25
+msgid "Last campaign"
+msgstr ""
+
+#. translators: %s: date the campaign was sent
+#: src/screens/dashboard/components/LastCampaignCard.jsx:30
+#, js-format
+msgid "Sent %s"
+msgstr ""
+
+#: src/screens/dashboard/components/LastCampaignCard.jsx:44
+msgid "Recipients"
+msgstr ""
+
+#: src/screens/dashboard/components/LastCampaignCard.jsx:45
+msgid "Opened"
+msgstr ""
+
+#: src/screens/dashboard/components/LastCampaignCard.jsx:46
+msgid "Clicked"
+msgstr ""
+
+#: src/screens/dashboard/components/LastCampaignCard.jsx:49
+msgid "See all campaigns →"
+msgstr ""
+
+#: src/screens/dashboard/components/LastCampaignCard.jsx:54
+msgid "No campaign sent yet."
+msgstr ""
+
+#: src/screens/dashboard/components/LastCampaignCard.jsx:56
+msgid "Create your first campaign →"
+msgstr ""
+
+#. translators: %s: amount used
+#: src/screens/dashboard/components/PlanUsageCard.jsx:27
+#, js-format
+msgid "%s of unlimited"
+msgstr ""
+
+#. translators: 1: amount used, 2: plan limit
+#: src/screens/dashboard/components/PlanUsageCard.jsx:32
+#, js-format
+msgid "%1$s of %2$s"
+msgstr ""
+
+#: src/screens/dashboard/components/PlanUsageCard.jsx:58
+msgid "Plan & usage"
+msgstr ""
+
+#: src/screens/dashboard/components/PlanUsageCard.jsx:62
+msgid "Emails this month"
+msgstr ""
+
+#. translators: %d: percent of the contact limit used
+#: src/screens/dashboard/components/PlanUsageCard.jsx:67
+#, js-format
+msgid "You have used %d%% of your contact limit. New contacts pause at 100%%."
+msgstr ""
+
+#: src/screens/dashboard/components/PlanUsageCard.jsx:74
+#: src/screens/sync-contacts/PlanLimitNotice.jsx:58
+msgid "Upgrade plan"
+msgstr ""
+
+#: src/screens/dashboard/components/PlanUsageCard.jsx:77
+msgid "See add-ons"
+msgstr ""
+
+#: src/screens/dashboard/components/QuickAccess.jsx:15
+msgid "VIP Support"
+msgstr ""
+
+#: src/screens/dashboard/components/QuickAccess.jsx:16
+msgid "Help Center"
+msgstr ""
+
+#: src/screens/dashboard/components/QuickAccess.jsx:17
+msgid "Join the Community"
+msgstr ""
+
+#: src/screens/dashboard/components/QuickAccess.jsx:18
+msgid "Rate Us"
+msgstr ""
+
+#: src/screens/dashboard/components/QuickAccess.jsx:30
+msgid "Quick Access"
+msgstr ""
+
+#: src/screens/dashboard/components/QuickActions.jsx:18
+msgid "Send a campaign"
+msgstr ""
+
+#: src/screens/dashboard/components/QuickActions.jsx:18
+msgid "Email your contacts"
+msgstr ""
+
+#: src/screens/dashboard/components/QuickActions.jsx:19
+msgid "Build an automation"
+msgstr ""
+
+#: src/screens/dashboard/components/QuickActions.jsx:19
+msgid "Welcome emails, abandoned carts"
+msgstr ""
+
+#: src/screens/dashboard/components/QuickActions.jsx:20
+msgid "Sync existing contacts"
+msgstr ""
+
+#: src/screens/dashboard/components/QuickActions.jsx:20
+msgid "Bulk Sync from this site"
+msgstr ""
+
+#: src/screens/dashboard/components/QuickActions.jsx:21
+msgid "Create a form"
+msgstr ""
+
+#: src/screens/dashboard/components/QuickActions.jsx:21
+msgid "Grow your list"
+msgstr ""
+
+#: src/screens/dashboard/components/QuickActions.jsx:25
+msgid "Quick actions"
+msgstr ""
+
+#: src/screens/dashboard/components/RecentContactsCard.jsx:21
+#: src/screens/dashboard/components/ThisSiteCard.jsx:39
+msgid "This site"
+msgstr ""
+
+#: src/screens/dashboard/components/RecentContactsCard.jsx:38
+msgid "Newest contacts from this site"
+msgstr ""
+
+#: src/screens/dashboard/components/ThisSiteCard.jsx:55
+msgid "No integrations are turned on."
+msgstr ""
+
+#: src/screens/dashboard/components/ThisSiteCard.jsx:56
+msgid "Turn one on"
+msgstr ""
+
+#: src/screens/dashboard/components/ThisSiteCard.jsx:61
+#: src/screens/sync-contacts/JobHistory.jsx:21
+#: src/screens/sync-contacts/JobHistory.jsx:36
+#: src/screens/sync-contacts/JobProgress.jsx:99
+#: src/screens/sync-contacts/JobProgress.jsx:128
+msgid "Synced"
+msgstr ""
+
+#: src/screens/dashboard/components/ThisSiteCard.jsx:62
+msgid "Waiting"
+msgstr ""
+
+#: src/screens/dashboard/components/ThisSiteCard.jsx:63
+#: src/screens/logs/components/LogsFilter.jsx:15
+#: src/screens/logs/components/LogsStats.jsx:53
+#: src/screens/sync-contacts/JobHistory.jsx:24
+#: src/screens/sync-contacts/JobHistory.jsx:38
+#: src/screens/sync-contacts/JobProgress.jsx:113
+#: src/screens/sync-contacts/JobProgress.jsx:146
+msgid "Failed"
+msgstr ""
+
+#: src/screens/dashboard/components/ThisSiteCard.jsx:65
+msgid "From the sync log on this site."
+msgstr ""
+
+#. translators: %d: number of failed syncs
+#: src/screens/dashboard/components/ThisSiteCard.jsx:71
+#, js-format
+msgid "Review %d failed syncs in Logs →"
+msgstr ""
+
+#: src/screens/dashboard/Dashboard.jsx:33
+msgid "Last 7 days"
+msgstr ""
+
+#: src/screens/dashboard/Dashboard.jsx:34
+msgid "Last 30 days"
+msgstr ""
+
+#: src/screens/dashboard/Dashboard.jsx:35
+msgid "Last 90 days"
+msgstr ""
+
+#. translators: %s: the admin's first name
+#: src/screens/dashboard/Dashboard.jsx:69
+#, js-format
+msgid "Welcome back, %s"
+msgstr ""
+
+#: src/screens/dashboard/Dashboard.jsx:72
+msgid "Welcome back"
+msgstr ""
+
+#: src/screens/dashboard/Dashboard.jsx:84
+msgid "Your site is connected to SureContact"
+msgstr ""
+
+#: src/screens/dashboard/Dashboard.jsx:85
+#: src/screens/dashboard/SetupScreen.jsx:121
+msgid "Connected"
+msgstr ""
+
+#: src/screens/dashboard/Dashboard.jsx:92
+msgid "Showing"
+msgstr ""
+
+#: src/screens/dashboard/Dashboard.jsx:96
+msgid "Date range"
+msgstr ""
+
+#: src/screens/dashboard/Dashboard.jsx:115
+#: src/screens/dashboard/SetupScreen.jsx:136
+msgid "Open SureContact"
+msgstr ""
+
+#: src/screens/dashboard/Dashboard.jsx:124
+msgid "Account numbers could not load"
+msgstr ""
+
+#: src/screens/dashboard/Dashboard.jsx:125
+msgid "SureContact did not respond. Cards using this site's data are still shown below."
+msgstr ""
+
+#: src/screens/dashboard/Dashboard.jsx:127
+#: src/screens/logs/components/LogsHeader.jsx:104
+msgid "Retrying…"
+msgstr ""
+
+#: src/screens/dashboard/SetupScreen.jsx:58
+msgid "Connect your site"
+msgstr ""
+
+#: src/screens/dashboard/SetupScreen.jsx:59
+msgid "Done. This site is linked to your SureContact workspace."
+msgstr ""
+
+#: src/screens/dashboard/SetupScreen.jsx:64
+msgid "Turn on an integration"
+msgstr ""
+
+#: src/screens/dashboard/SetupScreen.jsx:66
+msgid "Done. Contacts are coming in from your site."
+msgstr ""
+
+#: src/screens/dashboard/SetupScreen.jsx:67
+msgid "Choose which plugins send contacts to SureContact, like WooCommerce or your forms."
+msgstr ""
+
+#: src/screens/dashboard/SetupScreen.jsx:69
+msgid "Set up integrations"
+msgstr ""
+
+#: src/screens/dashboard/SetupScreen.jsx:76
+msgid "Done. Your first contacts are in SureContact."
+msgstr ""
+
+#: src/screens/dashboard/SetupScreen.jsx:77
+msgid "Bring in the customers, users and subscribers you already have."
+msgstr ""
+
+#: src/screens/dashboard/SetupScreen.jsx:79
+msgid "Start Bulk Sync"
+msgstr ""
+
+#: src/screens/dashboard/SetupScreen.jsx:84
+msgid "Turn on your first automation"
+msgstr ""
+
+#: src/screens/dashboard/SetupScreen.jsx:85
+msgid "Welcome new contacts or recover abandoned carts automatically."
+msgstr ""
+
+#: src/screens/dashboard/SetupScreen.jsx:87
+msgid "Browse automations"
+msgstr ""
+
+#: src/screens/dashboard/SetupScreen.jsx:93
+msgid "Pick a template and email your contacts."
+msgstr ""
+
+#: src/screens/dashboard/SetupScreen.jsx:95
+msgid "Create campaign"
+msgstr ""
+
+#: src/screens/dashboard/SetupScreen.jsx:109
+msgid "Could not skip setup. Please try again."
+msgstr ""
+
+#: src/screens/dashboard/SetupScreen.jsx:118
+msgid "Welcome to SureContact"
+msgstr ""
+
+#: src/screens/dashboard/SetupScreen.jsx:120
+msgid "A couple of steps and your contacts start syncing on their own."
+msgstr ""
+
+#: src/screens/dashboard/SetupScreen.jsx:127
+msgid "Skip setup, go to dashboard"
+msgstr ""
+
+#: src/screens/dashboard/SetupScreen.jsx:145
+msgid "Get set up"
+msgstr ""
+
+#. translators: 1: steps done, 2: total required steps
+#: src/screens/dashboard/SetupScreen.jsx:149
+#, js-format
+msgid "%1$d of %2$d done"
+msgstr ""
+
+#: src/screens/dashboard/SetupScreen.jsx:161
+msgid "Setup progress"
+msgstr ""
+
+#: src/screens/dashboard/SetupScreen.jsx:174
+#: src/screens/integrations/IntegrationsTableCard.jsx:1964
+#: src/screens/integrations/IntegrationsTableCard.jsx:1982
+msgid "Optional"
+msgstr ""
+
+#: src/screens/dashboard/SetupScreen.jsx:199
+msgid "Found on this site"
+msgstr ""
+
+#: src/screens/dashboard/SetupScreen.jsx:200
+msgid "These plugins can send contacts to SureContact."
+msgstr ""
+
+#: src/screens/dashboard/SetupScreen.jsx:202
+msgid "No supported plugins found yet. WordPress user sign-ups can still sync."
+msgstr ""
+
+#: src/screens/dashboard/SetupScreen.jsx:216
+msgid "Active"
+msgstr ""
+
+#: src/screens/dashboard/SetupScreen.jsx:216
+msgid "Not set up"
+msgstr ""
+
+#: src/screens/dashboard/SetupScreen.jsx:224
+msgid "See how it works"
 msgstr ""
 
 #: src/screens/integrations/components/IntegrationNoticeBanner.jsx:33
@@ -4582,11 +5214,6 @@ msgstr ""
 msgid "Title"
 msgstr ""
 
-#: src/screens/integrations/IntegrationsTableCard.jsx:1964
-#: src/screens/integrations/IntegrationsTableCard.jsx:1982
-msgid "Optional"
-msgstr ""
-
 #: src/screens/integrations/IntegrationsTableCard.jsx:1969
 msgid "Enter a title for this rule"
 msgstr ""
@@ -4665,15 +5292,6 @@ msgstr ""
 msgid "Error"
 msgstr ""
 
-#: src/screens/logs/components/LogsFilter.jsx:15
-#: src/screens/logs/components/LogsStats.jsx:53
-#: src/screens/sync-contacts/JobHistory.jsx:24
-#: src/screens/sync-contacts/JobHistory.jsx:38
-#: src/screens/sync-contacts/JobProgress.jsx:113
-#: src/screens/sync-contacts/JobProgress.jsx:146
-msgid "Failed"
-msgstr ""
-
 #: src/screens/logs/components/LogsFilter.jsx:16
 #: src/screens/sync-contacts/JobHistory.jsx:14
 #: src/screens/sync-contacts/JobProgress.jsx:43
@@ -4715,10 +5333,6 @@ msgstr ""
 
 #: src/screens/logs/components/LogsHeader.jsx:82
 msgid "This will reset all failed and errored entries and queue them for retry via background processing."
-msgstr ""
-
-#: src/screens/logs/components/LogsHeader.jsx:104
-msgid "Retrying…"
 msgstr ""
 
 #: src/screens/logs/components/LogsHeader.jsx:104
@@ -4934,13 +5548,6 @@ msgstr ""
 msgid "Cancelled"
 msgstr ""
 
-#: src/screens/sync-contacts/JobHistory.jsx:21
-#: src/screens/sync-contacts/JobHistory.jsx:36
-#: src/screens/sync-contacts/JobProgress.jsx:99
-#: src/screens/sync-contacts/JobProgress.jsx:128
-msgid "Synced"
-msgstr ""
-
 #: src/screens/sync-contacts/JobHistory.jsx:23
 #: src/screens/sync-contacts/JobProgress.jsx:140
 msgid "Updated"
@@ -5031,65 +5638,77 @@ msgstr ""
 msgid "Started: %s"
 msgstr ""
 
+#: src/screens/sync-contacts/PlanLimitNotice.jsx:42
+msgid "Contact sync paused"
+msgstr ""
+
+#: src/screens/sync-contacts/PlanLimitNotice.jsx:43
+msgid "Plan limit reached"
+msgstr ""
+
+#: src/screens/sync-contacts/PlanLimitNotice.jsx:50
+msgid "Your plan’s limit is full, so the rest of your contacts are waiting to sync. Upgrade your plan to keep syncing."
+msgstr ""
+
 #: src/screens/sync-contacts/SyncActions.jsx:86
 msgid "A sync job is already running. Please wait for it to complete before starting a new one."
 msgstr ""
 
-#: src/screens/sync-contacts/SyncContacts.jsx:41
+#: src/screens/sync-contacts/SyncContacts.jsx:42
 msgid "Sync in Progress"
 msgstr ""
 
-#: src/screens/sync-contacts/SyncContacts.jsx:41
+#: src/screens/sync-contacts/SyncContacts.jsx:42
 msgid "A sync job is currently running in the background"
 msgstr ""
 
-#: src/screens/sync-contacts/SyncContacts.jsx:69
+#: src/screens/sync-contacts/SyncContacts.jsx:70
 msgid "Sync Completed"
 msgstr ""
 
 #. translators: 1: synced count, 2: created count, 3: updated count, 4: failed count
-#: src/screens/sync-contacts/SyncContacts.jsx:70
+#: src/screens/sync-contacts/SyncContacts.jsx:71
 #, js-format
 msgid "%1$s records synced (%2$s created, %3$s updated, %4$s failed)"
 msgstr ""
 
-#: src/screens/sync-contacts/SyncContacts.jsx:73
+#: src/screens/sync-contacts/SyncContacts.jsx:74
 msgid "Sync Cancelled"
 msgstr ""
 
-#: src/screens/sync-contacts/SyncContacts.jsx:73
+#: src/screens/sync-contacts/SyncContacts.jsx:74
 msgid "Sync job was cancelled"
 msgstr ""
 
-#: src/screens/sync-contacts/SyncContacts.jsx:75
+#: src/screens/sync-contacts/SyncContacts.jsx:76
 msgid "Sync Timeout"
 msgstr ""
 
-#: src/screens/sync-contacts/SyncContacts.jsx:75
+#: src/screens/sync-contacts/SyncContacts.jsx:76
 msgid "Sync job timed out after 30 minutes. Please try again or contact support."
 msgstr ""
 
-#: src/screens/sync-contacts/SyncContacts.jsx:77
-#: src/screens/sync-contacts/SyncContacts.jsx:102
+#: src/screens/sync-contacts/SyncContacts.jsx:78
+#: src/screens/sync-contacts/SyncContacts.jsx:103
 msgid "Sync Failed"
 msgstr ""
 
-#: src/screens/sync-contacts/SyncContacts.jsx:77
+#: src/screens/sync-contacts/SyncContacts.jsx:78
 msgid "Sync job failed. Please try again or contact support."
 msgstr ""
 
-#: src/screens/sync-contacts/SyncContacts.jsx:95
+#: src/screens/sync-contacts/SyncContacts.jsx:96
 msgid "Nothing to Sync"
 msgstr ""
 
-#: src/screens/sync-contacts/SyncContacts.jsx:95
+#: src/screens/sync-contacts/SyncContacts.jsx:96
 msgid "No records found to sync"
 msgstr ""
 
-#: src/screens/sync-contacts/SyncContacts.jsx:100
+#: src/screens/sync-contacts/SyncContacts.jsx:101
 msgid "Sync Started"
 msgstr ""
 
-#: src/screens/sync-contacts/SyncContacts.jsx:100
+#: src/screens/sync-contacts/SyncContacts.jsx:101
 msgid "Sync job started successfully!"
 msgstr ""

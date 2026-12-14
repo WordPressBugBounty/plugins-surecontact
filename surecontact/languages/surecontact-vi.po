@@ -14,20 +14,10 @@ msgstr ""
 "X-Domain: surecontact\n"
 "X-Generator: WP-CLI 2.12.0\n"
 
-#. Plugin Name of the plugin
-#: surecontact.php
-msgid "SureContact – Newsletters, Email Marketing, Automation, Revenue Tracking & CRM"
-msgstr "SureContact – Bản tin, Tiếp thị Email, Tự động hóa, Theo dõi Doanh thu & CRM"
-
 #. Plugin URI of the plugin
 #: surecontact.php
 msgid "https://surecontact.com"
 msgstr "https://surecontact.com"
-
-#. Description of the plugin
-#: surecontact.php
-msgid "Send newsletters, set up email automations, manage contacts and track ecommerce revenue in a CRM for WordPress."
-msgstr "Gửi bản tin, thiết lập tự động hóa email, quản lý liên hệ và theo dõi doanh thu thương mại điện tử trong một CRM cho WordPress."
 
 #. Author of the plugin
 #: surecontact.php
@@ -445,7 +435,7 @@ msgstr "SureContact đã được kết nối."
 
 #: includes/admin/class-admin-menu.php:81
 #: includes/admin/class-admin-menu.php:82
-#: src/components/NavMenu.jsx:21
+#: src/components/NavMenu.jsx:24
 msgid "Dashboard"
 msgstr "Bảng điều khiển"
 
@@ -770,48 +760,48 @@ msgstr "Mục trong hàng đợi đã được xóa."
 msgid "%d queue items deleted."
 msgstr "%d mục trong hàng đợi đã bị xóa."
 
-#: includes/api-wp/class-rest-controller.php:173
+#: includes/api-wp/class-rest-controller.php:174
 msgid "Authorization header is required."
 msgstr "Header ủy quyền là bắt buộc."
 
-#: includes/api-wp/class-rest-controller.php:182
+#: includes/api-wp/class-rest-controller.php:183
 msgid "Invalid authorization header format. Expected: Bearer {token}"
 msgstr "Định dạng header ủy quyền không hợp lệ. Mong đợi: Bearer {token}"
 
-#: includes/api-wp/class-rest-controller.php:196
+#: includes/api-wp/class-rest-controller.php:197
 msgid "No active connection found."
 msgstr "Không tìm thấy kết nối hoạt động."
 
-#: includes/api-wp/class-rest-controller.php:205
+#: includes/api-wp/class-rest-controller.php:206
 msgid "Invalid bearer token."
 msgstr "Token bearer không hợp lệ."
 
-#: includes/api-wp/class-rest-controller.php:246
+#: includes/api-wp/class-rest-controller.php:247
 msgid "Name must be between 1 and 60 characters."
 msgstr "Tên phải nằm trong khoảng từ 1 đến 60 ký tự."
 
-#: includes/api-wp/class-rest-controller.php:266
+#: includes/api-wp/class-rest-controller.php:267
 #: includes/class-auth-manager.php:367
 msgid "A valid email address is required."
 msgstr "Một địa chỉ email hợp lệ là bắt buộc."
 
-#: includes/api-wp/class-rest-controller.php:293
+#: includes/api-wp/class-rest-controller.php:294
 msgid "This site is already connected to SureContact."
 msgstr "Trang web này đã được kết nối với SureContact."
 
-#: includes/api-wp/class-rest-controller.php:311
+#: includes/api-wp/class-rest-controller.php:312
 msgid "Account created and connected to SureContact."
 msgstr "Tài khoản đã được tạo và kết nối với SureContact."
 
-#: includes/api-wp/class-rest-controller.php:329
+#: includes/api-wp/class-rest-controller.php:330
 msgid "Successfully disconnected from SureContact."
 msgstr "Ngắt kết nối khỏi SureContact thành công."
 
-#: includes/api-wp/class-rest-controller.php:354
+#: includes/api-wp/class-rest-controller.php:355
 msgid "Workspace UUID does not match."
 msgstr "UUID không gian làm việc không khớp."
 
-#: includes/api-wp/class-rest-controller.php:364
+#: includes/api-wp/class-rest-controller.php:365
 msgid "Connection successfully disconnected by SaaS platform."
 msgstr "Kết nối đã được ngắt kết nối thành công bởi nền tảng SaaS."
 
@@ -1165,25 +1155,25 @@ msgid "%s ago"
 msgstr "%s trước"
 
 #. translators: %1$s: provided slug, %2$s: comma-separated valid slugs
-#: includes/class-integrations-loader.php:834
+#: includes/class-integrations-loader.php:843
 #, php-format
 msgid "Integration not found: \"%1$s\". Available integrations: %2$s"
 msgstr "Không tìm thấy tích hợp: \"%1$s\". Các tích hợp có sẵn: %2$s"
 
 #. translators: %1$s: provided item type, %2$s: comma-separated valid types
-#: includes/class-integrations-loader.php:859
+#: includes/class-integrations-loader.php:868
 #, php-format
 msgid "Invalid item type \"%1$s\". Valid types: %2$s"
 msgstr "Loại mục không hợp lệ \"%1$s\". Các loại hợp lệ: %2$s"
 
 #. translators: %1$s: provided item ID, %2$s: item type
-#: includes/class-integrations-loader.php:879
+#: includes/class-integrations-loader.php:888
 #, php-format
 msgid "Item ID \"%1$s\" not found for item type \"%2$s\"."
 msgstr "ID mục \"%1$s\" không tìm thấy cho loại mục \"%2$s\"."
 
 #. translators: %1$s: provided event, %2$s: item type, %3$s: comma-separated valid events
-#: includes/class-integrations-loader.php:899
+#: includes/class-integrations-loader.php:908
 #, php-format
 msgid "Invalid event \"%1$s\" for item type \"%2$s\". Valid events: %3$s"
 msgstr "Sự kiện không hợp lệ \"%1$s\" cho loại mục \"%2$s\". Các sự kiện hợp lệ: %3$s"
@@ -1238,68 +1228,68 @@ msgstr "Hoàn tiền Mua hàng"
 msgid "Sync Custom Field"
 msgstr "Đồng bộ Trường tùy chỉnh"
 
-#: includes/class-queue-manager.php:142
+#: includes/class-queue-manager.php:177
 msgid "This log entry is not an API request and cannot be retried."
 msgstr "Mục nhật ký này không phải là yêu cầu API và không thể thử lại."
 
-#: includes/class-queue-manager.php:146
+#: includes/class-queue-manager.php:181
 msgid "Retry failed. Check the log entry for details."
 msgstr "Thử lại thất bại. Kiểm tra mục nhật ký để biết thêm chi tiết."
 
-#: includes/class-saas-client.php:247
-#: includes/class-saas-client.php:310
-#: includes/class-saas-client.php:374
-#: includes/class-saas-client.php:491
+#: includes/class-saas-client.php:301
+#: includes/class-saas-client.php:367
+#: includes/class-saas-client.php:431
+#: includes/class-saas-client.php:548
 msgid "Invalid JSON response from API"
 msgstr "Phản hồi JSON không hợp lệ từ API"
 
 #. translators: %s: exception message
-#: includes/class-saas-client.php:255
-#: includes/class-saas-client.php:318
-#: includes/class-saas-client.php:382
-#: includes/class-saas-client.php:435
-#: includes/class-saas-client.php:499
+#: includes/class-saas-client.php:309
+#: includes/class-saas-client.php:375
+#: includes/class-saas-client.php:439
+#: includes/class-saas-client.php:492
+#: includes/class-saas-client.php:556
 #, php-format
 msgid "Exception during API request: %s"
 msgstr "Ngoại lệ trong yêu cầu API: %s"
 
 #. translators: %d: HTTP status code
-#: includes/class-saas-client.php:556
+#: includes/class-saas-client.php:613
 #, php-format
 msgid "Request failed (error %d). Please try again."
 msgstr "Yêu cầu thất bại (lỗi %d). Vui lòng thử lại."
 
-#: includes/integrations/class-base-integration.php:1164
+#: includes/integrations/class-base-integration.php:1227
 #: includes/integrations/class-fluentcrm-integration.php:338
 msgid "Add to Lists"
 msgstr "Thêm vào Danh sách"
 
-#: includes/integrations/class-base-integration.php:1165
+#: includes/integrations/class-base-integration.php:1228
 msgid "Select lists to add contacts to"
 msgstr "Chọn danh sách để thêm liên hệ"
 
-#: includes/integrations/class-base-integration.php:1170
+#: includes/integrations/class-base-integration.php:1233
 #: includes/integrations/class-fluentcrm-integration.php:344
 msgid "Add Tags"
 msgstr "Thêm Thẻ"
 
-#: includes/integrations/class-base-integration.php:1171
+#: includes/integrations/class-base-integration.php:1234
 msgid "Select tags to add to contacts"
 msgstr "Chọn thẻ để thêm vào liên hệ"
 
-#: includes/integrations/class-base-integration.php:1176
+#: includes/integrations/class-base-integration.php:1239
 msgid "Remove from Lists"
 msgstr "Xóa khỏi Danh sách"
 
-#: includes/integrations/class-base-integration.php:1177
+#: includes/integrations/class-base-integration.php:1240
 msgid "Select lists to remove contacts from"
 msgstr "Chọn danh sách để xóa liên hệ"
 
-#: includes/integrations/class-base-integration.php:1182
+#: includes/integrations/class-base-integration.php:1245
 msgid "Remove Tags"
 msgstr "Xóa Thẻ"
 
-#: includes/integrations/class-base-integration.php:1183
+#: includes/integrations/class-base-integration.php:1246
 msgid "Select tags to remove from contacts"
 msgstr "Chọn thẻ để xóa khỏi liên hệ"
 
@@ -1464,43 +1454,47 @@ msgstr "Đồng bộ các biểu mẫu Contact Form 7 với ánh xạ trường 
 
 #: includes/integrations/class-contact-form-7-integration.php:87
 #: includes/integrations/class-elementor-forms-integration.php:277
-#: includes/integrations/class-fluent-forms-integration.php:66
+#: includes/integrations/class-fluent-forms-integration.php:86
 #: includes/integrations/class-gravity-forms-integration.php:130
 #: includes/integrations/class-jetformbuilder-integration.php:90
-#: includes/integrations/class-sureforms-integration.php:85
+#: includes/integrations/class-sureforms-integration.php:94
 #: includes/integrations/class-wpforms-integration.php:80
+#: includes/integrations/class-wsforms-integration.php:106
 msgid "Form"
 msgstr "Biểu mẫu"
 
 #: includes/integrations/class-contact-form-7-integration.php:106
 #: includes/integrations/class-convert-pro-integration.php:138
 #: includes/integrations/class-elementor-forms-integration.php:296
-#: includes/integrations/class-fluent-forms-integration.php:85
+#: includes/integrations/class-fluent-forms-integration.php:105
 #: includes/integrations/class-gravity-forms-integration.php:149
 #: includes/integrations/class-jetformbuilder-integration.php:109
-#: includes/integrations/class-sureforms-integration.php:104
+#: includes/integrations/class-sureforms-integration.php:113
 #: includes/integrations/class-wpforms-integration.php:99
+#: includes/integrations/class-wsforms-integration.php:125
 msgid "Submission"
 msgstr "Gửi đi"
 
 #: includes/integrations/class-contact-form-7-integration.php:132
 #: includes/integrations/class-convert-pro-integration.php:159
 #: includes/integrations/class-elementor-forms-integration.php:319
-#: includes/integrations/class-fluent-forms-integration.php:109
+#: includes/integrations/class-fluent-forms-integration.php:129
 #: includes/integrations/class-gravity-forms-integration.php:175
 #: includes/integrations/class-jetformbuilder-integration.php:131
-#: includes/integrations/class-sureforms-integration.php:130
+#: includes/integrations/class-sureforms-integration.php:139
 #: includes/integrations/class-wpforms-integration.php:125
+#: includes/integrations/class-wsforms-integration.php:151
 msgid "Field Mapping"
 msgstr "Ánh xạ trường"
 
 #: includes/integrations/class-contact-form-7-integration.php:133
 #: includes/integrations/class-elementor-forms-integration.php:320
-#: includes/integrations/class-fluent-forms-integration.php:110
+#: includes/integrations/class-fluent-forms-integration.php:130
 #: includes/integrations/class-gravity-forms-integration.php:176
 #: includes/integrations/class-jetformbuilder-integration.php:132
-#: includes/integrations/class-sureforms-integration.php:131
+#: includes/integrations/class-sureforms-integration.php:140
 #: includes/integrations/class-wpforms-integration.php:126
+#: includes/integrations/class-wsforms-integration.php:152
 msgid "Map form fields to CRM fields. At minimum, you should map the email field."
 msgstr "Ánh xạ các trường biểu mẫu với các trường CRM. Tối thiểu, bạn nên ánh xạ trường email."
 
@@ -1522,7 +1516,7 @@ msgstr "Đồng bộ thông tin liên hệ khách hàng Easy Digital Downloads v
 
 #: includes/integrations/class-edd-integration.php:90
 #: includes/integrations/class-latepoint-integration.php:265
-#: includes/integrations/class-surecart-integration.php:317
+#: includes/integrations/class-surecart-integration.php:305
 #: includes/integrations/class-woocommerce-integration.php:271
 msgid "Track Order Data"
 msgstr "Theo dõi dữ liệu đơn hàng"
@@ -1533,7 +1527,7 @@ msgstr "Gửi thông tin chi tiết đơn hàng (sản phẩm, số lượng, ng
 
 #: includes/integrations/class-edd-integration.php:97
 #: includes/integrations/class-latepoint-integration.php:286
-#: includes/integrations/class-surecart-integration.php:324
+#: includes/integrations/class-surecart-integration.php:312
 #: includes/integrations/class-woocommerce-integration.php:278
 msgid "Track Refunds"
 msgstr "Theo dõi hoàn tiền"
@@ -1622,13 +1616,13 @@ msgid "Discount Code"
 msgstr "Mã Giảm Giá"
 
 #: includes/integrations/class-edd-integration.php:204
-#: includes/integrations/class-surecart-integration.php:375
+#: includes/integrations/class-surecart-integration.php:363
 #: includes/integrations/class-woocommerce-integration.php:428
 msgid "Purchase"
 msgstr "Mua hàng"
 
 #: includes/integrations/class-edd-integration.php:208
-#: includes/integrations/class-surecart-integration.php:383
+#: includes/integrations/class-surecart-integration.php:371
 #: includes/integrations/class-woocommerce-integration.php:432
 msgid "Refund"
 msgstr "Hoàn trả"
@@ -1682,14 +1676,14 @@ msgstr "Không thể lấy trạng thái công việc"
 
 #: includes/integrations/class-edd-order-sync.php:487
 #: includes/integrations/class-latepoint-integration.php:704
-#: includes/integrations/class-surecart-integration.php:1479
+#: includes/integrations/class-surecart-integration.php:1684
 #: includes/integrations/class-surecart-order-sync.php:528
 #: includes/integrations/class-woocommerce-order-sync.php:481
 msgid "Order cancelled"
 msgstr "Đơn hàng đã bị hủy"
 
 #: includes/integrations/class-edd-order-sync.php:557
-#: includes/integrations/class-surecart-integration.php:1315
+#: includes/integrations/class-surecart-integration.php:1520
 #: includes/integrations/class-surecart-order-sync.php:598
 #: includes/integrations/class-woocommerce-order-sync.php:539
 msgid "Order refunded"
@@ -1699,7 +1693,7 @@ msgstr "Đơn hàng đã hoàn trả"
 msgid "Sync Elementor Forms submissions with per-form field mapping"
 msgstr "Đồng bộ hóa các lượt gửi mẫu Elementor với ánh xạ trường theo mẫu"
 
-#: includes/integrations/class-fluent-forms-integration.php:39
+#: includes/integrations/class-fluent-forms-integration.php:59
 msgid "Sync Fluent Forms submissions with per-form field mapping"
 msgstr "Đồng bộ hóa các lượt gửi mẫu Fluent Forms với ánh xạ trường theo mẫu"
 
@@ -1728,6 +1722,7 @@ msgid "Failed to retrieve job status."
 msgstr "Không lấy được trạng thái công việc."
 
 #: includes/integrations/class-fluentcrm-contact-sync.php:88
+#: src/screens/dashboard/components/PlanUsageCard.jsx:61
 msgid "Contacts"
 msgstr "Danh bạ"
 
@@ -1793,37 +1788,37 @@ msgstr "Email"
 
 #: includes/integrations/class-fluentcrm-integration.php:215
 #: includes/integrations/class-latepoint-integration.php:125
-#: includes/integrations/class-surecart-integration.php:140
+#: includes/integrations/class-surecart-integration.php:128
 msgid "Phone"
 msgstr "Điện thoại"
 
 #: includes/integrations/class-fluentcrm-integration.php:219
-#: includes/integrations/class-surecart-integration.php:116
+#: includes/integrations/class-surecart-integration.php:104
 msgid "Address Line 1"
 msgstr "Địa chỉ dòng 1"
 
 #: includes/integrations/class-fluentcrm-integration.php:223
-#: includes/integrations/class-surecart-integration.php:120
+#: includes/integrations/class-surecart-integration.php:108
 msgid "Address Line 2"
 msgstr "Địa chỉ dòng 2"
 
 #: includes/integrations/class-fluentcrm-integration.php:227
-#: includes/integrations/class-surecart-integration.php:124
+#: includes/integrations/class-surecart-integration.php:112
 msgid "City"
 msgstr "Thành phố"
 
 #: includes/integrations/class-fluentcrm-integration.php:231
-#: includes/integrations/class-surecart-integration.php:128
+#: includes/integrations/class-surecart-integration.php:116
 msgid "State"
 msgstr "Tiểu bang"
 
 #: includes/integrations/class-fluentcrm-integration.php:235
-#: includes/integrations/class-surecart-integration.php:136
+#: includes/integrations/class-surecart-integration.php:124
 msgid "Postal Code"
 msgstr "Mã bưu điện"
 
 #: includes/integrations/class-fluentcrm-integration.php:239
-#: includes/integrations/class-surecart-integration.php:132
+#: includes/integrations/class-surecart-integration.php:120
 msgid "Country"
 msgstr "Quốc gia"
 
@@ -2018,7 +2013,7 @@ msgid "Send payment transaction information to SureContact"
 msgstr "Gửi thông tin giao dịch thanh toán đến SureContact"
 
 #: includes/integrations/class-latepoint-integration.php:279
-#: includes/integrations/class-surecart-integration.php:331
+#: includes/integrations/class-surecart-integration.php:319
 #: includes/integrations/class-woocommerce-integration.php:285
 msgid "Track Cancellations"
 msgstr "Theo dõi Hủy"
@@ -2040,7 +2035,7 @@ msgid "Location"
 msgstr "Vị trí"
 
 #: includes/integrations/class-latepoint-integration.php:315
-#: includes/integrations/class-surecart-integration.php:356
+#: includes/integrations/class-surecart-integration.php:344
 #: includes/integrations/class-woocommerce-integration.php:408
 msgid "Coupon"
 msgstr "Mã giảm giá"
@@ -2070,7 +2065,7 @@ msgid "Booking No Show"
 msgstr "Booking không có mặt"
 
 #: includes/integrations/class-latepoint-integration.php:366
-#: includes/integrations/class-surecart-integration.php:391
+#: includes/integrations/class-surecart-integration.php:379
 #: includes/integrations/class-woocommerce-integration.php:444
 msgid "Applied"
 msgstr "Đã áp dụng"
@@ -2114,8 +2109,8 @@ msgstr "Địa điểm không tiêu đề"
 
 #: includes/integrations/class-latepoint-integration.php:1610
 #: includes/integrations/class-latepoint-integration.php:1664
-#: includes/integrations/class-surecart-integration.php:2211
-#: includes/integrations/class-surecart-integration.php:2263
+#: includes/integrations/class-surecart-integration.php:2434
+#: includes/integrations/class-surecart-integration.php:2486
 #: includes/integrations/class-woocommerce-integration.php:2063
 #: includes/integrations/class-woocommerce-integration.php:2109
 msgid "All Coupons"
@@ -2170,38 +2165,38 @@ msgstr "Tất cả các Video"
 msgid "Untitled Video"
 msgstr "Video không tiêu đề"
 
-#: includes/integrations/class-surecart-integration.php:73
+#: includes/integrations/class-surecart-integration.php:61
 msgid "Sync SureCart customer contact information and track order purchases. Note: SureCart automatically creates WordPress accounts for all customers."
 msgstr "Đồng bộ hóa thông tin liên hệ khách hàng SureCart và theo dõi đơn hàng. Lưu ý: SureCart tự động tạo tài khoản WordPress cho tất cả khách hàng."
 
-#: includes/integrations/class-surecart-integration.php:97
+#: includes/integrations/class-surecart-integration.php:85
 msgid "SureCart"
 msgstr "SureCart"
 
-#: includes/integrations/class-surecart-integration.php:318
+#: includes/integrations/class-surecart-integration.php:306
 msgid "Send detailed order information including subscription renewals to SureContact for revenue tracking and analytics"
 msgstr "Gửi thông tin đơn hàng chi tiết bao gồm gia hạn đăng ký đến SureContact để theo dõi doanh thu và phân tích"
 
-#: includes/integrations/class-surecart-integration.php:325
+#: includes/integrations/class-surecart-integration.php:313
 msgid "Send refund information to SureContact when purchases are refunded"
 msgstr "Gửi thông tin hoàn tiền đến SureContact khi các đơn hàng được hoàn tiền"
 
-#: includes/integrations/class-surecart-integration.php:332
+#: includes/integrations/class-surecart-integration.php:320
 msgid "Send cancellation information to SureContact when orders or subscriptions are cancelled"
 msgstr "Gửi thông tin hủy bỏ đến SureContact khi các đơn hàng hoặc đăng ký bị hủy"
 
-#: includes/integrations/class-surecart-integration.php:352
+#: includes/integrations/class-surecart-integration.php:340
 #: includes/integrations/class-woocommerce-integration.php:400
 msgid "Product"
 msgstr "Sản phẩm"
 
-#: includes/integrations/class-surecart-integration.php:379
+#: includes/integrations/class-surecart-integration.php:367
 #: includes/integrations/class-woocommerce-integration.php:436
 msgid "Cancellation"
 msgstr "Hủy Bỏ"
 
-#: includes/integrations/class-surecart-integration.php:2018
-#: includes/integrations/class-surecart-integration.php:2261
+#: includes/integrations/class-surecart-integration.php:2241
+#: includes/integrations/class-surecart-integration.php:2484
 #: includes/integrations/class-woocommerce-integration.php:1923
 #: includes/integrations/class-woocommerce-integration.php:2105
 msgid "All Products"
@@ -2261,7 +2256,7 @@ msgstr "Tất cả Không gian"
 msgid "All Courses"
 msgstr "Tất cả Khóa học"
 
-#: includes/integrations/class-sureforms-integration.php:57
+#: includes/integrations/class-sureforms-integration.php:66
 msgid "Sync SureForms submissions with per-form field mapping"
 msgstr "Đồng bộ hóa các gửi SureForms với bản đồ trường theo từng mẫu"
 
@@ -3055,10 +3050,6 @@ msgstr "Chào mừng"
 msgid "Automate your workflow"
 msgstr "Tự động hóa quy trình làm việc của bạn"
 
-#: src/components/AuthPage.jsx:108
-msgid "Welcome series, abandoned carts, post-purchase follow-ups — running on autopilot."
-msgstr "Chuỗi chào mừng, giỏ hàng bị bỏ quên, theo dõi sau khi mua hàng — chạy tự động."
-
 #: src/components/AuthPage.jsx:113
 msgid "Signup"
 msgstr "Đăng ký"
@@ -3111,10 +3102,6 @@ msgstr "Tiếp thị qua email & CRM "
 msgid "built for WordPress"
 msgstr "được xây dựng cho WordPress"
 
-#: src/components/AuthPage.jsx:236
-msgid "Turn your WordPress visitors into customers. Capture leads with forms, sync contacts in real-time, and send beautiful campaigns — all without leaving your dashboard."
-msgstr "Biến khách truy cập WordPress của bạn thành khách hàng. Thu thập khách hàng tiềm năng bằng biểu mẫu, đồng bộ hóa liên hệ theo thời gian thực, và gửi chiến dịch đẹp mắt — tất cả đều không rời khỏi bảng điều khiển của bạn."
-
 #: src/components/AuthPage.jsx:245
 msgid "Already have an account?"
 msgstr "Đã có tài khoản?"
@@ -3124,7 +3111,7 @@ msgid "Sign in"
 msgstr "Đăng nhập"
 
 #: src/components/AuthPage.jsx:258
-#: src/screens/dashboard/Dashboard.jsx:274
+#: src/screens/dashboard/SetupScreen.jsx:229
 msgid "SureContact overview video"
 msgstr "Video tổng quan về SureContact"
 
@@ -3144,10 +3131,6 @@ msgstr "thực sự dễ dàng"
 msgid "?"
 msgstr "?"
 
-#: src/components/AuthPage.jsx:279
-msgid "SureContact gives you everything you need to grow a list, send beautiful emails, and automate your follow-ups — natively inside WordPress."
-msgstr "SureContact cung cấp cho bạn mọi thứ bạn cần để phát triển danh sách, gửi email đẹp, và tự động hóa các theo dõi của bạn — một cách tự nhiên trong WordPress."
-
 #: src/components/AuthPage.jsx:311
 msgid "Get started in minutes"
 msgstr "Bắt đầu chỉ trong vài phút"
@@ -3156,19 +3139,12 @@ msgstr "Bắt đầu chỉ trong vài phút"
 msgid "How it works"
 msgstr "Cách thức hoạt động"
 
-#: src/components/AuthPage.jsx:317
-msgid "From plugin activation to your first campaign — three steps, no friction."
-msgstr "Từ việc kích hoạt plugin đến chiến dịch đầu tiên của bạn — ba bước, không trục trặc."
-
 #: src/components/AuthPage.jsx:324
 msgid "Confirm your details"
 msgstr "Xác nhận thông tin của bạn"
 
-#: src/components/AuthPage.jsx:325
-msgid "Your name, email, and site URL are auto-filled from WordPress. Just confirm and continue — no signup form to fight with."
-msgstr "Tên, email và URL trang của bạn được tự động điền từ WordPress. Chỉ cần xác nhận và tiếp tục — không có biểu mẫu đăng ký nào để tranh cãi."
-
 #: src/components/AuthPage.jsx:328
+#: src/screens/dashboard/SetupScreen.jsx:74
 msgid "Sync your contacts"
 msgstr "Đồng bộ danh bạ của bạn"
 
@@ -3177,6 +3153,7 @@ msgid "SureContact pulls in existing WP users, WooCommerce customers, and form s
 msgstr "SureContact tự động kéo người dùng WP hiện có, khách hàng WooCommerce và các form gửi. Đồng bộ hai chiều giữ mọi thứ luôn mới."
 
 #: src/components/AuthPage.jsx:332
+#: src/screens/dashboard/SetupScreen.jsx:92
 msgid "Send your first campaign"
 msgstr "Gửi chiến dịch đầu tiên của bạn"
 
@@ -3185,7 +3162,7 @@ msgid "Pick a template, drag in a few blocks, hit send. Or set up a welcome auto
 msgstr "Chọn một mẫu, kéo một vài khối vào, nhấn gửi. Hoặc thiết lập một tự động chào mừng chạy khi bạn ngủ."
 
 #: src/components/AuthPage.jsx:362
-#: src/components/NavMenu.jsx:23
+#: src/components/NavMenu.jsx:26
 #: src/screens/integrations/IntegrationsTableCard.jsx:1513
 msgid "Integrations"
 msgstr "Tích hợp"
@@ -3450,7 +3427,7 @@ msgstr "Thêm tùy chọn"
 
 #: src/components/CreateCustomFieldForm.jsx:342
 #: src/screens/contact-fields/components/CreateCustomFieldDialog.jsx:65
-#: src/screens/dashboard/Dashboard.jsx:306
+#: src/screens/dashboard/components/DisconnectButton.jsx:89
 #: src/screens/integrations/IntegrationSettings.jsx:553
 #: src/screens/integrations/IntegrationsTableCard.jsx:2094
 #: src/screens/logs/components/LogsHeader.jsx:92
@@ -3500,7 +3477,7 @@ msgid "Error syncing fields"
 msgstr "Lỗi đồng bộ hóa các trường"
 
 #: src/components/CustomFieldSelect.jsx:133
-#: src/components/NavMenu.jsx:22
+#: src/components/NavMenu.jsx:25
 msgid "Contact Fields"
 msgstr "Trường liên hệ"
 
@@ -3620,6 +3597,7 @@ msgid "We're having trouble loading the %s. This could be due to a network issue
 msgstr "Chúng tôi gặp khó khăn khi tải %s. Điều này có thể do vấn đề mạng hoặc máy chủ."
 
 #: src/components/ErrorBoundary.jsx:240
+#: src/screens/dashboard/Dashboard.jsx:127
 #: src/screens/logs/components/LogsTable.jsx:302
 msgid "Retry"
 msgstr "Thử lại"
@@ -3660,34 +3638,34 @@ msgstr "Không có danh sách nào"
 msgid "Sync Lists & Tags"
 msgstr "Đồng bộ danh sách & thẻ"
 
-#: src/components/NavMenu.jsx:24
+#: src/components/NavMenu.jsx:27
 #: src/screens/sync-contacts/components/SyncContactsHeader.jsx:17
 msgid "Bulk Sync"
 msgstr "Đồng bộ hàng loạt"
 
-#: src/components/NavMenu.jsx:25
+#: src/components/NavMenu.jsx:28
 msgid "Settings"
 msgstr "Cài đặt"
 
-#: src/components/NavMenu.jsx:26
+#: src/components/NavMenu.jsx:29
 #: src/screens/logs/components/LogsHeader.jsx:23
 msgid "Logs"
 msgstr "Nhật ký"
 
-#: src/components/NavMenu.jsx:146
+#: src/components/NavMenu.jsx:149
 msgid "Open navigation menu"
 msgstr "Mở menu điều hướng"
 
-#: src/components/NavMenu.jsx:167
+#: src/components/NavMenu.jsx:181
 msgid "Go to dashboard"
 msgstr "Đi đến bảng điều khiển"
 
-#: src/components/NavMenu.jsx:188
+#: src/components/NavMenu.jsx:202
 msgid "Main navigation"
 msgstr "Điều hướng chính"
 
 #. translators: %s: version number
-#: src/components/NavMenu.jsx:217
+#: src/components/NavMenu.jsx:241
 #, js-format
 msgid "V %s"
 msgstr "V %s"
@@ -3979,101 +3957,78 @@ msgstr "Lỗi Tải Dữ liệu"
 msgid "Failed to load field mapping data. Please refresh the page and try again."
 msgstr "Không thể tải dữ liệu bản đồ trường. Vui lòng làm mới trang và thử lại."
 
-#: src/screens/dashboard/Dashboard.jsx:45
+#: src/screens/dashboard/components/DisconnectButton.jsx:36
 msgid "Disconnect failed"
 msgstr "Ngắt kết nối thất bại"
 
-#: src/screens/dashboard/Dashboard.jsx:49
+#: src/screens/dashboard/components/DisconnectButton.jsx:40
 msgid "Disconnected"
 msgstr "Ngắt kết nối"
 
-#: src/screens/dashboard/Dashboard.jsx:50
+#: src/screens/dashboard/components/DisconnectButton.jsx:41
 msgid "You have been disconnected."
 msgstr "Bạn đã bị ngắt kết nối."
 
-#: src/screens/dashboard/Dashboard.jsx:58
+#: src/screens/dashboard/components/DisconnectButton.jsx:49
 msgid "Disconnect Failed"
 msgstr "Ngắt kết nối thất bại"
 
-#: src/screens/dashboard/Dashboard.jsx:59
+#: src/screens/dashboard/components/DisconnectButton.jsx:50
 msgid "Unable to disconnect"
 msgstr "Không thể ngắt kết nối"
 
-#: src/screens/dashboard/Dashboard.jsx:71
+#: src/screens/dashboard/components/QuickAccess.jsx:15
 msgid "VIP Support"
 msgstr "Hỗ trợ VIP"
 
-#: src/screens/dashboard/Dashboard.jsx:76
+#: src/screens/dashboard/components/QuickAccess.jsx:16
 msgid "Help Center"
 msgstr "Trung tâm hỗ trợ"
 
-#: src/screens/dashboard/Dashboard.jsx:81
+#: src/screens/dashboard/components/QuickAccess.jsx:17
 msgid "Join the Community"
 msgstr "Tham gia cộng đồng"
 
-#: src/screens/dashboard/Dashboard.jsx:86
+#: src/screens/dashboard/components/QuickAccess.jsx:18
 msgid "Rate Us"
 msgstr "Đánh giá chúng tôi"
 
-#: src/screens/dashboard/Dashboard.jsx:106
+#: src/screens/dashboard/SetupScreen.jsx:118
 msgid "Welcome to SureContact"
 msgstr "Chào mừng đến với SureContact"
 
-#: src/screens/dashboard/Dashboard.jsx:111
-msgid "SureContact is a comprehensive CRM platform that helps you manage customer relationships and data effectively. Connect your WordPress site to centralize customer information, track interactions, and streamline your business operations."
-msgstr "SureContact là một nền tảng CRM toàn diện giúp bạn quản lý mối quan hệ và dữ liệu khách hàng một cách hiệu quả. Kết nối trang WordPress của bạn để tập trung thông tin khách hàng, theo dõi các tương tác và tối ưu hóa hoạt động kinh doanh."
-
-#: src/screens/dashboard/Dashboard.jsx:116
-msgid "By visiting the CRM, you will be able to see all synced contacts and manage tags, lists, and custom fields. You can create beautiful campaigns and automations, along with many other features. Excited to get started? Please click the button below."
-msgstr "Bằng cách truy cập CRM, bạn sẽ có thể xem tất cả các liên hệ đã đồng bộ và quản lý thẻ, danh sách và trường tùy chỉnh. Bạn có thể tạo các chiến dịch đẹp mắt và tự động hóa, cùng với nhiều tính năng khác. Háo hức để bắt đầu? Vui lòng nhấn nút bên dưới."
-
-#: src/screens/dashboard/Dashboard.jsx:127
-msgid "Visit CRM"
-msgstr "Truy cập CRM"
-
-#: src/screens/dashboard/Dashboard.jsx:136
-msgid "Read Full Guide"
-msgstr "Đọc hướng dẫn đầy đủ"
-
-#: src/screens/dashboard/Dashboard.jsx:148
-msgid "Watch SureContact overview video"
-msgstr "Xem video tổng quan về SureContact"
-
-#: src/screens/dashboard/Dashboard.jsx:179
-msgid "Connection Status"
-msgstr "Trạng thái kết nối"
-
-#: src/screens/dashboard/Dashboard.jsx:184
+#: src/screens/dashboard/Dashboard.jsx:84
 msgid "Your site is connected to SureContact"
 msgstr "Trang web của bạn đã kết nối với SureContact"
 
-#: src/screens/dashboard/Dashboard.jsx:195
+#: src/screens/dashboard/Dashboard.jsx:85
+#: src/screens/dashboard/SetupScreen.jsx:121
 msgid "Connected"
 msgstr "Đã kết nối"
 
-#: src/screens/dashboard/Dashboard.jsx:196
-#: src/screens/dashboard/Dashboard.jsx:200
-#: src/screens/dashboard/Dashboard.jsx:314
+#: src/screens/dashboard/components/DisconnectButton.jsx:60
+#: src/screens/dashboard/components/DisconnectButton.jsx:65
+#: src/screens/dashboard/components/DisconnectButton.jsx:92
 msgid "Disconnect"
 msgstr "Ngắt kết nối"
 
-#: src/screens/dashboard/Dashboard.jsx:228
+#: src/screens/dashboard/components/QuickAccess.jsx:30
 msgid "Quick Access"
 msgstr "Truy cập nhanh"
 
-#: src/screens/dashboard/Dashboard.jsx:288
+#: src/screens/dashboard/components/DisconnectButton.jsx:75
 msgid "Disconnect from SureContact?"
 msgstr "Ngắt kết nối từ SureContact?"
 
-#: src/screens/dashboard/Dashboard.jsx:292
+#: src/screens/dashboard/components/DisconnectButton.jsx:79
 msgid "This will remove authentication and cached SureContact data from WordPress. You can reconnect anytime."
 msgstr "Điều này sẽ xóa xác thực và dữ liệu SureContact đã lưu cache từ WordPress. Bạn có thể kết nối lại bất cứ lúc nào."
 
-#: src/screens/dashboard/Dashboard.jsx:297
+#: src/screens/dashboard/components/DisconnectButton.jsx:84
 msgid "Are you sure you want to disconnect your WordPress site from SureContact? This action will remove all cached data and authentication tokens."
 msgstr "Bạn có chắc chắn muốn ngắt kết nối trang WordPress của mình khỏi SureContact không? Hành động này sẽ xóa tất cả dữ liệu đã lưu cache và mã xác thực."
 
-#: src/screens/dashboard/Dashboard.jsx:314
+#: src/screens/dashboard/components/DisconnectButton.jsx:92
 msgid "Disconnecting…"
 msgstr "Ngắt kết nối…"
 
@@ -4570,6 +4525,7 @@ msgstr "Chọn sự kiện sẽ kích hoạt những hành động này."
 msgid "Title"
 msgstr "Tiêu đề"
 
+#: src/screens/dashboard/SetupScreen.jsx:174
 #: src/screens/integrations/IntegrationsTableCard.jsx:1964
 #: src/screens/integrations/IntegrationsTableCard.jsx:1982
 msgid "Optional"
@@ -4653,6 +4609,7 @@ msgstr "Thành công"
 msgid "Error"
 msgstr "Lỗi"
 
+#: src/screens/dashboard/components/ThisSiteCard.jsx:63
 #: src/screens/logs/components/LogsFilter.jsx:15
 #: src/screens/logs/components/LogsStats.jsx:53
 #: src/screens/sync-contacts/JobHistory.jsx:24
@@ -4705,6 +4662,7 @@ msgstr "Thử lại tất cả đã thất bại?"
 msgid "This will reset all failed and errored entries and queue them for retry via background processing."
 msgstr "Điều này sẽ thiết lập lại tất cả các mục thất bại và có lỗi và xếp hàng để thử lại qua xử lý nền."
 
+#: src/screens/dashboard/Dashboard.jsx:127
 #: src/screens/logs/components/LogsHeader.jsx:104
 msgid "Retrying…"
 msgstr "Đang thử lại…"
@@ -4922,6 +4880,7 @@ msgstr "Đã xếp hàng"
 msgid "Cancelled"
 msgstr "Đã hủy"
 
+#: src/screens/dashboard/components/ThisSiteCard.jsx:61
 #: src/screens/sync-contacts/JobHistory.jsx:21
 #: src/screens/sync-contacts/JobHistory.jsx:36
 #: src/screens/sync-contacts/JobProgress.jsx:99
@@ -5023,61 +4982,716 @@ msgstr "Đã bắt đầu: %s"
 msgid "A sync job is already running. Please wait for it to complete before starting a new one."
 msgstr "Một công việc đồng bộ đang chạy. Vui lòng đợi nó hoàn thành trước khi bắt đầu một cái mới."
 
-#: src/screens/sync-contacts/SyncContacts.jsx:41
+#: src/screens/sync-contacts/SyncContacts.jsx:42
 msgid "Sync in Progress"
 msgstr "Đang đồng bộ"
 
-#: src/screens/sync-contacts/SyncContacts.jsx:41
+#: src/screens/sync-contacts/SyncContacts.jsx:42
 msgid "A sync job is currently running in the background"
 msgstr "Một công việc đồng bộ hiện đang chạy ở nền"
 
-#: src/screens/sync-contacts/SyncContacts.jsx:69
+#: src/screens/sync-contacts/SyncContacts.jsx:70
 msgid "Sync Completed"
 msgstr "Đồng bộ đã hoàn thành"
 
 #. translators: 1: synced count, 2: created count, 3: updated count, 4: failed count
-#: src/screens/sync-contacts/SyncContacts.jsx:70
+#: src/screens/sync-contacts/SyncContacts.jsx:71
 #, js-format
 msgid "%1$s records synced (%2$s created, %3$s updated, %4$s failed)"
 msgstr "%1$s hồ sơ đã đồng bộ (%2$s tạo, %3$s cập nhật, %4$s thất bại)"
 
-#: src/screens/sync-contacts/SyncContacts.jsx:73
+#: src/screens/sync-contacts/SyncContacts.jsx:74
 msgid "Sync Cancelled"
 msgstr "Đồng bộ đã bị hủy"
 
-#: src/screens/sync-contacts/SyncContacts.jsx:73
+#: src/screens/sync-contacts/SyncContacts.jsx:74
 msgid "Sync job was cancelled"
 msgstr "Công việc đồng bộ đã bị hủy"
 
-#: src/screens/sync-contacts/SyncContacts.jsx:75
+#: src/screens/sync-contacts/SyncContacts.jsx:76
 msgid "Sync Timeout"
 msgstr "Thời gian đồng bộ"
 
-#: src/screens/sync-contacts/SyncContacts.jsx:75
+#: src/screens/sync-contacts/SyncContacts.jsx:76
 msgid "Sync job timed out after 30 minutes. Please try again or contact support."
 msgstr "Công việc đồng bộ đã hết thời gian sau 30 phút. Vui lòng thử lại hoặc liên hệ với bộ phận hỗ trợ."
 
-#: src/screens/sync-contacts/SyncContacts.jsx:77
-#: src/screens/sync-contacts/SyncContacts.jsx:102
+#: src/screens/sync-contacts/SyncContacts.jsx:78
+#: src/screens/sync-contacts/SyncContacts.jsx:103
 msgid "Sync Failed"
 msgstr "Đồng bộ thất bại"
 
-#: src/screens/sync-contacts/SyncContacts.jsx:77
+#: src/screens/sync-contacts/SyncContacts.jsx:78
 msgid "Sync job failed. Please try again or contact support."
 msgstr "Công việc đồng bộ thất bại. Vui lòng thử lại hoặc liên hệ với bộ phận hỗ trợ."
 
-#: src/screens/sync-contacts/SyncContacts.jsx:95
+#: src/screens/sync-contacts/SyncContacts.jsx:96
 msgid "Nothing to Sync"
 msgstr "Không có gì để đồng bộ"
 
-#: src/screens/sync-contacts/SyncContacts.jsx:95
+#: src/screens/sync-contacts/SyncContacts.jsx:96
 msgid "No records found to sync"
 msgstr "Không tìm thấy hồ sơ nào để đồng bộ"
 
-#: src/screens/sync-contacts/SyncContacts.jsx:100
+#: src/screens/sync-contacts/SyncContacts.jsx:101
 msgid "Sync Started"
 msgstr "Đã bắt đầu đồng bộ"
 
-#: src/screens/sync-contacts/SyncContacts.jsx:100
+#: src/screens/sync-contacts/SyncContacts.jsx:101
 msgid "Sync job started successfully!"
 msgstr "Công việc đồng bộ đã bắt đầu thành công!"
+
+#. Plugin Name of the plugin
+#: surecontact.php
+msgid "SureContact – CRM, Email Marketing & Automation"
+msgstr "SureContact – CRM, Tiếp thị qua email & Tự động hóa"
+
+#. Description of the plugin
+#: surecontact.php
+msgid "A WordPress CRM plugin to manage contacts, capture leads, send email campaigns, and automate follow-ups with SureContact."
+msgstr "Plugin CRM cho WordPress giúp quản lý danh bạ, thu thập khách hàng tiềm năng, gửi chiến dịch email và tự động theo dõi với SureContact."
+
+#: includes/api-wp/class-addons-api.php:185
+#: src/components/addons/AddonsModal.jsx:418
+msgid "Could not load add-ons. Please try again."
+msgstr "Không thể tải tiện ích bổ sung. Vui lòng thử lại."
+
+#: includes/api-wp/class-addons-api.php:265
+msgid "This add-on is not available."
+msgstr "Tiện ích bổ sung này không khả dụng."
+
+#: includes/api-wp/class-addons-api.php:275
+#: src/components/addons/AddonsModal.jsx:70
+msgid "Unable to create checkout link. Please try again."
+msgstr "Không thể tạo liên kết thanh toán. Vui lòng thử lại."
+
+#: includes/api-wp/class-addons-api.php:361
+#: includes/class-dashboard-overview.php:96
+#: includes/class-dashboard-overview.php:126
+msgid "Connect your site to SureContact first."
+msgstr "Hãy kết nối trang web của bạn với SureContact trước."
+
+#: includes/class-dashboard-overview.php:107
+msgid "Account numbers are not available right now."
+msgstr "Số liệu tài khoản hiện không khả dụng."
+
+#: includes/class-dashboard-overview.php:137
+msgid "Recent contacts are not available right now."
+msgstr "Liên hệ gần đây hiện không khả dụng."
+
+#: includes/integrations/class-wsforms-integration.php:78
+msgid "Sync WS Form submissions with per-form field mapping"
+msgstr "Đồng bộ các lượt gửi WS Form với ánh xạ trường theo từng biểu mẫu"
+
+#: src/components/addons/AddonsModal.jsx:26
+msgid "/mo"
+msgstr "/tháng"
+
+#: src/components/addons/AddonsModal.jsx:27
+msgid "/yr"
+msgstr "/năm"
+
+#: src/components/addons/AddonsModal.jsx:28
+msgid " one-time"
+msgstr " một lần"
+
+#: src/components/addons/AddonsModal.jsx:32
+msgid "Monthly"
+msgstr "Hàng tháng"
+
+#: src/components/addons/AddonsModal.jsx:33
+msgid "Yearly"
+msgstr "Hàng năm"
+
+#: src/components/addons/AddonsModal.jsx:34
+msgid "Lifetime"
+msgstr "Trọn đời"
+
+#: src/components/addons/AddonsModal.jsx:79
+msgid "Processing..."
+msgstr "Đang xử lý..."
+
+#: src/components/addons/AddonsModal.jsx:86
+msgid "Payment methods: PayPal, Stripe, Visa"
+msgstr "Phương thức thanh toán: PayPal, Stripe, Visa"
+
+#: src/components/addons/AddonsModal.jsx:113
+msgid "Turn contacts into customers with Sales"
+msgstr "Biến liên hệ thành khách hàng với Sales"
+
+#: src/components/addons/AddonsModal.jsx:114
+msgid "Deals, pipelines, tasks and conversations next to your contacts. Add it to any plan."
+msgstr "Giao dịch, quy trình bán hàng, công việc và hội thoại ngay cạnh danh bạ của bạn. Thêm vào bất kỳ gói nào."
+
+#: src/components/addons/AddonsModal.jsx:116
+msgid "Sales is included in your plan"
+msgstr "Sales đã có trong gói của bạn"
+
+#: src/components/addons/AddonsModal.jsx:117
+msgid "You have everything Sales offers: deals, pipelines, tasks and conversations."
+msgstr "Bạn có mọi thứ Sales cung cấp: giao dịch, quy trình bán hàng, công việc và hội thoại."
+
+#: src/components/addons/AddonsModal.jsx:119
+msgid "Ready to close more deals?"
+msgstr "Sẵn sàng chốt thêm giao dịch?"
+
+#: src/components/addons/AddonsModal.jsx:120
+msgid "Go unlimited with the Sales add-on: no caps on deals or pipelines, so your pipeline can keep growing."
+msgstr "Không giới hạn với tiện ích bổ sung Sales: không giới hạn giao dịch hay quy trình bán hàng, để doanh số của bạn tiếp tục tăng trưởng."
+
+#: src/components/addons/AddonsModal.jsx:129
+msgid "No Sales plans available at this time."
+msgstr "Hiện không có gói Sales nào."
+
+#: src/components/addons/AddonsModal.jsx:142
+msgid "Get Sales add-on"
+msgstr "Nhận tiện ích bổ sung Sales"
+
+#: src/components/addons/AddonsModal.jsx:144
+msgid "Your current plan"
+msgstr "Gói hiện tại của bạn"
+
+#: src/components/addons/AddonsModal.jsx:146
+msgid "Included in your plan"
+msgstr "Đã bao gồm trong gói của bạn"
+
+#: src/components/addons/AddonsModal.jsx:165
+msgid "Current plan"
+msgstr "Gói hiện tại"
+
+#: src/components/addons/AddonsModal.jsx:189
+msgid "Only organization owners can buy add-ons. Ask your organization owner to add Sales to your plan."
+msgstr "Chỉ chủ sở hữu tổ chức mới có thể mua tiện ích bổ sung. Hãy đề nghị chủ sở hữu tổ chức thêm Sales vào gói của bạn."
+
+#: src/components/addons/AddonsModal.jsx:195
+msgid "Flat price per organization. All pricing is in USD. Your data is never deleted if you cancel."
+msgstr "Giá cố định cho mỗi tổ chức. Mọi mức giá đều tính bằng USD. Dữ liệu của bạn không bao giờ bị xóa nếu bạn hủy."
+
+#: src/components/addons/AddonsModal.jsx:234
+msgid "Recommended"
+msgstr "Đề xuất"
+
+#: src/components/addons/AddonsModal.jsx:261
+#: src/components/addons/AddonsModal.jsx:294
+msgid "Get Started"
+msgstr "Bắt đầu"
+
+#: src/components/addons/AddonsModal.jsx:271
+msgid "Best Value"
+msgstr "Đáng giá nhất"
+
+#: src/components/addons/AddonsModal.jsx:308
+msgid "Email Delivery Built for You and Pay for What You Send."
+msgstr "Gửi email dành riêng cho bạn, gửi bao nhiêu trả bấy nhiêu."
+
+#: src/components/addons/AddonsModal.jsx:309
+msgid "No IP warming, no separate billing. Pick a monthly SMTP plan or buy non-expiring credits and start sending emails today."
+msgstr "Không cần làm nóng IP, không thanh toán riêng. Chọn gói SMTP hàng tháng hoặc mua tín dụng không hết hạn và bắt đầu gửi email ngay hôm nay."
+
+#: src/components/addons/AddonsModal.jsx:314
+msgid "Only organization owners can buy add-ons. Ask your organization owner to add SMTP to your plan."
+msgstr "Chỉ chủ sở hữu tổ chức mới có thể mua tiện ích bổ sung. Hãy đề nghị chủ sở hữu tổ chức thêm SMTP vào gói của bạn."
+
+#: src/components/addons/AddonsModal.jsx:331
+msgid "OR"
+msgstr "HOẶC"
+
+#: src/components/addons/AddonsModal.jsx:335
+msgid "One-time Credit Packs"
+msgstr "Gói tín dụng một lần"
+
+#: src/components/addons/AddonsModal.jsx:349
+msgid "Could not load SMTP plans. Please try again."
+msgstr "Không thể tải các gói SMTP. Vui lòng thử lại."
+
+#: src/components/addons/AddonsModal.jsx:350
+msgid "No SMTP plans available at this time."
+msgstr "Hiện không có gói SMTP nào."
+
+#: src/components/addons/AddonsModal.jsx:357
+msgid "SureContact allows unlimited email sending on every plan when you connect your own SMTP."
+msgstr "SureContact cho phép gửi email không giới hạn trên mọi gói khi bạn kết nối SMTP của riêng mình."
+
+#: src/components/addons/AddonsModal.jsx:360
+msgid "All pricing is in USD. You can change plans or cancel your account at any time."
+msgstr "Mọi mức giá đều tính bằng USD. Bạn có thể đổi gói hoặc hủy tài khoản bất cứ lúc nào."
+
+#: src/components/addons/AddonsModal.jsx:420
+msgid "Try again"
+msgstr "Thử lại"
+
+#: src/components/addons/AddonsModal.jsx:446
+msgid "Explore more with SureContact add-ons"
+msgstr "Khám phá thêm với các tiện ích bổ sung của SureContact"
+
+#: src/components/addons/AddonsModal.jsx:449
+msgid "Add-on plans made to grow with you. Turn contacts into customers with Sales, or send at scale with SMTP, on top of the plan you already have."
+msgstr "Các gói tiện ích bổ sung phát triển cùng bạn. Biến liên hệ thành khách hàng với Sales, hoặc gửi số lượng lớn với SMTP, bổ sung cho gói bạn đang dùng."
+
+#: src/components/addons/AddonsModal.jsx:456
+msgid "Sales"
+msgstr "Sales"
+
+#: src/components/addons/AddonsModal.jsx:457
+msgid "SMTP"
+msgstr "SMTP"
+
+#: src/components/AuthPage.jsx:108
+msgid "Welcome series, abandoned carts and post-purchase follow-ups, running on autopilot."
+msgstr "Chuỗi chào mừng, giỏ hàng bị bỏ rơi và theo dõi sau mua hàng, chạy hoàn toàn tự động."
+
+#: src/components/AuthPage.jsx:236
+msgid "Turn your WordPress visitors into customers. Capture leads with forms, sync contacts in real-time, and send beautiful campaigns, all without leaving your dashboard."
+msgstr "Biến khách truy cập WordPress thành khách hàng. Thu thập khách hàng tiềm năng bằng biểu mẫu, đồng bộ liên hệ theo thời gian thực và gửi các chiến dịch đẹp mắt, tất cả mà không cần rời khỏi bảng điều khiển."
+
+#: src/components/AuthPage.jsx:279
+msgid "SureContact gives you everything you need to grow a list, send beautiful emails, and automate your follow-ups, natively inside WordPress."
+msgstr "SureContact cung cấp mọi thứ bạn cần để phát triển danh sách, gửi email đẹp mắt và tự động theo dõi, ngay bên trong WordPress."
+
+#: src/components/AuthPage.jsx:317
+msgid "From plugin activation to your first campaign in three steps, no friction."
+msgstr "Từ kích hoạt plugin đến chiến dịch đầu tiên chỉ với ba bước, không rắc rối."
+
+#: src/components/AuthPage.jsx:325
+msgid "Your name, email, and site URL are auto-filled from WordPress. Just confirm and continue. No signup form to fight with."
+msgstr "Tên, email và URL trang web của bạn được tự động điền từ WordPress. Chỉ cần xác nhận và tiếp tục. Không phải vật lộn với biểu mẫu đăng ký."
+
+#: src/components/NavMenu.jsx:20
+msgid "New"
+msgstr "Mới"
+
+#: src/components/NavMenu.jsx:170
+#: src/components/NavMenu.jsx:230
+msgid "Add-ons"
+msgstr "Tiện ích bổ sung"
+
+#. translators: %d: number of days
+#: src/screens/dashboard/components/AccountKpis.jsx:37
+#, js-format
+msgid "vs previous %d days"
+msgstr "so với %d ngày trước đó"
+
+#: src/screens/dashboard/components/AccountKpis.jsx:42
+msgid "Key numbers"
+msgstr "Số liệu chính"
+
+#: src/screens/dashboard/components/AccountKpis.jsx:44
+msgid "Total contacts"
+msgstr "Tổng số liên hệ"
+
+#: src/screens/dashboard/components/AccountKpis.jsx:47
+msgid "new in this period"
+msgstr "mới trong kỳ này"
+
+#: src/screens/dashboard/components/AccountKpis.jsx:50
+msgid "Emails sent"
+msgstr "Email đã gửi"
+
+#: src/screens/dashboard/components/AccountKpis.jsx:56
+msgid "Open rate"
+msgstr "Tỷ lệ mở"
+
+#: src/screens/dashboard/components/AccountKpis.jsx:62
+msgid "Click rate"
+msgstr "Tỷ lệ nhấp"
+
+#: src/screens/dashboard/components/AccountKpis.jsx:68
+msgid "Revenue tracked"
+msgstr "Doanh thu được theo dõi"
+
+#. translators: %s: number of orders
+#: src/screens/dashboard/components/AccountKpis.jsx:72
+#, js-format
+msgid "%s orders from your contacts"
+msgstr "%s đơn hàng từ danh bạ của bạn"
+
+#: src/screens/dashboard/components/AutomationsCard.jsx:18
+msgid "Automations"
+msgstr "Tự động hóa"
+
+#. translators: %d: number of running automations
+#: src/screens/dashboard/components/AutomationsCard.jsx:23
+#, js-format
+msgid "%d running"
+msgid_plural "%d running"
+msgstr[0] "%d đang chạy"
+
+#. translators: %s: number of runs
+#: src/screens/dashboard/components/AutomationsCard.jsx:44
+#, js-format
+msgid "%s runs"
+msgstr "%s lượt chạy"
+
+#: src/screens/dashboard/components/AutomationsCard.jsx:52
+msgid "No automation is running yet."
+msgstr "Chưa có tự động hóa nào đang chạy."
+
+#: src/screens/dashboard/components/AutomationsCard.jsx:55
+msgid "Manage automations →"
+msgstr "Quản lý tự động hóa →"
+
+#: src/screens/dashboard/components/AutomationsCard.jsx:55
+msgid "Browse ready-made automations →"
+msgstr "Duyệt các tự động hóa có sẵn →"
+
+#: src/screens/dashboard/components/format.js:77
+#, js-format
+msgid "%1$s%2$s pts"
+msgstr "%1$s%2$s điểm"
+
+#. translators: %d: minutes
+#: src/screens/dashboard/components/format.js:96
+#, js-format
+msgid "%d min ago"
+msgid_plural "%d min ago"
+msgstr[0] "%d phút trước"
+
+#. translators: %d: hours
+#: src/screens/dashboard/components/format.js:101
+#, js-format
+msgid "%d hr ago"
+msgid_plural "%d hr ago"
+msgstr[0] "%d giờ trước"
+
+#. translators: %d: days
+#: src/screens/dashboard/components/format.js:105
+#, js-format
+msgid "%d day ago"
+msgid_plural "%d days ago"
+msgstr[0] "%d ngày trước"
+
+#. translators: %s: number of new contacts
+#: src/screens/dashboard/components/GrowthCard.jsx:27
+#, js-format
+msgid "%s new contact"
+msgid_plural "%s new contacts"
+msgstr[0] "%s liên hệ mới"
+
+#: src/screens/dashboard/components/GrowthCard.jsx:36
+msgid "Audience growth"
+msgstr "Tăng trưởng đối tượng"
+
+#: src/screens/dashboard/components/GrowthCard.jsx:39
+msgid "View contacts →"
+msgstr "Xem danh bạ →"
+
+#. translators: 1: number of new contacts, 2: number of days
+#: src/screens/dashboard/components/GrowthCard.jsx:47
+#, js-format
+msgid "%1$s new contacts in the last %2$d days"
+msgstr "%1$s liên hệ mới trong %2$d ngày qua"
+
+#: src/screens/dashboard/components/GrowthCard.jsx:55
+msgid "No new contacts in this period"
+msgstr "Không có liên hệ mới trong kỳ này"
+
+#: src/screens/dashboard/components/GrowthCard.jsx:56
+msgid "New sign-ups, orders and form entries from your site will show up here."
+msgstr "Các lượt đăng ký mới, đơn hàng và lượt gửi biểu mẫu từ trang web của bạn sẽ hiển thị ở đây."
+
+#. translators: 1: number of new contacts, 2: number of days
+#: src/screens/dashboard/components/GrowthCard.jsx:72
+#, js-format
+msgid "Bar chart: %1$s new contacts over %2$d days"
+msgstr "Biểu đồ cột: %1$s liên hệ mới trong %2$d ngày"
+
+#: src/screens/dashboard/components/HelpLinks.jsx:14
+msgid "Help"
+msgstr "Trợ giúp"
+
+#: src/screens/dashboard/components/LastCampaignCard.jsx:25
+msgid "Last campaign"
+msgstr "Chiến dịch gần nhất"
+
+#. translators: %s: date the campaign was sent
+#: src/screens/dashboard/components/LastCampaignCard.jsx:30
+#, js-format
+msgid "Sent %s"
+msgstr "Đã gửi %s"
+
+#: src/screens/dashboard/components/LastCampaignCard.jsx:44
+msgid "Recipients"
+msgstr "Người nhận"
+
+#: src/screens/dashboard/components/LastCampaignCard.jsx:45
+msgid "Opened"
+msgstr "Đã mở"
+
+#: src/screens/dashboard/components/LastCampaignCard.jsx:46
+msgid "Clicked"
+msgstr "Đã nhấp"
+
+#: src/screens/dashboard/components/LastCampaignCard.jsx:49
+msgid "See all campaigns →"
+msgstr "Xem tất cả chiến dịch →"
+
+#: src/screens/dashboard/components/LastCampaignCard.jsx:54
+msgid "No campaign sent yet."
+msgstr "Chưa gửi chiến dịch nào."
+
+#: src/screens/dashboard/components/LastCampaignCard.jsx:56
+msgid "Create your first campaign →"
+msgstr "Tạo chiến dịch đầu tiên của bạn →"
+
+#. translators: %s: amount used
+#: src/screens/dashboard/components/PlanUsageCard.jsx:27
+#, js-format
+msgid "%s of unlimited"
+msgstr "%s / không giới hạn"
+
+#. translators: 1: amount used, 2: plan limit
+#: src/screens/dashboard/components/PlanUsageCard.jsx:32
+#, js-format
+msgid "%1$s of %2$s"
+msgstr "%1$s / %2$s"
+
+#: src/screens/dashboard/components/PlanUsageCard.jsx:58
+msgid "Plan & usage"
+msgstr "Gói & mức sử dụng"
+
+#: src/screens/dashboard/components/PlanUsageCard.jsx:62
+msgid "Emails this month"
+msgstr "Email tháng này"
+
+#. translators: %d: percent of the contact limit used
+#: src/screens/dashboard/components/PlanUsageCard.jsx:67
+#, js-format
+msgid "You have used %d%% of your contact limit. New contacts pause at 100%%."
+msgstr "Bạn đã dùng %d%% giới hạn liên hệ. Liên hệ mới sẽ tạm dừng khi đạt 100%%."
+
+#: src/screens/dashboard/components/PlanUsageCard.jsx:74
+#: src/screens/sync-contacts/PlanLimitNotice.jsx:58
+msgid "Upgrade plan"
+msgstr "Nâng cấp gói"
+
+#: src/screens/dashboard/components/PlanUsageCard.jsx:77
+msgid "See add-ons"
+msgstr "Xem tiện ích bổ sung"
+
+#: src/screens/dashboard/components/QuickActions.jsx:18
+msgid "Send a campaign"
+msgstr "Gửi chiến dịch"
+
+#: src/screens/dashboard/components/QuickActions.jsx:18
+msgid "Email your contacts"
+msgstr "Gửi email cho danh bạ của bạn"
+
+#: src/screens/dashboard/components/QuickActions.jsx:19
+msgid "Build an automation"
+msgstr "Xây dựng tự động hóa"
+
+#: src/screens/dashboard/components/QuickActions.jsx:19
+msgid "Welcome emails, abandoned carts"
+msgstr "Email chào mừng, giỏ hàng bị bỏ rơi"
+
+#: src/screens/dashboard/components/QuickActions.jsx:20
+msgid "Sync existing contacts"
+msgstr "Đồng bộ liên hệ hiện có"
+
+#: src/screens/dashboard/components/QuickActions.jsx:20
+msgid "Bulk Sync from this site"
+msgstr "Đồng bộ hàng loạt từ trang web này"
+
+#: src/screens/dashboard/components/QuickActions.jsx:21
+msgid "Create a form"
+msgstr "Tạo biểu mẫu"
+
+#: src/screens/dashboard/components/QuickActions.jsx:21
+msgid "Grow your list"
+msgstr "Phát triển danh sách"
+
+#: src/screens/dashboard/components/QuickActions.jsx:25
+msgid "Quick actions"
+msgstr "Thao tác nhanh"
+
+#: src/screens/dashboard/components/RecentContactsCard.jsx:21
+#: src/screens/dashboard/components/ThisSiteCard.jsx:39
+msgid "This site"
+msgstr "Trang web này"
+
+#: src/screens/dashboard/components/RecentContactsCard.jsx:38
+msgid "Newest contacts from this site"
+msgstr "Liên hệ mới nhất từ trang web này"
+
+#: src/screens/dashboard/components/ThisSiteCard.jsx:55
+msgid "No integrations are turned on."
+msgstr "Chưa bật tích hợp nào."
+
+#: src/screens/dashboard/components/ThisSiteCard.jsx:56
+msgid "Turn one on"
+msgstr "Bật một tích hợp"
+
+#: src/screens/dashboard/components/ThisSiteCard.jsx:62
+msgid "Waiting"
+msgstr "Đang chờ"
+
+#: src/screens/dashboard/components/ThisSiteCard.jsx:65
+msgid "From the sync log on this site."
+msgstr "Từ nhật ký đồng bộ trên trang web này."
+
+#. translators: %d: number of failed syncs
+#: src/screens/dashboard/components/ThisSiteCard.jsx:71
+#, js-format
+msgid "Review %d failed syncs in Logs →"
+msgstr "Xem lại %d lượt đồng bộ thất bại trong Nhật ký →"
+
+#: src/screens/dashboard/Dashboard.jsx:33
+msgid "Last 7 days"
+msgstr "7 ngày qua"
+
+#: src/screens/dashboard/Dashboard.jsx:34
+msgid "Last 30 days"
+msgstr "30 ngày qua"
+
+#: src/screens/dashboard/Dashboard.jsx:35
+msgid "Last 90 days"
+msgstr "90 ngày qua"
+
+#. translators: %s: the admin's first name
+#: src/screens/dashboard/Dashboard.jsx:69
+#, js-format
+msgid "Welcome back, %s"
+msgstr "Chào mừng trở lại, %s"
+
+#: src/screens/dashboard/Dashboard.jsx:72
+msgid "Welcome back"
+msgstr "Chào mừng trở lại"
+
+#: src/screens/dashboard/Dashboard.jsx:92
+msgid "Showing"
+msgstr "Đang hiển thị"
+
+#: src/screens/dashboard/Dashboard.jsx:96
+msgid "Date range"
+msgstr "Khoảng thời gian"
+
+#: src/screens/dashboard/Dashboard.jsx:115
+#: src/screens/dashboard/SetupScreen.jsx:136
+msgid "Open SureContact"
+msgstr "Mở SureContact"
+
+#: src/screens/dashboard/Dashboard.jsx:124
+msgid "Account numbers could not load"
+msgstr "Không thể tải số liệu tài khoản"
+
+#: src/screens/dashboard/Dashboard.jsx:125
+msgid "SureContact did not respond. Cards using this site's data are still shown below."
+msgstr "SureContact không phản hồi. Các thẻ dùng dữ liệu của trang web này vẫn hiển thị bên dưới."
+
+#: src/screens/dashboard/SetupScreen.jsx:58
+msgid "Connect your site"
+msgstr "Kết nối trang web của bạn"
+
+#: src/screens/dashboard/SetupScreen.jsx:59
+msgid "Done. This site is linked to your SureContact workspace."
+msgstr "Xong. Trang web này đã được liên kết với không gian làm việc SureContact của bạn."
+
+#: src/screens/dashboard/SetupScreen.jsx:64
+msgid "Turn on an integration"
+msgstr "Bật một tích hợp"
+
+#: src/screens/dashboard/SetupScreen.jsx:66
+msgid "Done. Contacts are coming in from your site."
+msgstr "Xong. Liên hệ đang được đưa vào từ trang web của bạn."
+
+#: src/screens/dashboard/SetupScreen.jsx:67
+msgid "Choose which plugins send contacts to SureContact, like WooCommerce or your forms."
+msgstr "Chọn plugin nào sẽ gửi liên hệ đến SureContact, như WooCommerce hoặc biểu mẫu của bạn."
+
+#: src/screens/dashboard/SetupScreen.jsx:69
+msgid "Set up integrations"
+msgstr "Thiết lập tích hợp"
+
+#: src/screens/dashboard/SetupScreen.jsx:76
+msgid "Done. Your first contacts are in SureContact."
+msgstr "Xong. Những liên hệ đầu tiên của bạn đã có trong SureContact."
+
+#: src/screens/dashboard/SetupScreen.jsx:77
+msgid "Bring in the customers, users and subscribers you already have."
+msgstr "Đưa vào khách hàng, người dùng và người đăng ký mà bạn đã có."
+
+#: src/screens/dashboard/SetupScreen.jsx:79
+msgid "Start Bulk Sync"
+msgstr "Bắt đầu Đồng bộ hàng loạt"
+
+#: src/screens/dashboard/SetupScreen.jsx:84
+msgid "Turn on your first automation"
+msgstr "Bật tự động hóa đầu tiên của bạn"
+
+#: src/screens/dashboard/SetupScreen.jsx:85
+msgid "Welcome new contacts or recover abandoned carts automatically."
+msgstr "Tự động chào mừng liên hệ mới hoặc khôi phục giỏ hàng bị bỏ rơi."
+
+#: src/screens/dashboard/SetupScreen.jsx:87
+msgid "Browse automations"
+msgstr "Duyệt tự động hóa"
+
+#: src/screens/dashboard/SetupScreen.jsx:93
+msgid "Pick a template and email your contacts."
+msgstr "Chọn một mẫu và gửi email cho danh bạ của bạn."
+
+#: src/screens/dashboard/SetupScreen.jsx:95
+msgid "Create campaign"
+msgstr "Tạo chiến dịch"
+
+#: src/screens/dashboard/SetupScreen.jsx:109
+msgid "Could not skip setup. Please try again."
+msgstr "Không thể bỏ qua thiết lập. Vui lòng thử lại."
+
+#: src/screens/dashboard/SetupScreen.jsx:120
+msgid "A couple of steps and your contacts start syncing on their own."
+msgstr "Chỉ vài bước và danh bạ của bạn sẽ tự động bắt đầu đồng bộ."
+
+#: src/screens/dashboard/SetupScreen.jsx:127
+msgid "Skip setup, go to dashboard"
+msgstr "Bỏ qua thiết lập, đến bảng điều khiển"
+
+#: src/screens/dashboard/SetupScreen.jsx:145
+msgid "Get set up"
+msgstr "Bắt đầu thiết lập"
+
+#. translators: 1: steps done, 2: total required steps
+#: src/screens/dashboard/SetupScreen.jsx:149
+#, js-format
+msgid "%1$d of %2$d done"
+msgstr "Đã xong %1$d/%2$d"
+
+#: src/screens/dashboard/SetupScreen.jsx:161
+msgid "Setup progress"
+msgstr "Tiến độ thiết lập"
+
+#: src/screens/dashboard/SetupScreen.jsx:199
+msgid "Found on this site"
+msgstr "Tìm thấy trên trang web này"
+
+#: src/screens/dashboard/SetupScreen.jsx:200
+msgid "These plugins can send contacts to SureContact."
+msgstr "Các plugin này có thể gửi liên hệ đến SureContact."
+
+#: src/screens/dashboard/SetupScreen.jsx:202
+msgid "No supported plugins found yet. WordPress user sign-ups can still sync."
+msgstr "Chưa tìm thấy plugin được hỗ trợ. Lượt đăng ký người dùng WordPress vẫn có thể đồng bộ."
+
+#: src/screens/dashboard/SetupScreen.jsx:216
+msgid "Active"
+msgstr "Đang hoạt động"
+
+#: src/screens/dashboard/SetupScreen.jsx:216
+msgid "Not set up"
+msgstr "Chưa thiết lập"
+
+#: src/screens/dashboard/SetupScreen.jsx:224
+msgid "See how it works"
+msgstr "Xem cách hoạt động"
+
+#: src/screens/sync-contacts/PlanLimitNotice.jsx:42
+msgid "Contact sync paused"
+msgstr "Đã tạm dừng đồng bộ liên hệ"
+
+#: src/screens/sync-contacts/PlanLimitNotice.jsx:43
+msgid "Plan limit reached"
+msgstr "Đã đạt giới hạn gói"
+
+#: src/screens/sync-contacts/PlanLimitNotice.jsx:50
+msgid "Your plan’s limit is full, so the rest of your contacts are waiting to sync. Upgrade your plan to keep syncing."
+msgstr "Giới hạn gói của bạn đã đầy, vì vậy các liên hệ còn lại đang chờ đồng bộ. Nâng cấp gói để tiếp tục đồng bộ."

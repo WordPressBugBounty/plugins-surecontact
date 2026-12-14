@@ -1,9 +1,9 @@
 <?php
 /**
- * Plugin Name: SureContact – Newsletters, Email Marketing, Automation, Revenue Tracking & CRM
+ * Plugin Name: SureContact – CRM, Email Marketing & Automation
  * Plugin URI: https://surecontact.com
- * Description: Send newsletters, set up email automations, manage contacts and track ecommerce revenue in a CRM for WordPress.
- * Version: 1.6.1
+ * Description: A WordPress CRM plugin to manage contacts, capture leads, send email campaigns, and automate follow-ups with SureContact.
+ * Version: 1.6.2
  * Author: SureContact
  * Author URI: https://profiles.wordpress.org/brainstormforce/
  * License: GPLv2 or later
@@ -59,7 +59,7 @@ final class SureContact {
 	 *
 	 * @var string
 	 */
-	const VERSION = '1.6.1';
+	const VERSION = '1.6.2';
 
 	/**
 	 * Plugin singleton instance

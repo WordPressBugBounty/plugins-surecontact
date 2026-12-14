@@ -14,20 +14,10 @@ msgstr ""
 "X-Domain: surecontact\n"
 "X-Generator: WP-CLI 2.12.0\n"
 
-#. Plugin Name of the plugin
-#: surecontact.php
-msgid "SureContact – Newsletters, Email Marketing, Automation, Revenue Tracking & CRM"
-msgstr "SureContact – Ενημερωτικά Δελτία, Email Marketing, Αυτοματοποίηση, Παρακολούθηση Εσόδων & CRM"
-
 #. Plugin URI of the plugin
 #: surecontact.php
 msgid "https://surecontact.com"
 msgstr "https://surecontact.com"
-
-#. Description of the plugin
-#: surecontact.php
-msgid "Send newsletters, set up email automations, manage contacts and track ecommerce revenue in a CRM for WordPress."
-msgstr "Στείλτε ενημερωτικά δελτία, ρυθμίστε αυτοματοποιήσεις email, διαχειριστείτε επαφές και παρακολουθήστε έσοδα ecommerce σε ένα CRM για WordPress."
 
 #. Author of the plugin
 #: surecontact.php
@@ -454,7 +444,7 @@ msgstr "Το SureContact είναι συνδεδεμένο."
 
 #: includes/admin/class-admin-menu.php:81
 #: includes/admin/class-admin-menu.php:82
-#: src/components/NavMenu.jsx:21
+#: src/components/NavMenu.jsx:24
 msgid "Dashboard"
 msgstr "Πίνακας ελέγχου"
 
@@ -782,48 +772,48 @@ msgstr "Το στοιχείο της ουράς διαγράφηκε."
 msgid "%d queue items deleted."
 msgstr "%d στοιχεία ουράς διαγράφηκαν."
 
-#: includes/api-wp/class-rest-controller.php:173
+#: includes/api-wp/class-rest-controller.php:174
 msgid "Authorization header is required."
 msgstr "Η κεφαλίδα εξουσιοδότησης απαιτείται."
 
-#: includes/api-wp/class-rest-controller.php:182
+#: includes/api-wp/class-rest-controller.php:183
 msgid "Invalid authorization header format. Expected: Bearer {token}"
 msgstr "Μη έγκυρη μορφή κεφαλίδας εξουσιοδότησης. Αναμενόμενο: Bearer {token}"
 
-#: includes/api-wp/class-rest-controller.php:196
+#: includes/api-wp/class-rest-controller.php:197
 msgid "No active connection found."
 msgstr "Δεν βρέθηκε ενεργή σύνδεση."
 
-#: includes/api-wp/class-rest-controller.php:205
+#: includes/api-wp/class-rest-controller.php:206
 msgid "Invalid bearer token."
 msgstr "Μη έγκυρο bearer token."
 
-#: includes/api-wp/class-rest-controller.php:246
+#: includes/api-wp/class-rest-controller.php:247
 msgid "Name must be between 1 and 60 characters."
 msgstr "Το όνομα πρέπει να είναι μεταξύ 1 και 60 χαρακτήρων."
 
-#: includes/api-wp/class-rest-controller.php:266
+#: includes/api-wp/class-rest-controller.php:267
 #: includes/class-auth-manager.php:367
 msgid "A valid email address is required."
 msgstr "Απαιτείται μια έγκυρη διεύθυνση email."
 
-#: includes/api-wp/class-rest-controller.php:293
+#: includes/api-wp/class-rest-controller.php:294
 msgid "This site is already connected to SureContact."
 msgstr "Αυτή η τοποθεσία είναι ήδη συνδεδεμένη με το SureContact."
 
-#: includes/api-wp/class-rest-controller.php:311
+#: includes/api-wp/class-rest-controller.php:312
 msgid "Account created and connected to SureContact."
 msgstr "Ο λογαριασμός δημιουργήθηκε και συνδέθηκε με το SureContact."
 
-#: includes/api-wp/class-rest-controller.php:329
+#: includes/api-wp/class-rest-controller.php:330
 msgid "Successfully disconnected from SureContact."
 msgstr "Αποσυνδέθηκε επιτυχώς από το SureContact."
 
-#: includes/api-wp/class-rest-controller.php:354
+#: includes/api-wp/class-rest-controller.php:355
 msgid "Workspace UUID does not match."
 msgstr "Το UUID του workspace δεν ταιριάζει."
 
-#: includes/api-wp/class-rest-controller.php:364
+#: includes/api-wp/class-rest-controller.php:365
 msgid "Connection successfully disconnected by SaaS platform."
 msgstr "Η σύνδεση αποσυνδέθηκε επιτυχώς από την πλατφόρμα SaaS."
 
@@ -1177,25 +1167,25 @@ msgid "%s ago"
 msgstr "%s πριν"
 
 #. translators: %1$s: provided slug, %2$s: comma-separated valid slugs
-#: includes/class-integrations-loader.php:834
+#: includes/class-integrations-loader.php:843
 #, php-format
 msgid "Integration not found: \"%1$s\". Available integrations: %2$s"
 msgstr "Δεν βρέθηκε ενσωμάτωσης: \"%1$s\". Διαθέσιμες ενσωματώσεις: %2$s"
 
 #. translators: %1$s: provided item type, %2$s: comma-separated valid types
-#: includes/class-integrations-loader.php:859
+#: includes/class-integrations-loader.php:868
 #, php-format
 msgid "Invalid item type \"%1$s\". Valid types: %2$s"
 msgstr "Μη έγκυρος τύπος στοιχείου \"%1$s\". Έγκυροι τύποι: %2$s"
 
 #. translators: %1$s: provided item ID, %2$s: item type
-#: includes/class-integrations-loader.php:879
+#: includes/class-integrations-loader.php:888
 #, php-format
 msgid "Item ID \"%1$s\" not found for item type \"%2$s\"."
 msgstr "ID στοιχείου \"%1$s\" δεν βρέθηκε για τύπο στοιχείου \"%2$s\"."
 
 #. translators: %1$s: provided event, %2$s: item type, %3$s: comma-separated valid events
-#: includes/class-integrations-loader.php:899
+#: includes/class-integrations-loader.php:908
 #, php-format
 msgid "Invalid event \"%1$s\" for item type \"%2$s\". Valid events: %3$s"
 msgstr "Μη έγκυρη εκδήλωση \"%1$s\" για τύπο στοιχείου \"%2$s\". Έγκυρες εκδηλώσεις: %3$s"
@@ -1250,68 +1240,68 @@ msgstr "Επιστροφή Αγοράς"
 msgid "Sync Custom Field"
 msgstr "Συγχρονισμός Προσαρμοσμένου Πεδίου"
 
-#: includes/class-queue-manager.php:142
+#: includes/class-queue-manager.php:177
 msgid "This log entry is not an API request and cannot be retried."
 msgstr "Αυτή η καταχώρηση ημερολογίου δεν είναι αίτημα API και δεν μπορεί να επαναληφθεί."
 
-#: includes/class-queue-manager.php:146
+#: includes/class-queue-manager.php:181
 msgid "Retry failed. Check the log entry for details."
 msgstr "Η επανάληψη απέτυχε. Ελέγξτε την καταχώρηση ημερολογίου για λεπτομέρειες."
 
-#: includes/class-saas-client.php:247
-#: includes/class-saas-client.php:310
-#: includes/class-saas-client.php:374
-#: includes/class-saas-client.php:491
+#: includes/class-saas-client.php:301
+#: includes/class-saas-client.php:367
+#: includes/class-saas-client.php:431
+#: includes/class-saas-client.php:548
 msgid "Invalid JSON response from API"
 msgstr "Μη έγκυρη απόκριση JSON από το API"
 
 #. translators: %s: exception message
-#: includes/class-saas-client.php:255
-#: includes/class-saas-client.php:318
-#: includes/class-saas-client.php:382
-#: includes/class-saas-client.php:435
-#: includes/class-saas-client.php:499
+#: includes/class-saas-client.php:309
+#: includes/class-saas-client.php:375
+#: includes/class-saas-client.php:439
+#: includes/class-saas-client.php:492
+#: includes/class-saas-client.php:556
 #, php-format
 msgid "Exception during API request: %s"
 msgstr "Εξαίρεση κατά την αίτηση API: %s"
 
 #. translators: %d: HTTP status code
-#: includes/class-saas-client.php:556
+#: includes/class-saas-client.php:613
 #, php-format
 msgid "Request failed (error %d). Please try again."
 msgstr "Η αίτηση απέτυχε (σφάλμα %d). Παρακαλώ δοκιμάστε ξανά."
 
-#: includes/integrations/class-base-integration.php:1164
+#: includes/integrations/class-base-integration.php:1227
 #: includes/integrations/class-fluentcrm-integration.php:338
 msgid "Add to Lists"
 msgstr "Προσθήκη στη Λίστα"
 
-#: includes/integrations/class-base-integration.php:1165
+#: includes/integrations/class-base-integration.php:1228
 msgid "Select lists to add contacts to"
 msgstr "Επιλέξτε λίστες για να προσθέσετε επαφές"
 
-#: includes/integrations/class-base-integration.php:1170
+#: includes/integrations/class-base-integration.php:1233
 #: includes/integrations/class-fluentcrm-integration.php:344
 msgid "Add Tags"
 msgstr "Προσθήκη Ετικετών"
 
-#: includes/integrations/class-base-integration.php:1171
+#: includes/integrations/class-base-integration.php:1234
 msgid "Select tags to add to contacts"
 msgstr "Επιλέξτε ετικέτες για να προσθέσετε σε επαφές"
 
-#: includes/integrations/class-base-integration.php:1176
+#: includes/integrations/class-base-integration.php:1239
 msgid "Remove from Lists"
 msgstr "Αφαίρεση από Λίστες"
 
-#: includes/integrations/class-base-integration.php:1177
+#: includes/integrations/class-base-integration.php:1240
 msgid "Select lists to remove contacts from"
 msgstr "Επιλέξτε λίστες για να αφαιρέσετε επαφές"
 
-#: includes/integrations/class-base-integration.php:1182
+#: includes/integrations/class-base-integration.php:1245
 msgid "Remove Tags"
 msgstr "Αφαίρεση Ετικετών"
 
-#: includes/integrations/class-base-integration.php:1183
+#: includes/integrations/class-base-integration.php:1246
 msgid "Select tags to remove from contacts"
 msgstr "Επιλέξτε ετικέτες για να αφαιρέσετε από επαφές"
 
@@ -1476,43 +1466,47 @@ msgstr "Συγχρονίστε τις υποβολές της φόρμας Conta
 
 #: includes/integrations/class-contact-form-7-integration.php:87
 #: includes/integrations/class-elementor-forms-integration.php:277
-#: includes/integrations/class-fluent-forms-integration.php:66
+#: includes/integrations/class-fluent-forms-integration.php:86
 #: includes/integrations/class-gravity-forms-integration.php:130
 #: includes/integrations/class-jetformbuilder-integration.php:90
-#: includes/integrations/class-sureforms-integration.php:85
+#: includes/integrations/class-sureforms-integration.php:94
 #: includes/integrations/class-wpforms-integration.php:80
+#: includes/integrations/class-wsforms-integration.php:106
 msgid "Form"
 msgstr "Φόρμα"
 
 #: includes/integrations/class-contact-form-7-integration.php:106
 #: includes/integrations/class-convert-pro-integration.php:138
 #: includes/integrations/class-elementor-forms-integration.php:296
-#: includes/integrations/class-fluent-forms-integration.php:85
+#: includes/integrations/class-fluent-forms-integration.php:105
 #: includes/integrations/class-gravity-forms-integration.php:149
 #: includes/integrations/class-jetformbuilder-integration.php:109
-#: includes/integrations/class-sureforms-integration.php:104
+#: includes/integrations/class-sureforms-integration.php:113
 #: includes/integrations/class-wpforms-integration.php:99
+#: includes/integrations/class-wsforms-integration.php:125
 msgid "Submission"
 msgstr "Υποβολή"
 
 #: includes/integrations/class-contact-form-7-integration.php:132
 #: includes/integrations/class-convert-pro-integration.php:159
 #: includes/integrations/class-elementor-forms-integration.php:319
-#: includes/integrations/class-fluent-forms-integration.php:109
+#: includes/integrations/class-fluent-forms-integration.php:129
 #: includes/integrations/class-gravity-forms-integration.php:175
 #: includes/integrations/class-jetformbuilder-integration.php:131
-#: includes/integrations/class-sureforms-integration.php:130
+#: includes/integrations/class-sureforms-integration.php:139
 #: includes/integrations/class-wpforms-integration.php:125
+#: includes/integrations/class-wsforms-integration.php:151
 msgid "Field Mapping"
 msgstr "Χαρτογράφηση Πεδίου"
 
 #: includes/integrations/class-contact-form-7-integration.php:133
 #: includes/integrations/class-elementor-forms-integration.php:320
-#: includes/integrations/class-fluent-forms-integration.php:110
+#: includes/integrations/class-fluent-forms-integration.php:130
 #: includes/integrations/class-gravity-forms-integration.php:176
 #: includes/integrations/class-jetformbuilder-integration.php:132
-#: includes/integrations/class-sureforms-integration.php:131
+#: includes/integrations/class-sureforms-integration.php:140
 #: includes/integrations/class-wpforms-integration.php:126
+#: includes/integrations/class-wsforms-integration.php:152
 msgid "Map form fields to CRM fields. At minimum, you should map the email field."
 msgstr "Χαρτογραφήστε τα πεδία της φόρμας στα πεδία CRM. Τουλάχιστον, θα πρέπει να χαρτογραφήσετε το πεδίο email."
 
@@ -1534,7 +1528,7 @@ msgstr "Συγχρονίστε τις πληροφορίες επαφής πελ
 
 #: includes/integrations/class-edd-integration.php:90
 #: includes/integrations/class-latepoint-integration.php:265
-#: includes/integrations/class-surecart-integration.php:317
+#: includes/integrations/class-surecart-integration.php:305
 #: includes/integrations/class-woocommerce-integration.php:271
 msgid "Track Order Data"
 msgstr "Παρακολούθηση Δεδομένων Παραγγελίας"
@@ -1545,7 +1539,7 @@ msgstr "Αποστείλετε λεπτομερείς πληροφορίες π�
 
 #: includes/integrations/class-edd-integration.php:97
 #: includes/integrations/class-latepoint-integration.php:286
-#: includes/integrations/class-surecart-integration.php:324
+#: includes/integrations/class-surecart-integration.php:312
 #: includes/integrations/class-woocommerce-integration.php:278
 msgid "Track Refunds"
 msgstr "Παρακολούθηση Επιστροφών"
@@ -1634,13 +1628,13 @@ msgid "Discount Code"
 msgstr "Κωδικός Έκπτωσης"
 
 #: includes/integrations/class-edd-integration.php:204
-#: includes/integrations/class-surecart-integration.php:375
+#: includes/integrations/class-surecart-integration.php:363
 #: includes/integrations/class-woocommerce-integration.php:428
 msgid "Purchase"
 msgstr "Αγορά"
 
 #: includes/integrations/class-edd-integration.php:208
-#: includes/integrations/class-surecart-integration.php:383
+#: includes/integrations/class-surecart-integration.php:371
 #: includes/integrations/class-woocommerce-integration.php:432
 msgid "Refund"
 msgstr "Επιστροφή χρημάτων"
@@ -1694,14 +1688,14 @@ msgstr "Αποτυχία ανάκτησης κατάστασης εργασία�
 
 #: includes/integrations/class-edd-order-sync.php:487
 #: includes/integrations/class-latepoint-integration.php:704
-#: includes/integrations/class-surecart-integration.php:1479
+#: includes/integrations/class-surecart-integration.php:1684
 #: includes/integrations/class-surecart-order-sync.php:528
 #: includes/integrations/class-woocommerce-order-sync.php:481
 msgid "Order cancelled"
 msgstr "Παραγγελία ακυρώθηκε"
 
 #: includes/integrations/class-edd-order-sync.php:557
-#: includes/integrations/class-surecart-integration.php:1315
+#: includes/integrations/class-surecart-integration.php:1520
 #: includes/integrations/class-surecart-order-sync.php:598
 #: includes/integrations/class-woocommerce-order-sync.php:539
 msgid "Order refunded"
@@ -1711,7 +1705,7 @@ msgstr "Παραγγελία επιστράφηκε"
 msgid "Sync Elementor Forms submissions with per-form field mapping"
 msgstr "Συγχρονίστε τις υποβολές φορμών Elementor με χαρτογράφηση πεδίων ανά φόρμα"
 
-#: includes/integrations/class-fluent-forms-integration.php:39
+#: includes/integrations/class-fluent-forms-integration.php:59
 msgid "Sync Fluent Forms submissions with per-form field mapping"
 msgstr "Συγχρονίστε τις υποβολές φορμών Fluent με χαρτογράφηση πεδίων ανά φόρμα"
 
@@ -1740,6 +1734,7 @@ msgid "Failed to retrieve job status."
 msgstr "Απέτυχε η ανάκτηση της κατάστασης εργασίας."
 
 #: includes/integrations/class-fluentcrm-contact-sync.php:88
+#: src/screens/dashboard/components/PlanUsageCard.jsx:61
 msgid "Contacts"
 msgstr "Επαφές"
 
@@ -1805,37 +1800,37 @@ msgstr "Ηλεκτρονικό Ταχυδρομείο"
 
 #: includes/integrations/class-fluentcrm-integration.php:215
 #: includes/integrations/class-latepoint-integration.php:125
-#: includes/integrations/class-surecart-integration.php:140
+#: includes/integrations/class-surecart-integration.php:128
 msgid "Phone"
 msgstr "Τηλέφωνο"
 
 #: includes/integrations/class-fluentcrm-integration.php:219
-#: includes/integrations/class-surecart-integration.php:116
+#: includes/integrations/class-surecart-integration.php:104
 msgid "Address Line 1"
 msgstr "Διεύθυνση Γραμμής 1"
 
 #: includes/integrations/class-fluentcrm-integration.php:223
-#: includes/integrations/class-surecart-integration.php:120
+#: includes/integrations/class-surecart-integration.php:108
 msgid "Address Line 2"
 msgstr "Διεύθυνση Γραμμής 2"
 
 #: includes/integrations/class-fluentcrm-integration.php:227
-#: includes/integrations/class-surecart-integration.php:124
+#: includes/integrations/class-surecart-integration.php:112
 msgid "City"
 msgstr "Πόλη"
 
 #: includes/integrations/class-fluentcrm-integration.php:231
-#: includes/integrations/class-surecart-integration.php:128
+#: includes/integrations/class-surecart-integration.php:116
 msgid "State"
 msgstr "Κράτος"
 
 #: includes/integrations/class-fluentcrm-integration.php:235
-#: includes/integrations/class-surecart-integration.php:136
+#: includes/integrations/class-surecart-integration.php:124
 msgid "Postal Code"
 msgstr "Ταχυδρομικός Κωδικός"
 
 #: includes/integrations/class-fluentcrm-integration.php:239
-#: includes/integrations/class-surecart-integration.php:132
+#: includes/integrations/class-surecart-integration.php:120
 msgid "Country"
 msgstr "Χώρα"
 
@@ -2030,7 +2025,7 @@ msgid "Send payment transaction information to SureContact"
 msgstr "Αποστείλετε πληροφορίες συναλλαγής πληρωμής στο SureContact"
 
 #: includes/integrations/class-latepoint-integration.php:279
-#: includes/integrations/class-surecart-integration.php:331
+#: includes/integrations/class-surecart-integration.php:319
 #: includes/integrations/class-woocommerce-integration.php:285
 msgid "Track Cancellations"
 msgstr "Παρακολούθηση Ακυρώσεων"
@@ -2052,7 +2047,7 @@ msgid "Location"
 msgstr "Τοποθεσία"
 
 #: includes/integrations/class-latepoint-integration.php:315
-#: includes/integrations/class-surecart-integration.php:356
+#: includes/integrations/class-surecart-integration.php:344
 #: includes/integrations/class-woocommerce-integration.php:408
 msgid "Coupon"
 msgstr "Κουπόνι"
@@ -2082,7 +2077,7 @@ msgid "Booking No Show"
 msgstr "Κράτηση Δεν Παρουσιάστηκε"
 
 #: includes/integrations/class-latepoint-integration.php:366
-#: includes/integrations/class-surecart-integration.php:391
+#: includes/integrations/class-surecart-integration.php:379
 #: includes/integrations/class-woocommerce-integration.php:444
 msgid "Applied"
 msgstr "Εφαρμοσμένο"
@@ -2126,8 +2121,8 @@ msgstr "Ανώνυμη Τοποθεσία"
 
 #: includes/integrations/class-latepoint-integration.php:1610
 #: includes/integrations/class-latepoint-integration.php:1664
-#: includes/integrations/class-surecart-integration.php:2211
-#: includes/integrations/class-surecart-integration.php:2263
+#: includes/integrations/class-surecart-integration.php:2434
+#: includes/integrations/class-surecart-integration.php:2486
 #: includes/integrations/class-woocommerce-integration.php:2063
 #: includes/integrations/class-woocommerce-integration.php:2109
 msgid "All Coupons"
@@ -2182,38 +2177,38 @@ msgstr "Όλα τα Βίντεο"
 msgid "Untitled Video"
 msgstr "Ανώνυμο Βίντεο"
 
-#: includes/integrations/class-surecart-integration.php:73
+#: includes/integrations/class-surecart-integration.php:61
 msgid "Sync SureCart customer contact information and track order purchases. Note: SureCart automatically creates WordPress accounts for all customers."
 msgstr "Συγχρονίστε τις πληροφορίες επαφής πελάτη SureCart και παρακολουθήστε τις παραγγελίες αγορών. Σημείωση: Η SureCart δημιουργεί αυτόματα λογαριασμούς WordPress για όλους τους πελάτες."
 
-#: includes/integrations/class-surecart-integration.php:97
+#: includes/integrations/class-surecart-integration.php:85
 msgid "SureCart"
 msgstr "SureCart"
 
-#: includes/integrations/class-surecart-integration.php:318
+#: includes/integrations/class-surecart-integration.php:306
 msgid "Send detailed order information including subscription renewals to SureContact for revenue tracking and analytics"
 msgstr "Αποστείλετε λεπτομερείς πληροφορίες παραγγελίας, συμπεριλαμβανομένων των ανανεώσεων συνδρομών, στο SureContact για παρακολούθηση εσόδων και αναλύσεων"
 
-#: includes/integrations/class-surecart-integration.php:325
+#: includes/integrations/class-surecart-integration.php:313
 msgid "Send refund information to SureContact when purchases are refunded"
 msgstr "Αποστείλετε πληροφορίες επιστροφής χρημάτων στο SureContact όταν οι αγορές επιστρέφονται"
 
-#: includes/integrations/class-surecart-integration.php:332
+#: includes/integrations/class-surecart-integration.php:320
 msgid "Send cancellation information to SureContact when orders or subscriptions are cancelled"
 msgstr "Αποστείλετε πληροφορίες ακύρωσης στο SureContact όταν οι παραγγελίες ή οι συνδρομές ακυρώνονται"
 
-#: includes/integrations/class-surecart-integration.php:352
+#: includes/integrations/class-surecart-integration.php:340
 #: includes/integrations/class-woocommerce-integration.php:400
 msgid "Product"
 msgstr "Προϊόν"
 
-#: includes/integrations/class-surecart-integration.php:379
+#: includes/integrations/class-surecart-integration.php:367
 #: includes/integrations/class-woocommerce-integration.php:436
 msgid "Cancellation"
 msgstr "Ακύρωση"
 
-#: includes/integrations/class-surecart-integration.php:2018
-#: includes/integrations/class-surecart-integration.php:2261
+#: includes/integrations/class-surecart-integration.php:2241
+#: includes/integrations/class-surecart-integration.php:2484
 #: includes/integrations/class-woocommerce-integration.php:1923
 #: includes/integrations/class-woocommerce-integration.php:2105
 msgid "All Products"
@@ -2273,7 +2268,7 @@ msgstr "Όλοι οι Χώροι"
 msgid "All Courses"
 msgstr "Όλα τα Μαθήματα"
 
-#: includes/integrations/class-sureforms-integration.php:57
+#: includes/integrations/class-sureforms-integration.php:66
 msgid "Sync SureForms submissions with per-form field mapping"
 msgstr "Συγχρονισμός υποβολών SureForms με χαρτογράφηση πεδίων ανά φόρμα"
 
@@ -3067,10 +3062,6 @@ msgstr "Καλώς ήρθατε"
 msgid "Automate your workflow"
 msgstr "Αυτοματοποιήστε τη ροή εργασίας σας"
 
-#: src/components/AuthPage.jsx:108
-msgid "Welcome series, abandoned carts, post-purchase follow-ups — running on autopilot."
-msgstr "Σειρά καλωσορίσματος, εγκαταλελειμμένα καρότσια, παρακολουθήσεις μετά την αγορά — λειτουργούν αυτόματα."
-
 #: src/components/AuthPage.jsx:113
 msgid "Signup"
 msgstr "Εγγραφή"
@@ -3123,10 +3114,6 @@ msgstr "Email marketing & CRM "
 msgid "built for WordPress"
 msgstr "σχεδιασμένο για WordPress"
 
-#: src/components/AuthPage.jsx:236
-msgid "Turn your WordPress visitors into customers. Capture leads with forms, sync contacts in real-time, and send beautiful campaigns — all without leaving your dashboard."
-msgstr "Μετατρέψτε τους επισκέπτες του WordPress σε πελάτες. Συλλέξτε leads με φόρμες, συγχρονίστε επαφές σε πραγματικό χρόνο και στείλτε όμορφες καμπάνιες — όλα χωρίς να φύγετε από τον πίνακα ελέγχου σας."
-
 #: src/components/AuthPage.jsx:245
 msgid "Already have an account?"
 msgstr "Έχετε ήδη λογαριασμό;"
@@ -3136,7 +3123,7 @@ msgid "Sign in"
 msgstr "Συνδεθείτε"
 
 #: src/components/AuthPage.jsx:258
-#: src/screens/dashboard/Dashboard.jsx:274
+#: src/screens/dashboard/SetupScreen.jsx:229
 msgid "SureContact overview video"
 msgstr "Βίντεο επισκόπησης SureContact"
 
@@ -3156,10 +3143,6 @@ msgstr "πραγματικά εύκολο"
 msgid "?"
 msgstr "?"
 
-#: src/components/AuthPage.jsx:279
-msgid "SureContact gives you everything you need to grow a list, send beautiful emails, and automate your follow-ups — natively inside WordPress."
-msgstr "Η SureContact σας δίνει όλα όσα χρειάζεστε για να αναπτύξετε μια λίστα, να στείλετε όμορφα emails και να αυτοματοποιήσετε τις παρακολουθήσεις σας — εγγενώς μέσα στο WordPress."
-
 #: src/components/AuthPage.jsx:311
 msgid "Get started in minutes"
 msgstr "Ξεκινήστε σε λίγα λεπτά"
@@ -3168,19 +3151,12 @@ msgstr "Ξεκινήστε σε λίγα λεπτά"
 msgid "How it works"
 msgstr "Πώς λειτουργεί"
 
-#: src/components/AuthPage.jsx:317
-msgid "From plugin activation to your first campaign — three steps, no friction."
-msgstr "Από την ενεργοποίηση του plugin μέχρι την πρώτη σας καμπάνια — τρία βήματα, χωρίς τριβές."
-
 #: src/components/AuthPage.jsx:324
 msgid "Confirm your details"
 msgstr "Επιβεβαιώστε τις λεπτομέρειές σας"
 
-#: src/components/AuthPage.jsx:325
-msgid "Your name, email, and site URL are auto-filled from WordPress. Just confirm and continue — no signup form to fight with."
-msgstr "Το όνομά σας, το email και το URL του ιστότοπού σας συμπληρώνονται αυτόματα από το WordPress. Απλώς επιβεβαιώστε και συνεχίστε — χωρίς φόρμα εγγραφής για να μπλέκετε."
-
 #: src/components/AuthPage.jsx:328
+#: src/screens/dashboard/SetupScreen.jsx:74
 msgid "Sync your contacts"
 msgstr "Συγχρονίστε τους επαφούς σας"
 
@@ -3189,6 +3165,7 @@ msgid "SureContact pulls in existing WP users, WooCommerce customers, and form s
 msgstr "Το SureContact εισάγει αυτόματα υπάρχοντες χρήστες WP, πελάτες WooCommerce και υποβολές φορμών. Η αμφίδρομη συγχρονisation κρατά τα πάντα актуал."
 
 #: src/components/AuthPage.jsx:332
+#: src/screens/dashboard/SetupScreen.jsx:92
 msgid "Send your first campaign"
 msgstr "Στείλτε την πρώτη σας καμπάνια"
 
@@ -3197,7 +3174,7 @@ msgid "Pick a template, drag in a few blocks, hit send. Or set up a welcome auto
 msgstr "Επιλέξτε ένα πρότυπο, σύρετε μερικά μπλοκ, πατήστε αποστολή. Ή ρυθμίστε έναν αυτοματισμό καλωσορίσματος που τρέχει ενώ κοιμάστε."
 
 #: src/components/AuthPage.jsx:362
-#: src/components/NavMenu.jsx:23
+#: src/components/NavMenu.jsx:26
 #: src/screens/integrations/IntegrationsTableCard.jsx:1513
 msgid "Integrations"
 msgstr "Ενσωματώσεις"
@@ -3462,7 +3439,7 @@ msgstr "Προσθήκη επιλογής"
 
 #: src/components/CreateCustomFieldForm.jsx:342
 #: src/screens/contact-fields/components/CreateCustomFieldDialog.jsx:65
-#: src/screens/dashboard/Dashboard.jsx:306
+#: src/screens/dashboard/components/DisconnectButton.jsx:89
 #: src/screens/integrations/IntegrationSettings.jsx:553
 #: src/screens/integrations/IntegrationsTableCard.jsx:2094
 #: src/screens/logs/components/LogsHeader.jsx:92
@@ -3512,7 +3489,7 @@ msgid "Error syncing fields"
 msgstr "Σφάλμα συγχρονισμού πεδίων"
 
 #: src/components/CustomFieldSelect.jsx:133
-#: src/components/NavMenu.jsx:22
+#: src/components/NavMenu.jsx:25
 msgid "Contact Fields"
 msgstr "Πεδία επαφών"
 
@@ -3632,6 +3609,7 @@ msgid "We're having trouble loading the %s. This could be due to a network issue
 msgstr "Έχουμε πρόβλημα φόρτωσης του %s. Αυτό μπορεί να οφείλεται σε πρόβλημα δικτύου ή διακομιστή."
 
 #: src/components/ErrorBoundary.jsx:240
+#: src/screens/dashboard/Dashboard.jsx:127
 #: src/screens/logs/components/LogsTable.jsx:302
 msgid "Retry"
 msgstr "Δοκιμάστε ξανά"
@@ -3672,34 +3650,34 @@ msgstr "Δεν υπάρχουν διαθέσιμες λίστες"
 msgid "Sync Lists & Tags"
 msgstr "Συγχρονίστε Λίστες & Ετικέτες"
 
-#: src/components/NavMenu.jsx:24
+#: src/components/NavMenu.jsx:27
 #: src/screens/sync-contacts/components/SyncContactsHeader.jsx:17
 msgid "Bulk Sync"
 msgstr "Μαζικός Συγχρονισμός"
 
-#: src/components/NavMenu.jsx:25
+#: src/components/NavMenu.jsx:28
 msgid "Settings"
 msgstr "Ρυθμίσεις"
 
-#: src/components/NavMenu.jsx:26
+#: src/components/NavMenu.jsx:29
 #: src/screens/logs/components/LogsHeader.jsx:23
 msgid "Logs"
 msgstr "Καταγραφές"
 
-#: src/components/NavMenu.jsx:146
+#: src/components/NavMenu.jsx:149
 msgid "Open navigation menu"
 msgstr "Άνοιγμα μενού πλοήγησης"
 
-#: src/components/NavMenu.jsx:167
+#: src/components/NavMenu.jsx:181
 msgid "Go to dashboard"
 msgstr "Μεταβείτε στον πίνακα ελέγχου"
 
-#: src/components/NavMenu.jsx:188
+#: src/components/NavMenu.jsx:202
 msgid "Main navigation"
 msgstr "Κύρια πλοήγηση"
 
 #. translators: %s: version number
-#: src/components/NavMenu.jsx:217
+#: src/components/NavMenu.jsx:241
 #, js-format
 msgid "V %s"
 msgstr "Έκδοση %s"
@@ -3991,101 +3969,78 @@ msgstr "Σφάλμα φόρτωσης δεδομένων"
 msgid "Failed to load field mapping data. Please refresh the page and try again."
 msgstr "Αποτυχία φόρτωσης δεδομένων χαρτογράφησης πεδίου. Παρακαλώ ανανεώστε τη σελίδα και προσπαθήστε ξανά."
 
-#: src/screens/dashboard/Dashboard.jsx:45
+#: src/screens/dashboard/components/DisconnectButton.jsx:36
 msgid "Disconnect failed"
 msgstr "Αποσύνδεση αποτυχία"
 
-#: src/screens/dashboard/Dashboard.jsx:49
+#: src/screens/dashboard/components/DisconnectButton.jsx:40
 msgid "Disconnected"
 msgstr "Αποσυνδεδεμένο"
 
-#: src/screens/dashboard/Dashboard.jsx:50
+#: src/screens/dashboard/components/DisconnectButton.jsx:41
 msgid "You have been disconnected."
 msgstr "Έχετε αποσυνδεθεί."
 
-#: src/screens/dashboard/Dashboard.jsx:58
+#: src/screens/dashboard/components/DisconnectButton.jsx:49
 msgid "Disconnect Failed"
 msgstr "Αποσύνδεση Αποτυχία"
 
-#: src/screens/dashboard/Dashboard.jsx:59
+#: src/screens/dashboard/components/DisconnectButton.jsx:50
 msgid "Unable to disconnect"
 msgstr "Αδύνατη η αποσύνδεση"
 
-#: src/screens/dashboard/Dashboard.jsx:71
+#: src/screens/dashboard/components/QuickAccess.jsx:15
 msgid "VIP Support"
 msgstr "VIP Υποστήριξη"
 
-#: src/screens/dashboard/Dashboard.jsx:76
+#: src/screens/dashboard/components/QuickAccess.jsx:16
 msgid "Help Center"
 msgstr "Κέντρο Βοήθειας"
 
-#: src/screens/dashboard/Dashboard.jsx:81
+#: src/screens/dashboard/components/QuickAccess.jsx:17
 msgid "Join the Community"
 msgstr "Ένταξη στην Κοινότητα"
 
-#: src/screens/dashboard/Dashboard.jsx:86
+#: src/screens/dashboard/components/QuickAccess.jsx:18
 msgid "Rate Us"
 msgstr "Βαθμολογήστε μας"
 
-#: src/screens/dashboard/Dashboard.jsx:106
+#: src/screens/dashboard/SetupScreen.jsx:118
 msgid "Welcome to SureContact"
 msgstr "Καλώς ήρθατε στο SureContact"
 
-#: src/screens/dashboard/Dashboard.jsx:111
-msgid "SureContact is a comprehensive CRM platform that helps you manage customer relationships and data effectively. Connect your WordPress site to centralize customer information, track interactions, and streamline your business operations."
-msgstr "Το SureContact είναι μια ολοκληρωμένη πλατφόρμα CRM που σας βοηθά να διαχειρίζεστε αποτελεσματικά τις σχέσεις και τα δεδομένα πελατών. Συνδέστε την ιστοσελίδα σας WordPress για να κεντρίσετε τις πληροφορίες πελατών, να παρακολουθείτε τις αλληλεπιδράσεις και να απλοποιήσετε τις επιχειρηματικές σας λειτουργίες."
-
-#: src/screens/dashboard/Dashboard.jsx:116
-msgid "By visiting the CRM, you will be able to see all synced contacts and manage tags, lists, and custom fields. You can create beautiful campaigns and automations, along with many other features. Excited to get started? Please click the button below."
-msgstr "Επισκεπτόμενοι το CRM, θα μπορείτε να δείτε όλους τους συγχρονισμένους επαφές και να διαχειριστείτε ετικέτες, λίστες και προσαρμοσμένα πεδία. Μπορείτε να δημιουργήσετε όμορφες καμπάνιες και αυτοματισμούς, μαζί με πολλές άλλες δυνατότητες. Ενθουσιασμένοι να ξεκινήσετε; Παρακαλώ, κάντε κλικ στο κουμπί παρακάτω."
-
-#: src/screens/dashboard/Dashboard.jsx:127
-msgid "Visit CRM"
-msgstr "Επισκεφθείτε το CRM"
-
-#: src/screens/dashboard/Dashboard.jsx:136
-msgid "Read Full Guide"
-msgstr "Διαβάστε τον Πλήρη Οδηγό"
-
-#: src/screens/dashboard/Dashboard.jsx:148
-msgid "Watch SureContact overview video"
-msgstr "Παρακολουθήστε το βίντεο επισκόπησης του SureContact"
-
-#: src/screens/dashboard/Dashboard.jsx:179
-msgid "Connection Status"
-msgstr "Κατάσταση Σύνδεσης"
-
-#: src/screens/dashboard/Dashboard.jsx:184
+#: src/screens/dashboard/Dashboard.jsx:84
 msgid "Your site is connected to SureContact"
 msgstr "Η ιστοσελίδα σας είναι συνδεδεμένη με το SureContact"
 
-#: src/screens/dashboard/Dashboard.jsx:195
+#: src/screens/dashboard/Dashboard.jsx:85
+#: src/screens/dashboard/SetupScreen.jsx:121
 msgid "Connected"
 msgstr "Συνδεδεμένο"
 
-#: src/screens/dashboard/Dashboard.jsx:196
-#: src/screens/dashboard/Dashboard.jsx:200
-#: src/screens/dashboard/Dashboard.jsx:314
+#: src/screens/dashboard/components/DisconnectButton.jsx:60
+#: src/screens/dashboard/components/DisconnectButton.jsx:65
+#: src/screens/dashboard/components/DisconnectButton.jsx:92
 msgid "Disconnect"
 msgstr "Αποσύνδεση"
 
-#: src/screens/dashboard/Dashboard.jsx:228
+#: src/screens/dashboard/components/QuickAccess.jsx:30
 msgid "Quick Access"
 msgstr "Γρήγορη Πρόσβαση"
 
-#: src/screens/dashboard/Dashboard.jsx:288
+#: src/screens/dashboard/components/DisconnectButton.jsx:75
 msgid "Disconnect from SureContact?"
 msgstr "Αποσύνδεση από το SureContact;"
 
-#: src/screens/dashboard/Dashboard.jsx:292
+#: src/screens/dashboard/components/DisconnectButton.jsx:79
 msgid "This will remove authentication and cached SureContact data from WordPress. You can reconnect anytime."
 msgstr "Αυτό θα αφαιρέσει την αυθεντικοποίηση και τα αποθηκευμένα δεδομένα SureContact από το WordPress. Μπορείτε να επανασυνδεθείτε οποιαδήποτε στιγμή."
 
-#: src/screens/dashboard/Dashboard.jsx:297
+#: src/screens/dashboard/components/DisconnectButton.jsx:84
 msgid "Are you sure you want to disconnect your WordPress site from SureContact? This action will remove all cached data and authentication tokens."
 msgstr "Είστε σίγουροι ότι θέλετε να αποσυνδέσετε την ιστοσελίδα σας WordPress από το SureContact; Αυτή η ενέργεια θα αφαιρέσει όλα τα αποθηκευμένα δεδομένα και τα διακριτικά αυθεντικοποίησης."
 
-#: src/screens/dashboard/Dashboard.jsx:314
+#: src/screens/dashboard/components/DisconnectButton.jsx:92
 msgid "Disconnecting…"
 msgstr "Αποσύνδεση…"
 
@@ -4582,6 +4537,7 @@ msgstr "Επιλέξτε το γεγονός που θα ενεργοποιήσ�
 msgid "Title"
 msgstr "Τίτλος"
 
+#: src/screens/dashboard/SetupScreen.jsx:174
 #: src/screens/integrations/IntegrationsTableCard.jsx:1964
 #: src/screens/integrations/IntegrationsTableCard.jsx:1982
 msgid "Optional"
@@ -4665,6 +4621,7 @@ msgstr "Επιτυχία"
 msgid "Error"
 msgstr "Σφάλμα"
 
+#: src/screens/dashboard/components/ThisSiteCard.jsx:63
 #: src/screens/logs/components/LogsFilter.jsx:15
 #: src/screens/logs/components/LogsStats.jsx:53
 #: src/screens/sync-contacts/JobHistory.jsx:24
@@ -4717,6 +4674,7 @@ msgstr "Επανάληψη όλων των αποτυχημένων;"
 msgid "This will reset all failed and errored entries and queue them for retry via background processing."
 msgstr "Αυτό θα επανεκκινήσει όλες τις αποτυχημένες και σφάλματος καταχωρήσεις και θα τις προγραμματίσει για επανάληψη μέσω επεξεργασίας στο παρασκήνιο."
 
+#: src/screens/dashboard/Dashboard.jsx:127
 #: src/screens/logs/components/LogsHeader.jsx:104
 msgid "Retrying…"
 msgstr "Επαναλαμβάνοντας..."
@@ -4934,6 +4892,7 @@ msgstr "Σε Κίνηση"
 msgid "Cancelled"
 msgstr "Ακυρώθηκε"
 
+#: src/screens/dashboard/components/ThisSiteCard.jsx:61
 #: src/screens/sync-contacts/JobHistory.jsx:21
 #: src/screens/sync-contacts/JobHistory.jsx:36
 #: src/screens/sync-contacts/JobProgress.jsx:99
@@ -5035,61 +4994,721 @@ msgstr "Άρχισε: %s"
 msgid "A sync job is already running. Please wait for it to complete before starting a new one."
 msgstr "Μια εργασία συγχρονισμού εκτελείται ήδη. Παρακαλώ περιμένετε να ολοκληρωθεί πριν ξεκινήσετε μια νέα."
 
-#: src/screens/sync-contacts/SyncContacts.jsx:41
+#: src/screens/sync-contacts/SyncContacts.jsx:42
 msgid "Sync in Progress"
 msgstr "Διαδικασία Συγχρονισμού"
 
-#: src/screens/sync-contacts/SyncContacts.jsx:41
+#: src/screens/sync-contacts/SyncContacts.jsx:42
 msgid "A sync job is currently running in the background"
 msgstr "Μια εργασία συγχρονισμού εκτελείται αυτή τη στιγμή στο παρασκήνιο"
 
-#: src/screens/sync-contacts/SyncContacts.jsx:69
+#: src/screens/sync-contacts/SyncContacts.jsx:70
 msgid "Sync Completed"
 msgstr "Ο συγχρονισμός ολοκληρώθηκε"
 
 #. translators: 1: synced count, 2: created count, 3: updated count, 4: failed count
-#: src/screens/sync-contacts/SyncContacts.jsx:70
+#: src/screens/sync-contacts/SyncContacts.jsx:71
 #, js-format
 msgid "%1$s records synced (%2$s created, %3$s updated, %4$s failed)"
 msgstr "%1$s αρχεία συγχρονίστηκαν (%2$s δημιουργήθηκαν, %3$s ενημερώθηκαν, %4$s απέτυχαν)"
 
-#: src/screens/sync-contacts/SyncContacts.jsx:73
+#: src/screens/sync-contacts/SyncContacts.jsx:74
 msgid "Sync Cancelled"
 msgstr "Ο συγχρονισμός ακυρώθηκε"
 
-#: src/screens/sync-contacts/SyncContacts.jsx:73
+#: src/screens/sync-contacts/SyncContacts.jsx:74
 msgid "Sync job was cancelled"
 msgstr "Η εργασία συγχρονισμού ακυρώθηκε"
 
-#: src/screens/sync-contacts/SyncContacts.jsx:75
+#: src/screens/sync-contacts/SyncContacts.jsx:76
 msgid "Sync Timeout"
 msgstr "Χρόνος Εξαίρεσης Συγχρονισμού"
 
-#: src/screens/sync-contacts/SyncContacts.jsx:75
+#: src/screens/sync-contacts/SyncContacts.jsx:76
 msgid "Sync job timed out after 30 minutes. Please try again or contact support."
 msgstr "Η εργασία συγχρονισμού έληξε αφού πέρασαν 30 λεπτά. Παρακαλώ δοκιμάστε ξανά ή επικοινωνήστε με την υποστήριξη."
 
-#: src/screens/sync-contacts/SyncContacts.jsx:77
-#: src/screens/sync-contacts/SyncContacts.jsx:102
+#: src/screens/sync-contacts/SyncContacts.jsx:78
+#: src/screens/sync-contacts/SyncContacts.jsx:103
 msgid "Sync Failed"
 msgstr "Αποτυχία Συγχρονισμού"
 
-#: src/screens/sync-contacts/SyncContacts.jsx:77
+#: src/screens/sync-contacts/SyncContacts.jsx:78
 msgid "Sync job failed. Please try again or contact support."
 msgstr "Η εργασία συγχρονισμού απέτυχε. Παρακαλώ δοκιμάστε ξανά ή επικοινωνήστε με την υποστήριξη."
 
-#: src/screens/sync-contacts/SyncContacts.jsx:95
+#: src/screens/sync-contacts/SyncContacts.jsx:96
 msgid "Nothing to Sync"
 msgstr "Δεν υπάρχουν προς συγχρονισμό"
 
-#: src/screens/sync-contacts/SyncContacts.jsx:95
+#: src/screens/sync-contacts/SyncContacts.jsx:96
 msgid "No records found to sync"
 msgstr "Δεν βρέθηκαν αρχεία προς συγχρονισμό"
 
-#: src/screens/sync-contacts/SyncContacts.jsx:100
+#: src/screens/sync-contacts/SyncContacts.jsx:101
 msgid "Sync Started"
 msgstr "Ο συγχρονισμός ξεκίνησε"
 
-#: src/screens/sync-contacts/SyncContacts.jsx:100
+#: src/screens/sync-contacts/SyncContacts.jsx:101
 msgid "Sync job started successfully!"
 msgstr "Η εργασία συγχρονισμού ξεκίνησε με επιτυχία!"
+
+#. Plugin Name of the plugin
+#: surecontact.php
+msgid "SureContact – CRM, Email Marketing & Automation"
+msgstr "SureContact – CRM, Email Marketing και Αυτοματοποίηση"
+
+#. Description of the plugin
+#: surecontact.php
+msgid "A WordPress CRM plugin to manage contacts, capture leads, send email campaigns, and automate follow-ups with SureContact."
+msgstr "Ένα πρόσθετο CRM για WordPress για διαχείριση επαφών, συλλογή leads, αποστολή καμπανιών email και αυτοματοποίηση των επόμενων ενεργειών με το SureContact."
+
+#: includes/api-wp/class-addons-api.php:185
+#: src/components/addons/AddonsModal.jsx:418
+msgid "Could not load add-ons. Please try again."
+msgstr "Δεν ήταν δυνατή η φόρτωση των πρόσθετων. Δοκιμάστε ξανά."
+
+#: includes/api-wp/class-addons-api.php:265
+msgid "This add-on is not available."
+msgstr "Αυτό το πρόσθετο δεν είναι διαθέσιμο."
+
+#: includes/api-wp/class-addons-api.php:275
+#: src/components/addons/AddonsModal.jsx:70
+msgid "Unable to create checkout link. Please try again."
+msgstr "Δεν ήταν δυνατή η δημιουργία συνδέσμου πληρωμής. Δοκιμάστε ξανά."
+
+#: includes/api-wp/class-addons-api.php:361
+#: includes/class-dashboard-overview.php:96
+#: includes/class-dashboard-overview.php:126
+msgid "Connect your site to SureContact first."
+msgstr "Συνδέστε πρώτα τον ιστότοπό σας με το SureContact."
+
+#: includes/class-dashboard-overview.php:107
+msgid "Account numbers are not available right now."
+msgstr "Τα στοιχεία του λογαριασμού δεν είναι διαθέσιμα αυτή τη στιγμή."
+
+#: includes/class-dashboard-overview.php:137
+msgid "Recent contacts are not available right now."
+msgstr "Οι πρόσφατες επαφές δεν είναι διαθέσιμες αυτή τη στιγμή."
+
+#: includes/integrations/class-wsforms-integration.php:78
+msgid "Sync WS Form submissions with per-form field mapping"
+msgstr "Συγχρονισμός υποβολών WS Form με αντιστοίχιση πεδίων ανά φόρμα"
+
+#: src/components/addons/AddonsModal.jsx:26
+msgid "/mo"
+msgstr "/μήνα"
+
+#: src/components/addons/AddonsModal.jsx:27
+msgid "/yr"
+msgstr "/έτος"
+
+#: src/components/addons/AddonsModal.jsx:28
+msgid " one-time"
+msgstr " εφάπαξ"
+
+#: src/components/addons/AddonsModal.jsx:32
+msgid "Monthly"
+msgstr "Μηνιαία"
+
+#: src/components/addons/AddonsModal.jsx:33
+msgid "Yearly"
+msgstr "Ετήσια"
+
+#: src/components/addons/AddonsModal.jsx:34
+msgid "Lifetime"
+msgstr "Εφ' όρου ζωής"
+
+#: src/components/addons/AddonsModal.jsx:79
+msgid "Processing..."
+msgstr "Επεξεργασία..."
+
+#: src/components/addons/AddonsModal.jsx:86
+msgid "Payment methods: PayPal, Stripe, Visa"
+msgstr "Τρόποι πληρωμής: PayPal, Stripe, Visa"
+
+#: src/components/addons/AddonsModal.jsx:113
+msgid "Turn contacts into customers with Sales"
+msgstr "Μετατρέψτε τις επαφές σε πελάτες με το Sales"
+
+#: src/components/addons/AddonsModal.jsx:114
+msgid "Deals, pipelines, tasks and conversations next to your contacts. Add it to any plan."
+msgstr "Συμφωνίες, pipelines, εργασίες και συνομιλίες δίπλα στις επαφές σας. Προσθέστε το σε οποιοδήποτε πρόγραμμα."
+
+#: src/components/addons/AddonsModal.jsx:116
+msgid "Sales is included in your plan"
+msgstr "Το Sales περιλαμβάνεται στο πρόγραμμά σας"
+
+#: src/components/addons/AddonsModal.jsx:117
+msgid "You have everything Sales offers: deals, pipelines, tasks and conversations."
+msgstr "Έχετε όλα όσα προσφέρει το Sales: συμφωνίες, pipelines, εργασίες και συνομιλίες."
+
+#: src/components/addons/AddonsModal.jsx:119
+msgid "Ready to close more deals?"
+msgstr "Έτοιμοι να κλείσετε περισσότερες συμφωνίες;"
+
+#: src/components/addons/AddonsModal.jsx:120
+msgid "Go unlimited with the Sales add-on: no caps on deals or pipelines, so your pipeline can keep growing."
+msgstr "Χωρίς όρια με το πρόσθετο Sales: κανένα όριο σε συμφωνίες ή pipelines, ώστε οι πωλήσεις σας να συνεχίζουν να αυξάνονται."
+
+#: src/components/addons/AddonsModal.jsx:129
+msgid "No Sales plans available at this time."
+msgstr "Δεν υπάρχουν διαθέσιμα προγράμματα Sales αυτή τη στιγμή."
+
+#: src/components/addons/AddonsModal.jsx:142
+msgid "Get Sales add-on"
+msgstr "Αποκτήστε το πρόσθετο Sales"
+
+#: src/components/addons/AddonsModal.jsx:144
+msgid "Your current plan"
+msgstr "Το τρέχον πρόγραμμά σας"
+
+#: src/components/addons/AddonsModal.jsx:146
+msgid "Included in your plan"
+msgstr "Περιλαμβάνεται στο πρόγραμμά σας"
+
+#: src/components/addons/AddonsModal.jsx:165
+msgid "Current plan"
+msgstr "Τρέχον πρόγραμμα"
+
+#: src/components/addons/AddonsModal.jsx:189
+msgid "Only organization owners can buy add-ons. Ask your organization owner to add Sales to your plan."
+msgstr "Μόνο οι κάτοχοι του οργανισμού μπορούν να αγοράσουν πρόσθετα. Ζητήστε από τον κάτοχο του οργανισμού να προσθέσει το Sales στο πρόγραμμά σας."
+
+#: src/components/addons/AddonsModal.jsx:195
+msgid "Flat price per organization. All pricing is in USD. Your data is never deleted if you cancel."
+msgstr "Σταθερή τιμή ανά οργανισμό. Όλες οι τιμές είναι σε USD. Τα δεδομένα σας δεν διαγράφονται ποτέ αν ακυρώσετε."
+
+#: src/components/addons/AddonsModal.jsx:234
+msgid "Recommended"
+msgstr "Προτεινόμενο"
+
+#: src/components/addons/AddonsModal.jsx:261
+#: src/components/addons/AddonsModal.jsx:294
+msgid "Get Started"
+msgstr "Ξεκινήστε"
+
+#: src/components/addons/AddonsModal.jsx:271
+msgid "Best Value"
+msgstr "Καλύτερη αξία"
+
+#: src/components/addons/AddonsModal.jsx:308
+msgid "Email Delivery Built for You and Pay for What You Send."
+msgstr "Παράδοση email φτιαγμένη για εσάς. Πληρώνετε μόνο ό,τι στέλνετε."
+
+#: src/components/addons/AddonsModal.jsx:309
+msgid "No IP warming, no separate billing. Pick a monthly SMTP plan or buy non-expiring credits and start sending emails today."
+msgstr "Χωρίς προθέρμανση IP, χωρίς ξεχωριστή χρέωση. Επιλέξτε ένα μηνιαίο πρόγραμμα SMTP ή αγοράστε credits χωρίς λήξη και ξεκινήστε να στέλνετε email σήμερα."
+
+#: src/components/addons/AddonsModal.jsx:314
+msgid "Only organization owners can buy add-ons. Ask your organization owner to add SMTP to your plan."
+msgstr "Μόνο οι κάτοχοι του οργανισμού μπορούν να αγοράσουν πρόσθετα. Ζητήστε από τον κάτοχο του οργανισμού να προσθέσει το SMTP στο πρόγραμμά σας."
+
+#: src/components/addons/AddonsModal.jsx:331
+msgid "OR"
+msgstr "Ή"
+
+#: src/components/addons/AddonsModal.jsx:335
+msgid "One-time Credit Packs"
+msgstr "Εφάπαξ πακέτα credits"
+
+#: src/components/addons/AddonsModal.jsx:349
+msgid "Could not load SMTP plans. Please try again."
+msgstr "Δεν ήταν δυνατή η φόρτωση των προγραμμάτων SMTP. Δοκιμάστε ξανά."
+
+#: src/components/addons/AddonsModal.jsx:350
+msgid "No SMTP plans available at this time."
+msgstr "Δεν υπάρχουν διαθέσιμα προγράμματα SMTP αυτή τη στιγμή."
+
+#: src/components/addons/AddonsModal.jsx:357
+msgid "SureContact allows unlimited email sending on every plan when you connect your own SMTP."
+msgstr "Το SureContact επιτρέπει απεριόριστη αποστολή email σε κάθε πρόγραμμα όταν συνδέετε το δικό σας SMTP."
+
+#: src/components/addons/AddonsModal.jsx:360
+msgid "All pricing is in USD. You can change plans or cancel your account at any time."
+msgstr "Όλες οι τιμές είναι σε USD. Μπορείτε να αλλάξετε πρόγραμμα ή να ακυρώσετε τον λογαριασμό σας οποιαδήποτε στιγμή."
+
+#: src/components/addons/AddonsModal.jsx:420
+msgid "Try again"
+msgstr "Δοκιμάστε ξανά"
+
+#: src/components/addons/AddonsModal.jsx:446
+msgid "Explore more with SureContact add-ons"
+msgstr "Ανακαλύψτε περισσότερα με τα πρόσθετα του SureContact"
+
+#: src/components/addons/AddonsModal.jsx:449
+msgid "Add-on plans made to grow with you. Turn contacts into customers with Sales, or send at scale with SMTP, on top of the plan you already have."
+msgstr "Πρόσθετα προγράμματα που μεγαλώνουν μαζί σας. Μετατρέψτε τις επαφές σε πελάτες με το Sales ή στείλτε σε μεγάλη κλίμακα με το SMTP, επιπλέον του προγράμματος που ήδη έχετε."
+
+#: src/components/addons/AddonsModal.jsx:456
+msgid "Sales"
+msgstr "Sales"
+
+#: src/components/addons/AddonsModal.jsx:457
+msgid "SMTP"
+msgstr "SMTP"
+
+#: src/components/AuthPage.jsx:108
+msgid "Welcome series, abandoned carts and post-purchase follow-ups, running on autopilot."
+msgstr "Σειρές καλωσορίσματος, εγκαταλελειμμένα καλάθια και μηνύματα μετά την αγορά, σε αυτόματο πιλότο."
+
+#: src/components/AuthPage.jsx:236
+msgid "Turn your WordPress visitors into customers. Capture leads with forms, sync contacts in real-time, and send beautiful campaigns, all without leaving your dashboard."
+msgstr "Μετατρέψτε τους επισκέπτες του WordPress σας σε πελάτες. Συλλέξτε leads με φόρμες, συγχρονίστε επαφές σε πραγματικό χρόνο και στείλτε όμορφες καμπάνιες, χωρίς να φύγετε από τον πίνακα ελέγχου."
+
+#: src/components/AuthPage.jsx:279
+msgid "SureContact gives you everything you need to grow a list, send beautiful emails, and automate your follow-ups, natively inside WordPress."
+msgstr "Το SureContact σας δίνει ό,τι χρειάζεστε για να μεγαλώσετε τη λίστα σας, να στέλνετε όμορφα email και να αυτοματοποιείτε τις επόμενες ενέργειες, απευθείας μέσα στο WordPress."
+
+#: src/components/AuthPage.jsx:317
+msgid "From plugin activation to your first campaign in three steps, no friction."
+msgstr "Από την ενεργοποίηση του πρόσθετου στην πρώτη σας καμπάνια σε τρία βήματα, χωρίς δυσκολίες."
+
+#: src/components/AuthPage.jsx:325
+msgid "Your name, email, and site URL are auto-filled from WordPress. Just confirm and continue. No signup form to fight with."
+msgstr "Το όνομα, το email και το URL του ιστότοπού σας συμπληρώνονται αυτόματα από το WordPress. Απλώς επιβεβαιώστε και συνεχίστε. Καμία φόρμα εγγραφής."
+
+#: src/components/NavMenu.jsx:20
+msgid "New"
+msgstr "Νέο"
+
+#: src/components/NavMenu.jsx:170
+#: src/components/NavMenu.jsx:230
+msgid "Add-ons"
+msgstr "Πρόσθετα"
+
+#. translators: %d: number of days
+#: src/screens/dashboard/components/AccountKpis.jsx:37
+#, js-format
+msgid "vs previous %d days"
+msgstr "σε σχέση με τις προηγούμενες %d ημέρες"
+
+#: src/screens/dashboard/components/AccountKpis.jsx:42
+msgid "Key numbers"
+msgstr "Βασικά νούμερα"
+
+#: src/screens/dashboard/components/AccountKpis.jsx:44
+msgid "Total contacts"
+msgstr "Σύνολο επαφών"
+
+#: src/screens/dashboard/components/AccountKpis.jsx:47
+msgid "new in this period"
+msgstr "νέες σε αυτή την περίοδο"
+
+#: src/screens/dashboard/components/AccountKpis.jsx:50
+msgid "Emails sent"
+msgstr "Απεσταλμένα email"
+
+#: src/screens/dashboard/components/AccountKpis.jsx:56
+msgid "Open rate"
+msgstr "Ποσοστό ανοίγματος"
+
+#: src/screens/dashboard/components/AccountKpis.jsx:62
+msgid "Click rate"
+msgstr "Ποσοστό κλικ"
+
+#: src/screens/dashboard/components/AccountKpis.jsx:68
+msgid "Revenue tracked"
+msgstr "Καταγεγραμμένα έσοδα"
+
+#. translators: %s: number of orders
+#: src/screens/dashboard/components/AccountKpis.jsx:72
+#, js-format
+msgid "%s orders from your contacts"
+msgstr "%s παραγγελίες από τις επαφές σας"
+
+#: src/screens/dashboard/components/AutomationsCard.jsx:18
+msgid "Automations"
+msgstr "Αυτοματοποιήσεις"
+
+#. translators: %d: number of running automations
+#: src/screens/dashboard/components/AutomationsCard.jsx:23
+#, js-format
+msgid "%d running"
+msgid_plural "%d running"
+msgstr[0] "%d ενεργή"
+msgstr[1] "%d ενεργές"
+
+#. translators: %s: number of runs
+#: src/screens/dashboard/components/AutomationsCard.jsx:44
+#, js-format
+msgid "%s runs"
+msgstr "%s εκτελέσεις"
+
+#: src/screens/dashboard/components/AutomationsCard.jsx:52
+msgid "No automation is running yet."
+msgstr "Καμία αυτοματοποίηση δεν εκτελείται ακόμη."
+
+#: src/screens/dashboard/components/AutomationsCard.jsx:55
+msgid "Manage automations →"
+msgstr "Διαχείριση αυτοματοποιήσεων →"
+
+#: src/screens/dashboard/components/AutomationsCard.jsx:55
+msgid "Browse ready-made automations →"
+msgstr "Περιήγηση σε έτοιμες αυτοματοποιήσεις →"
+
+#: src/screens/dashboard/components/format.js:77
+#, js-format
+msgid "%1$s%2$s pts"
+msgstr "%1$s%2$s μον."
+
+#. translators: %d: minutes
+#: src/screens/dashboard/components/format.js:96
+#, js-format
+msgid "%d min ago"
+msgid_plural "%d min ago"
+msgstr[0] "πριν από %d λεπτό"
+msgstr[1] "πριν από %d λεπτά"
+
+#. translators: %d: hours
+#: src/screens/dashboard/components/format.js:101
+#, js-format
+msgid "%d hr ago"
+msgid_plural "%d hr ago"
+msgstr[0] "πριν από %d ώρα"
+msgstr[1] "πριν από %d ώρες"
+
+#. translators: %d: days
+#: src/screens/dashboard/components/format.js:105
+#, js-format
+msgid "%d day ago"
+msgid_plural "%d days ago"
+msgstr[0] "πριν από %d ημέρα"
+msgstr[1] "πριν από %d ημέρες"
+
+#. translators: %s: number of new contacts
+#: src/screens/dashboard/components/GrowthCard.jsx:27
+#, js-format
+msgid "%s new contact"
+msgid_plural "%s new contacts"
+msgstr[0] "%s νέα επαφή"
+msgstr[1] "%s νέες επαφές"
+
+#: src/screens/dashboard/components/GrowthCard.jsx:36
+msgid "Audience growth"
+msgstr "Ανάπτυξη κοινού"
+
+#: src/screens/dashboard/components/GrowthCard.jsx:39
+msgid "View contacts →"
+msgstr "Προβολή επαφών →"
+
+#. translators: 1: number of new contacts, 2: number of days
+#: src/screens/dashboard/components/GrowthCard.jsx:47
+#, js-format
+msgid "%1$s new contacts in the last %2$d days"
+msgstr "%1$s νέες επαφές τις τελευταίες %2$d ημέρες"
+
+#: src/screens/dashboard/components/GrowthCard.jsx:55
+msgid "No new contacts in this period"
+msgstr "Καμία νέα επαφή σε αυτή την περίοδο"
+
+#: src/screens/dashboard/components/GrowthCard.jsx:56
+msgid "New sign-ups, orders and form entries from your site will show up here."
+msgstr "Οι νέες εγγραφές, παραγγελίες και υποβολές φορμών από τον ιστότοπό σας θα εμφανίζονται εδώ."
+
+#. translators: 1: number of new contacts, 2: number of days
+#: src/screens/dashboard/components/GrowthCard.jsx:72
+#, js-format
+msgid "Bar chart: %1$s new contacts over %2$d days"
+msgstr "Ραβδόγραμμα: %1$s νέες επαφές σε %2$d ημέρες"
+
+#: src/screens/dashboard/components/HelpLinks.jsx:14
+msgid "Help"
+msgstr "Βοήθεια"
+
+#: src/screens/dashboard/components/LastCampaignCard.jsx:25
+msgid "Last campaign"
+msgstr "Τελευταία καμπάνια"
+
+#. translators: %s: date the campaign was sent
+#: src/screens/dashboard/components/LastCampaignCard.jsx:30
+#, js-format
+msgid "Sent %s"
+msgstr "Στάλθηκε %s"
+
+#: src/screens/dashboard/components/LastCampaignCard.jsx:44
+msgid "Recipients"
+msgstr "Παραλήπτες"
+
+#: src/screens/dashboard/components/LastCampaignCard.jsx:45
+msgid "Opened"
+msgstr "Άνοιξαν"
+
+#: src/screens/dashboard/components/LastCampaignCard.jsx:46
+msgid "Clicked"
+msgstr "Έκαναν κλικ"
+
+#: src/screens/dashboard/components/LastCampaignCard.jsx:49
+msgid "See all campaigns →"
+msgstr "Όλες οι καμπάνιες →"
+
+#: src/screens/dashboard/components/LastCampaignCard.jsx:54
+msgid "No campaign sent yet."
+msgstr "Δεν έχει σταλεί ακόμη καμία καμπάνια."
+
+#: src/screens/dashboard/components/LastCampaignCard.jsx:56
+msgid "Create your first campaign →"
+msgstr "Δημιουργήστε την πρώτη σας καμπάνια →"
+
+#. translators: %s: amount used
+#: src/screens/dashboard/components/PlanUsageCard.jsx:27
+#, js-format
+msgid "%s of unlimited"
+msgstr "%s από απεριόριστα"
+
+#. translators: 1: amount used, 2: plan limit
+#: src/screens/dashboard/components/PlanUsageCard.jsx:32
+#, js-format
+msgid "%1$s of %2$s"
+msgstr "%1$s από %2$s"
+
+#: src/screens/dashboard/components/PlanUsageCard.jsx:58
+msgid "Plan & usage"
+msgstr "Πρόγραμμα & χρήση"
+
+#: src/screens/dashboard/components/PlanUsageCard.jsx:62
+msgid "Emails this month"
+msgstr "Email αυτόν τον μήνα"
+
+#. translators: %d: percent of the contact limit used
+#: src/screens/dashboard/components/PlanUsageCard.jsx:67
+#, js-format
+msgid "You have used %d%% of your contact limit. New contacts pause at 100%%."
+msgstr "Έχετε χρησιμοποιήσει το %d%% του ορίου επαφών σας. Οι νέες επαφές σταματούν στο 100%%."
+
+#: src/screens/dashboard/components/PlanUsageCard.jsx:74
+#: src/screens/sync-contacts/PlanLimitNotice.jsx:58
+msgid "Upgrade plan"
+msgstr "Αναβάθμιση προγράμματος"
+
+#: src/screens/dashboard/components/PlanUsageCard.jsx:77
+msgid "See add-ons"
+msgstr "Δείτε τα πρόσθετα"
+
+#: src/screens/dashboard/components/QuickActions.jsx:18
+msgid "Send a campaign"
+msgstr "Αποστολή καμπάνιας"
+
+#: src/screens/dashboard/components/QuickActions.jsx:18
+msgid "Email your contacts"
+msgstr "Στείλτε email στις επαφές σας"
+
+#: src/screens/dashboard/components/QuickActions.jsx:19
+msgid "Build an automation"
+msgstr "Δημιουργία αυτοματοποίησης"
+
+#: src/screens/dashboard/components/QuickActions.jsx:19
+msgid "Welcome emails, abandoned carts"
+msgstr "Email καλωσορίσματος, εγκαταλελειμμένα καλάθια"
+
+#: src/screens/dashboard/components/QuickActions.jsx:20
+msgid "Sync existing contacts"
+msgstr "Συγχρονισμός υπαρχουσών επαφών"
+
+#: src/screens/dashboard/components/QuickActions.jsx:20
+msgid "Bulk Sync from this site"
+msgstr "Μαζικός Συγχρονισμός από αυτόν τον ιστότοπο"
+
+#: src/screens/dashboard/components/QuickActions.jsx:21
+msgid "Create a form"
+msgstr "Δημιουργία φόρμας"
+
+#: src/screens/dashboard/components/QuickActions.jsx:21
+msgid "Grow your list"
+msgstr "Μεγαλώστε τη λίστα σας"
+
+#: src/screens/dashboard/components/QuickActions.jsx:25
+msgid "Quick actions"
+msgstr "Γρήγορες ενέργειες"
+
+#: src/screens/dashboard/components/RecentContactsCard.jsx:21
+#: src/screens/dashboard/components/ThisSiteCard.jsx:39
+msgid "This site"
+msgstr "Αυτός ο ιστότοπος"
+
+#: src/screens/dashboard/components/RecentContactsCard.jsx:38
+msgid "Newest contacts from this site"
+msgstr "Οι νεότερες επαφές από αυτόν τον ιστότοπο"
+
+#: src/screens/dashboard/components/ThisSiteCard.jsx:55
+msgid "No integrations are turned on."
+msgstr "Δεν υπάρχουν ενεργοποιημένες ενσωματώσεις."
+
+#: src/screens/dashboard/components/ThisSiteCard.jsx:56
+msgid "Turn one on"
+msgstr "Ενεργοποιήστε μία"
+
+#: src/screens/dashboard/components/ThisSiteCard.jsx:62
+msgid "Waiting"
+msgstr "Σε αναμονή"
+
+#: src/screens/dashboard/components/ThisSiteCard.jsx:65
+msgid "From the sync log on this site."
+msgstr "Από την καταγραφή συγχρονισμού αυτού του ιστότοπου."
+
+#. translators: %d: number of failed syncs
+#: src/screens/dashboard/components/ThisSiteCard.jsx:71
+#, js-format
+msgid "Review %d failed syncs in Logs →"
+msgstr "Ελέγξτε %d αποτυχημένους συγχρονισμούς στις Καταγραφές →"
+
+#: src/screens/dashboard/Dashboard.jsx:33
+msgid "Last 7 days"
+msgstr "Τελευταίες 7 ημέρες"
+
+#: src/screens/dashboard/Dashboard.jsx:34
+msgid "Last 30 days"
+msgstr "Τελευταίες 30 ημέρες"
+
+#: src/screens/dashboard/Dashboard.jsx:35
+msgid "Last 90 days"
+msgstr "Τελευταίες 90 ημέρες"
+
+#. translators: %s: the admin's first name
+#: src/screens/dashboard/Dashboard.jsx:69
+#, js-format
+msgid "Welcome back, %s"
+msgstr "Καλώς ήρθατε ξανά, %s"
+
+#: src/screens/dashboard/Dashboard.jsx:72
+msgid "Welcome back"
+msgstr "Καλώς ήρθατε ξανά"
+
+#: src/screens/dashboard/Dashboard.jsx:92
+msgid "Showing"
+msgstr "Εμφάνιση"
+
+#: src/screens/dashboard/Dashboard.jsx:96
+msgid "Date range"
+msgstr "Εύρος ημερομηνιών"
+
+#: src/screens/dashboard/Dashboard.jsx:115
+#: src/screens/dashboard/SetupScreen.jsx:136
+msgid "Open SureContact"
+msgstr "Άνοιγμα SureContact"
+
+#: src/screens/dashboard/Dashboard.jsx:124
+msgid "Account numbers could not load"
+msgstr "Δεν ήταν δυνατή η φόρτωση των στοιχείων λογαριασμού"
+
+#: src/screens/dashboard/Dashboard.jsx:125
+msgid "SureContact did not respond. Cards using this site's data are still shown below."
+msgstr "Το SureContact δεν απάντησε. Οι κάρτες που χρησιμοποιούν δεδομένα αυτού του ιστότοπου εξακολουθούν να εμφανίζονται παρακάτω."
+
+#: src/screens/dashboard/SetupScreen.jsx:58
+msgid "Connect your site"
+msgstr "Συνδέστε τον ιστότοπό σας"
+
+#: src/screens/dashboard/SetupScreen.jsx:59
+msgid "Done. This site is linked to your SureContact workspace."
+msgstr "Ολοκληρώθηκε. Αυτός ο ιστότοπος είναι συνδεδεμένος με τον χώρο εργασίας σας στο SureContact."
+
+#: src/screens/dashboard/SetupScreen.jsx:64
+msgid "Turn on an integration"
+msgstr "Ενεργοποιήστε μια ενσωμάτωση"
+
+#: src/screens/dashboard/SetupScreen.jsx:66
+msgid "Done. Contacts are coming in from your site."
+msgstr "Ολοκληρώθηκε. Οι επαφές έρχονται από τον ιστότοπό σας."
+
+#: src/screens/dashboard/SetupScreen.jsx:67
+msgid "Choose which plugins send contacts to SureContact, like WooCommerce or your forms."
+msgstr "Επιλέξτε ποια πρόσθετα στέλνουν επαφές στο SureContact, όπως το WooCommerce ή οι φόρμες σας."
+
+#: src/screens/dashboard/SetupScreen.jsx:69
+msgid "Set up integrations"
+msgstr "Ρύθμιση ενσωματώσεων"
+
+#: src/screens/dashboard/SetupScreen.jsx:76
+msgid "Done. Your first contacts are in SureContact."
+msgstr "Ολοκληρώθηκε. Οι πρώτες σας επαφές βρίσκονται στο SureContact."
+
+#: src/screens/dashboard/SetupScreen.jsx:77
+msgid "Bring in the customers, users and subscribers you already have."
+msgstr "Φέρτε τους πελάτες, τους χρήστες και τους συνδρομητές που ήδη έχετε."
+
+#: src/screens/dashboard/SetupScreen.jsx:79
+msgid "Start Bulk Sync"
+msgstr "Έναρξη Μαζικού Συγχρονισμού"
+
+#: src/screens/dashboard/SetupScreen.jsx:84
+msgid "Turn on your first automation"
+msgstr "Ενεργοποιήστε την πρώτη σας αυτοματοποίηση"
+
+#: src/screens/dashboard/SetupScreen.jsx:85
+msgid "Welcome new contacts or recover abandoned carts automatically."
+msgstr "Καλωσορίστε νέες επαφές ή ανακτήστε εγκαταλελειμμένα καλάθια αυτόματα."
+
+#: src/screens/dashboard/SetupScreen.jsx:87
+msgid "Browse automations"
+msgstr "Περιήγηση στις αυτοματοποιήσεις"
+
+#: src/screens/dashboard/SetupScreen.jsx:93
+msgid "Pick a template and email your contacts."
+msgstr "Επιλέξτε ένα πρότυπο και στείλτε email στις επαφές σας."
+
+#: src/screens/dashboard/SetupScreen.jsx:95
+msgid "Create campaign"
+msgstr "Δημιουργία καμπάνιας"
+
+#: src/screens/dashboard/SetupScreen.jsx:109
+msgid "Could not skip setup. Please try again."
+msgstr "Δεν ήταν δυνατή η παράλειψη της ρύθμισης. Δοκιμάστε ξανά."
+
+#: src/screens/dashboard/SetupScreen.jsx:120
+msgid "A couple of steps and your contacts start syncing on their own."
+msgstr "Λίγα βήματα και οι επαφές σας αρχίζουν να συγχρονίζονται μόνες τους."
+
+#: src/screens/dashboard/SetupScreen.jsx:127
+msgid "Skip setup, go to dashboard"
+msgstr "Παράλειψη ρύθμισης, μετάβαση στον πίνακα ελέγχου"
+
+#: src/screens/dashboard/SetupScreen.jsx:145
+msgid "Get set up"
+msgstr "Ξεκινήστε τη ρύθμιση"
+
+#. translators: 1: steps done, 2: total required steps
+#: src/screens/dashboard/SetupScreen.jsx:149
+#, js-format
+msgid "%1$d of %2$d done"
+msgstr "%1$d από %2$d ολοκληρώθηκαν"
+
+#: src/screens/dashboard/SetupScreen.jsx:161
+msgid "Setup progress"
+msgstr "Πρόοδος ρύθμισης"
+
+#: src/screens/dashboard/SetupScreen.jsx:199
+msgid "Found on this site"
+msgstr "Βρέθηκαν σε αυτόν τον ιστότοπο"
+
+#: src/screens/dashboard/SetupScreen.jsx:200
+msgid "These plugins can send contacts to SureContact."
+msgstr "Αυτά τα πρόσθετα μπορούν να στέλνουν επαφές στο SureContact."
+
+#: src/screens/dashboard/SetupScreen.jsx:202
+msgid "No supported plugins found yet. WordPress user sign-ups can still sync."
+msgstr "Δεν βρέθηκαν ακόμη υποστηριζόμενα πρόσθετα. Οι εγγραφές χρηστών του WordPress μπορούν να συγχρονιστούν κανονικά."
+
+#: src/screens/dashboard/SetupScreen.jsx:216
+msgid "Active"
+msgstr "Ενεργό"
+
+#: src/screens/dashboard/SetupScreen.jsx:216
+msgid "Not set up"
+msgstr "Δεν έχει ρυθμιστεί"
+
+#: src/screens/dashboard/SetupScreen.jsx:224
+msgid "See how it works"
+msgstr "Δείτε πώς λειτουργεί"
+
+#: src/screens/sync-contacts/PlanLimitNotice.jsx:42
+msgid "Contact sync paused"
+msgstr "Ο συγχρονισμός επαφών τέθηκε σε παύση"
+
+#: src/screens/sync-contacts/PlanLimitNotice.jsx:43
+msgid "Plan limit reached"
+msgstr "Συμπληρώθηκε το όριο του προγράμματος"
+
+#: src/screens/sync-contacts/PlanLimitNotice.jsx:50
+msgid "Your plan’s limit is full, so the rest of your contacts are waiting to sync. Upgrade your plan to keep syncing."
+msgstr "Το όριο του προγράμματός σας έχει συμπληρωθεί, οπότε οι υπόλοιπες επαφές σας περιμένουν να συγχρονιστούν. Αναβαθμίστε το πρόγραμμά σας για να συνεχίσετε τον συγχρονισμό."

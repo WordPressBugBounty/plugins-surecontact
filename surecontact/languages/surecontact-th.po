@@ -14,20 +14,10 @@ msgstr ""
 "X-Domain: surecontact\n"
 "X-Generator: WP-CLI 2.12.0\n"
 
-#. Plugin Name of the plugin
-#: surecontact.php
-msgid "SureContact – Newsletters, Email Marketing, Automation, Revenue Tracking & CRM"
-msgstr "SureContact – จดหมายข่าว, การตลาดผ่านอีเมล, การทำงานอัตโนมัติ, การติดตามรายได้ & CRM"
-
 #. Plugin URI of the plugin
 #: surecontact.php
 msgid "https://surecontact.com"
 msgstr "https://surecontact.com"
-
-#. Description of the plugin
-#: surecontact.php
-msgid "Send newsletters, set up email automations, manage contacts and track ecommerce revenue in a CRM for WordPress."
-msgstr "ส่งจดหมายข่าว, ตั้งค่าการทำงานอัตโนมัติทางอีเมล, จัดการผู้ติดต่อและติดตามรายได้จากอีคอมเมิร์ซใน CRM สำหรับ WordPress."
 
 #. Author of the plugin
 #: surecontact.php
@@ -445,7 +435,7 @@ msgstr "SureContact เชื่อมต่อแล้ว"
 
 #: includes/admin/class-admin-menu.php:81
 #: includes/admin/class-admin-menu.php:82
-#: src/components/NavMenu.jsx:21
+#: src/components/NavMenu.jsx:24
 msgid "Dashboard"
 msgstr "แดชบอร์ด"
 
@@ -770,48 +760,48 @@ msgstr "ลบรายการในคิวแล้ว。"
 msgid "%d queue items deleted."
 msgstr "%d รายการในคิวถูกลบแล้ว。"
 
-#: includes/api-wp/class-rest-controller.php:173
+#: includes/api-wp/class-rest-controller.php:174
 msgid "Authorization header is required."
 msgstr "ต้องมีหัวเรื่องการรับรองความถูกต้อง。"
 
-#: includes/api-wp/class-rest-controller.php:182
+#: includes/api-wp/class-rest-controller.php:183
 msgid "Invalid authorization header format. Expected: Bearer {token}"
 msgstr "รูปแบบหัวเรื่องการรับรองความถูกต้องไม่ถูกต้อง คาดว่า: Bearer {token}"
 
-#: includes/api-wp/class-rest-controller.php:196
+#: includes/api-wp/class-rest-controller.php:197
 msgid "No active connection found."
 msgstr "ไม่พบการเชื่อมต่อที่ใช้งานอยู่。"
 
-#: includes/api-wp/class-rest-controller.php:205
+#: includes/api-wp/class-rest-controller.php:206
 msgid "Invalid bearer token."
 msgstr "Bearer token ไม่ถูกต้อง。"
 
-#: includes/api-wp/class-rest-controller.php:246
+#: includes/api-wp/class-rest-controller.php:247
 msgid "Name must be between 1 and 60 characters."
 msgstr "ชื่อจะต้องมีความยาวระหว่าง 1 ถึง 60 ตัวอักษร。"
 
-#: includes/api-wp/class-rest-controller.php:266
+#: includes/api-wp/class-rest-controller.php:267
 #: includes/class-auth-manager.php:367
 msgid "A valid email address is required."
 msgstr "ต้องมีที่อยู่อีเมลที่ถูกต้อง。"
 
-#: includes/api-wp/class-rest-controller.php:293
+#: includes/api-wp/class-rest-controller.php:294
 msgid "This site is already connected to SureContact."
 msgstr "ไซต์นี้เชื่อมต่อกับ SureContact อยู่แล้ว。"
 
-#: includes/api-wp/class-rest-controller.php:311
+#: includes/api-wp/class-rest-controller.php:312
 msgid "Account created and connected to SureContact."
 msgstr "สร้างบัญชีและเชื่อมต่อกับ SureContact แล้ว。"
 
-#: includes/api-wp/class-rest-controller.php:329
+#: includes/api-wp/class-rest-controller.php:330
 msgid "Successfully disconnected from SureContact."
 msgstr "ตัดการเชื่อมต่อจาก SureContact เรียบร้อยแล้ว。"
 
-#: includes/api-wp/class-rest-controller.php:354
+#: includes/api-wp/class-rest-controller.php:355
 msgid "Workspace UUID does not match."
 msgstr "UUID ของพื้นที่ทำงานไม่ตรงกัน。"
 
-#: includes/api-wp/class-rest-controller.php:364
+#: includes/api-wp/class-rest-controller.php:365
 msgid "Connection successfully disconnected by SaaS platform."
 msgstr "ตัดการเชื่อมต่อเรียบร้อยแล้วโดยแพลตฟอร์ม SaaS。"
 
@@ -1165,25 +1155,25 @@ msgid "%s ago"
 msgstr "%s ที่แล้ว"
 
 #. translators: %1$s: provided slug, %2$s: comma-separated valid slugs
-#: includes/class-integrations-loader.php:834
+#: includes/class-integrations-loader.php:843
 #, php-format
 msgid "Integration not found: \"%1$s\". Available integrations: %2$s"
 msgstr "ไม่พบการบูรณาการ: \"%1$s\". การบูรณาการที่มีอยู่: %2$s"
 
 #. translators: %1$s: provided item type, %2$s: comma-separated valid types
-#: includes/class-integrations-loader.php:859
+#: includes/class-integrations-loader.php:868
 #, php-format
 msgid "Invalid item type \"%1$s\". Valid types: %2$s"
 msgstr "ประเภทไอเท็มไม่ถูกต้อง \"%1$s\". ประเภทที่ถูกต้อง: %2$s"
 
 #. translators: %1$s: provided item ID, %2$s: item type
-#: includes/class-integrations-loader.php:879
+#: includes/class-integrations-loader.php:888
 #, php-format
 msgid "Item ID \"%1$s\" not found for item type \"%2$s\"."
 msgstr "ไม่พบ ID ไอเท็ม \"%1$s\" สำหรับประเภทไอเท็ม \"%2$s\"."
 
 #. translators: %1$s: provided event, %2$s: item type, %3$s: comma-separated valid events
-#: includes/class-integrations-loader.php:899
+#: includes/class-integrations-loader.php:908
 #, php-format
 msgid "Invalid event \"%1$s\" for item type \"%2$s\". Valid events: %3$s"
 msgstr "เหตุการณ์ที่ไม่ถูกต้อง \"%1$s\" สำหรับประเภทไอเท็ม \"%2$s\". เหตุการณ์ที่ถูกต้อง: %3$s"
@@ -1238,68 +1228,68 @@ msgstr "คืนเงินการซื้อ"
 msgid "Sync Custom Field"
 msgstr "ซิงค์ฟิลด์ที่กำหนดเอง"
 
-#: includes/class-queue-manager.php:142
+#: includes/class-queue-manager.php:177
 msgid "This log entry is not an API request and cannot be retried."
 msgstr "บันทึกการเข้าสู่ระบบนี้ไม่ใช่คำขอ API และไม่สามารถลองใหม่ได้."
 
-#: includes/class-queue-manager.php:146
+#: includes/class-queue-manager.php:181
 msgid "Retry failed. Check the log entry for details."
 msgstr "ลองใหม่ล้มเหลว ตรวจสอบบันทึกการเข้าสู่ระบบเพื่อดูรายละเอียด."
 
-#: includes/class-saas-client.php:247
-#: includes/class-saas-client.php:310
-#: includes/class-saas-client.php:374
-#: includes/class-saas-client.php:491
+#: includes/class-saas-client.php:301
+#: includes/class-saas-client.php:367
+#: includes/class-saas-client.php:431
+#: includes/class-saas-client.php:548
 msgid "Invalid JSON response from API"
 msgstr "การตอบสนอง JSON ไม่ถูกต้องจาก API"
 
 #. translators: %s: exception message
-#: includes/class-saas-client.php:255
-#: includes/class-saas-client.php:318
-#: includes/class-saas-client.php:382
-#: includes/class-saas-client.php:435
-#: includes/class-saas-client.php:499
+#: includes/class-saas-client.php:309
+#: includes/class-saas-client.php:375
+#: includes/class-saas-client.php:439
+#: includes/class-saas-client.php:492
+#: includes/class-saas-client.php:556
 #, php-format
 msgid "Exception during API request: %s"
 msgstr "ข้อยกเว้นระหว่างคำขอ API: %s"
 
 #. translators: %d: HTTP status code
-#: includes/class-saas-client.php:556
+#: includes/class-saas-client.php:613
 #, php-format
 msgid "Request failed (error %d). Please try again."
 msgstr "คำขอล้มเหลว (ข้อผิดพลาด %d). กรุณาลองอีกครั้ง."
 
-#: includes/integrations/class-base-integration.php:1164
+#: includes/integrations/class-base-integration.php:1227
 #: includes/integrations/class-fluentcrm-integration.php:338
 msgid "Add to Lists"
 msgstr "เพิ่มลงในรายการ"
 
-#: includes/integrations/class-base-integration.php:1165
+#: includes/integrations/class-base-integration.php:1228
 msgid "Select lists to add contacts to"
 msgstr "เลือกบัญชีรายการเพื่อเพิ่มผู้ติดต่อ"
 
-#: includes/integrations/class-base-integration.php:1170
+#: includes/integrations/class-base-integration.php:1233
 #: includes/integrations/class-fluentcrm-integration.php:344
 msgid "Add Tags"
 msgstr "เพิ่มแท็ก"
 
-#: includes/integrations/class-base-integration.php:1171
+#: includes/integrations/class-base-integration.php:1234
 msgid "Select tags to add to contacts"
 msgstr "เลือกแท็กเพื่อเพิ่มในผู้ติดต่อ"
 
-#: includes/integrations/class-base-integration.php:1176
+#: includes/integrations/class-base-integration.php:1239
 msgid "Remove from Lists"
 msgstr "ลบออกจากรายการ"
 
-#: includes/integrations/class-base-integration.php:1177
+#: includes/integrations/class-base-integration.php:1240
 msgid "Select lists to remove contacts from"
 msgstr "เลือกบัญชีรายการเพื่อถอนผู้ติดต่อ"
 
-#: includes/integrations/class-base-integration.php:1182
+#: includes/integrations/class-base-integration.php:1245
 msgid "Remove Tags"
 msgstr "ลบแท็ก"
 
-#: includes/integrations/class-base-integration.php:1183
+#: includes/integrations/class-base-integration.php:1246
 msgid "Select tags to remove from contacts"
 msgstr "เลือกแท็กเพื่อลบออกจากผู้ติดต่อ"
 
@@ -1464,43 +1454,47 @@ msgstr "ซิงค์การส่งแบบฟอร์ม Contact Form 7
 
 #: includes/integrations/class-contact-form-7-integration.php:87
 #: includes/integrations/class-elementor-forms-integration.php:277
-#: includes/integrations/class-fluent-forms-integration.php:66
+#: includes/integrations/class-fluent-forms-integration.php:86
 #: includes/integrations/class-gravity-forms-integration.php:130
 #: includes/integrations/class-jetformbuilder-integration.php:90
-#: includes/integrations/class-sureforms-integration.php:85
+#: includes/integrations/class-sureforms-integration.php:94
 #: includes/integrations/class-wpforms-integration.php:80
+#: includes/integrations/class-wsforms-integration.php:106
 msgid "Form"
 msgstr "แบบฟอร์ม"
 
 #: includes/integrations/class-contact-form-7-integration.php:106
 #: includes/integrations/class-convert-pro-integration.php:138
 #: includes/integrations/class-elementor-forms-integration.php:296
-#: includes/integrations/class-fluent-forms-integration.php:85
+#: includes/integrations/class-fluent-forms-integration.php:105
 #: includes/integrations/class-gravity-forms-integration.php:149
 #: includes/integrations/class-jetformbuilder-integration.php:109
-#: includes/integrations/class-sureforms-integration.php:104
+#: includes/integrations/class-sureforms-integration.php:113
 #: includes/integrations/class-wpforms-integration.php:99
+#: includes/integrations/class-wsforms-integration.php:125
 msgid "Submission"
 msgstr "การส่ง"
 
 #: includes/integrations/class-contact-form-7-integration.php:132
 #: includes/integrations/class-convert-pro-integration.php:159
 #: includes/integrations/class-elementor-forms-integration.php:319
-#: includes/integrations/class-fluent-forms-integration.php:109
+#: includes/integrations/class-fluent-forms-integration.php:129
 #: includes/integrations/class-gravity-forms-integration.php:175
 #: includes/integrations/class-jetformbuilder-integration.php:131
-#: includes/integrations/class-sureforms-integration.php:130
+#: includes/integrations/class-sureforms-integration.php:139
 #: includes/integrations/class-wpforms-integration.php:125
+#: includes/integrations/class-wsforms-integration.php:151
 msgid "Field Mapping"
 msgstr "การแมพฟิลด์"
 
 #: includes/integrations/class-contact-form-7-integration.php:133
 #: includes/integrations/class-elementor-forms-integration.php:320
-#: includes/integrations/class-fluent-forms-integration.php:110
+#: includes/integrations/class-fluent-forms-integration.php:130
 #: includes/integrations/class-gravity-forms-integration.php:176
 #: includes/integrations/class-jetformbuilder-integration.php:132
-#: includes/integrations/class-sureforms-integration.php:131
+#: includes/integrations/class-sureforms-integration.php:140
 #: includes/integrations/class-wpforms-integration.php:126
+#: includes/integrations/class-wsforms-integration.php:152
 msgid "Map form fields to CRM fields. At minimum, you should map the email field."
 msgstr "แมพฟิลด์ของแบบฟอร์มกับฟิลด์ CRM อย่างน้อยคุณควรแมพฟิลด์อีเมล"
 
@@ -1522,7 +1516,7 @@ msgstr "ซิงค์ข้อมูลติดต่อของลูกค
 
 #: includes/integrations/class-edd-integration.php:90
 #: includes/integrations/class-latepoint-integration.php:265
-#: includes/integrations/class-surecart-integration.php:317
+#: includes/integrations/class-surecart-integration.php:305
 #: includes/integrations/class-woocommerce-integration.php:271
 msgid "Track Order Data"
 msgstr "ติดตามข้อมูลออร์เดอร์"
@@ -1533,7 +1527,7 @@ msgstr "ส่งข้อมูลออร์เดอร์ที่ละเ
 
 #: includes/integrations/class-edd-integration.php:97
 #: includes/integrations/class-latepoint-integration.php:286
-#: includes/integrations/class-surecart-integration.php:324
+#: includes/integrations/class-surecart-integration.php:312
 #: includes/integrations/class-woocommerce-integration.php:278
 msgid "Track Refunds"
 msgstr "ติดตามการคืนเงิน"
@@ -1622,13 +1616,13 @@ msgid "Discount Code"
 msgstr "รหัสส่วนลด"
 
 #: includes/integrations/class-edd-integration.php:204
-#: includes/integrations/class-surecart-integration.php:375
+#: includes/integrations/class-surecart-integration.php:363
 #: includes/integrations/class-woocommerce-integration.php:428
 msgid "Purchase"
 msgstr "การซื้อ"
 
 #: includes/integrations/class-edd-integration.php:208
-#: includes/integrations/class-surecart-integration.php:383
+#: includes/integrations/class-surecart-integration.php:371
 #: includes/integrations/class-woocommerce-integration.php:432
 msgid "Refund"
 msgstr "การคืนเงิน"
@@ -1682,14 +1676,14 @@ msgstr "ไม่สามารถดึงสถานะงานได้"
 
 #: includes/integrations/class-edd-order-sync.php:487
 #: includes/integrations/class-latepoint-integration.php:704
-#: includes/integrations/class-surecart-integration.php:1479
+#: includes/integrations/class-surecart-integration.php:1684
 #: includes/integrations/class-surecart-order-sync.php:528
 #: includes/integrations/class-woocommerce-order-sync.php:481
 msgid "Order cancelled"
 msgstr "คำสั่งซื้อถูกยกเลิก"
 
 #: includes/integrations/class-edd-order-sync.php:557
-#: includes/integrations/class-surecart-integration.php:1315
+#: includes/integrations/class-surecart-integration.php:1520
 #: includes/integrations/class-surecart-order-sync.php:598
 #: includes/integrations/class-woocommerce-order-sync.php:539
 msgid "Order refunded"
@@ -1699,7 +1693,7 @@ msgstr "คืนเงินคำสั่งซื้อ"
 msgid "Sync Elementor Forms submissions with per-form field mapping"
 msgstr "ซิงโครไนซ์การส่งฟอร์ม Elementor กับการแมปฟิลด์ต่อฟอร์ม"
 
-#: includes/integrations/class-fluent-forms-integration.php:39
+#: includes/integrations/class-fluent-forms-integration.php:59
 msgid "Sync Fluent Forms submissions with per-form field mapping"
 msgstr "ซิงโครไนซ์การส่งฟอร์ม Fluent กับการแมปฟิลด์ต่อฟอร์ม"
 
@@ -1728,6 +1722,7 @@ msgid "Failed to retrieve job status."
 msgstr "ไม่สามารถดึงสถานะงานได้."
 
 #: includes/integrations/class-fluentcrm-contact-sync.php:88
+#: src/screens/dashboard/components/PlanUsageCard.jsx:61
 msgid "Contacts"
 msgstr "ผู้ติดต่อ"
 
@@ -1793,37 +1788,37 @@ msgstr "อีเมล"
 
 #: includes/integrations/class-fluentcrm-integration.php:215
 #: includes/integrations/class-latepoint-integration.php:125
-#: includes/integrations/class-surecart-integration.php:140
+#: includes/integrations/class-surecart-integration.php:128
 msgid "Phone"
 msgstr "โทรศัพท์"
 
 #: includes/integrations/class-fluentcrm-integration.php:219
-#: includes/integrations/class-surecart-integration.php:116
+#: includes/integrations/class-surecart-integration.php:104
 msgid "Address Line 1"
 msgstr "ที่อยู่บรรทัด 1"
 
 #: includes/integrations/class-fluentcrm-integration.php:223
-#: includes/integrations/class-surecart-integration.php:120
+#: includes/integrations/class-surecart-integration.php:108
 msgid "Address Line 2"
 msgstr "ที่อยู่บรรทัด 2"
 
 #: includes/integrations/class-fluentcrm-integration.php:227
-#: includes/integrations/class-surecart-integration.php:124
+#: includes/integrations/class-surecart-integration.php:112
 msgid "City"
 msgstr "เมือง"
 
 #: includes/integrations/class-fluentcrm-integration.php:231
-#: includes/integrations/class-surecart-integration.php:128
+#: includes/integrations/class-surecart-integration.php:116
 msgid "State"
 msgstr "รัฐ"
 
 #: includes/integrations/class-fluentcrm-integration.php:235
-#: includes/integrations/class-surecart-integration.php:136
+#: includes/integrations/class-surecart-integration.php:124
 msgid "Postal Code"
 msgstr "รหัสไปรษณีย์"
 
 #: includes/integrations/class-fluentcrm-integration.php:239
-#: includes/integrations/class-surecart-integration.php:132
+#: includes/integrations/class-surecart-integration.php:120
 msgid "Country"
 msgstr "ประเทศ"
 
@@ -2018,7 +2013,7 @@ msgid "Send payment transaction information to SureContact"
 msgstr "ส่งข้อมูลธุรกรรมการชำระเงินไปยัง SureContact"
 
 #: includes/integrations/class-latepoint-integration.php:279
-#: includes/integrations/class-surecart-integration.php:331
+#: includes/integrations/class-surecart-integration.php:319
 #: includes/integrations/class-woocommerce-integration.php:285
 msgid "Track Cancellations"
 msgstr "ติดตามการยกเลิก"
@@ -2040,7 +2035,7 @@ msgid "Location"
 msgstr "ตำแหน่ง"
 
 #: includes/integrations/class-latepoint-integration.php:315
-#: includes/integrations/class-surecart-integration.php:356
+#: includes/integrations/class-surecart-integration.php:344
 #: includes/integrations/class-woocommerce-integration.php:408
 msgid "Coupon"
 msgstr "คูปอง"
@@ -2070,7 +2065,7 @@ msgid "Booking No Show"
 msgstr "การจองที่ไม่มาที่นัด"
 
 #: includes/integrations/class-latepoint-integration.php:366
-#: includes/integrations/class-surecart-integration.php:391
+#: includes/integrations/class-surecart-integration.php:379
 #: includes/integrations/class-woocommerce-integration.php:444
 msgid "Applied"
 msgstr "ที่ถูกนำไปใช้"
@@ -2114,8 +2109,8 @@ msgstr "สถานที่ที่ไม่มีชื่อ"
 
 #: includes/integrations/class-latepoint-integration.php:1610
 #: includes/integrations/class-latepoint-integration.php:1664
-#: includes/integrations/class-surecart-integration.php:2211
-#: includes/integrations/class-surecart-integration.php:2263
+#: includes/integrations/class-surecart-integration.php:2434
+#: includes/integrations/class-surecart-integration.php:2486
 #: includes/integrations/class-woocommerce-integration.php:2063
 #: includes/integrations/class-woocommerce-integration.php:2109
 msgid "All Coupons"
@@ -2170,38 +2165,38 @@ msgstr "ทั้งหมดของวิดีโอ"
 msgid "Untitled Video"
 msgstr "วิดีโอที่ไม่มีชื่อ"
 
-#: includes/integrations/class-surecart-integration.php:73
+#: includes/integrations/class-surecart-integration.php:61
 msgid "Sync SureCart customer contact information and track order purchases. Note: SureCart automatically creates WordPress accounts for all customers."
 msgstr "ซิงค์ข้อมูลลูกค้าของ SureCart และติดตามการสั่งซื้อสินค้า หมายเหตุ: SureCart จะสร้างบัญชี WordPress ให้อัตโนมัติสำหรับลูกค้าทุกคน"
 
-#: includes/integrations/class-surecart-integration.php:97
+#: includes/integrations/class-surecart-integration.php:85
 msgid "SureCart"
 msgstr "SureCart"
 
-#: includes/integrations/class-surecart-integration.php:318
+#: includes/integrations/class-surecart-integration.php:306
 msgid "Send detailed order information including subscription renewals to SureContact for revenue tracking and analytics"
 msgstr "ส่งข้อมูลคำสั่งซื้อละเอียดรวมถึงการต่ออายุสมาชิกไปยัง SureContact สำหรับการติดตามรายได้และการวิเคราะห์"
 
-#: includes/integrations/class-surecart-integration.php:325
+#: includes/integrations/class-surecart-integration.php:313
 msgid "Send refund information to SureContact when purchases are refunded"
 msgstr "ส่งข้อมูลการคืนเงินไปยัง SureContact เมื่อมีการคืนเงินการซื้อ"
 
-#: includes/integrations/class-surecart-integration.php:332
+#: includes/integrations/class-surecart-integration.php:320
 msgid "Send cancellation information to SureContact when orders or subscriptions are cancelled"
 msgstr "ส่งข้อมูลการยกเลิกไปยัง SureContact เมื่อการสั่งซื้อหรือสมาชิกถูกยกเลิก"
 
-#: includes/integrations/class-surecart-integration.php:352
+#: includes/integrations/class-surecart-integration.php:340
 #: includes/integrations/class-woocommerce-integration.php:400
 msgid "Product"
 msgstr "สินค้า"
 
-#: includes/integrations/class-surecart-integration.php:379
+#: includes/integrations/class-surecart-integration.php:367
 #: includes/integrations/class-woocommerce-integration.php:436
 msgid "Cancellation"
 msgstr "การยกเลิก"
 
-#: includes/integrations/class-surecart-integration.php:2018
-#: includes/integrations/class-surecart-integration.php:2261
+#: includes/integrations/class-surecart-integration.php:2241
+#: includes/integrations/class-surecart-integration.php:2484
 #: includes/integrations/class-woocommerce-integration.php:1923
 #: includes/integrations/class-woocommerce-integration.php:2105
 msgid "All Products"
@@ -2261,7 +2256,7 @@ msgstr "ทุกพื้นที่"
 msgid "All Courses"
 msgstr "ทุกหลักสูตร"
 
-#: includes/integrations/class-sureforms-integration.php:57
+#: includes/integrations/class-sureforms-integration.php:66
 msgid "Sync SureForms submissions with per-form field mapping"
 msgstr "ซิงค์การส่ง SureForms กับการแมพฟิลด์ต่อแบบฟอร์ม"
 
@@ -3055,10 +3050,6 @@ msgstr "ยินดีต้อนรับ"
 msgid "Automate your workflow"
 msgstr "อัตโนมัติการทำงานของคุณ"
 
-#: src/components/AuthPage.jsx:108
-msgid "Welcome series, abandoned carts, post-purchase follow-ups — running on autopilot."
-msgstr "ชุดการต้อนรับ, รถเข็นที่ถูกทิ้ง, การติดตามหลังการซื้อ — ทำงานในโหมดอัตโนมัติ."
-
 #: src/components/AuthPage.jsx:113
 msgid "Signup"
 msgstr "ลงทะเบียน"
@@ -3111,10 +3102,6 @@ msgstr "การตลาดทางอีเมล & CRM "
 msgid "built for WordPress"
 msgstr "สร้างขึ้นสำหรับ WordPress"
 
-#: src/components/AuthPage.jsx:236
-msgid "Turn your WordPress visitors into customers. Capture leads with forms, sync contacts in real-time, and send beautiful campaigns — all without leaving your dashboard."
-msgstr "เปลี่ยนผู้เข้าชม WordPress ของคุณให้เป็นลูกค้า จับข้อมูลเมลด้วยฟอร์ม, ซิงค์ผู้ติดต่อแบบเรียลไทม์ และส่งแคมเปญที่สวยงาม — ทั้งหมดนี้โดยไม่ต้องออกจากแดชบอร์ดของคุณ."
-
 #: src/components/AuthPage.jsx:245
 msgid "Already have an account?"
 msgstr "คุณมีบัญชีอยู่แล้วหรือไม่?"
@@ -3124,7 +3111,7 @@ msgid "Sign in"
 msgstr "เข้าสู่ระบบ"
 
 #: src/components/AuthPage.jsx:258
-#: src/screens/dashboard/Dashboard.jsx:274
+#: src/screens/dashboard/SetupScreen.jsx:229
 msgid "SureContact overview video"
 msgstr "วิดีโอภาพรวม SureContact"
 
@@ -3144,10 +3131,6 @@ msgstr "ง่ายจริงๆ"
 msgid "?"
 msgstr "?"
 
-#: src/components/AuthPage.jsx:279
-msgid "SureContact gives you everything you need to grow a list, send beautiful emails, and automate your follow-ups — natively inside WordPress."
-msgstr "SureContact ให้คุณทุกสิ่งที่คุณต้องการในการเติบโตของรายชื่อ ส่งอีเมลที่สวยงาม และทำให้การติดตามอัตโนมัติ — ภายใน WordPress."
-
 #: src/components/AuthPage.jsx:311
 msgid "Get started in minutes"
 msgstr "เริ่มต้นในไม่กี่นาที"
@@ -3156,19 +3139,12 @@ msgstr "เริ่มต้นในไม่กี่นาที"
 msgid "How it works"
 msgstr "วิธีการทำงาน"
 
-#: src/components/AuthPage.jsx:317
-msgid "From plugin activation to your first campaign — three steps, no friction."
-msgstr "จากการเปิดใช้งานปลั๊กอินจนถึงแคมเปญแรกของคุณ — สามขั้นตอน ไม่มีความยุ่งยาก."
-
 #: src/components/AuthPage.jsx:324
 msgid "Confirm your details"
 msgstr "ยืนยันรายละเอียดของคุณ"
 
-#: src/components/AuthPage.jsx:325
-msgid "Your name, email, and site URL are auto-filled from WordPress. Just confirm and continue — no signup form to fight with."
-msgstr "ชื่อ, อีเมล, และ URL ของไซต์ของคุณจะถูกกรอกอัตโนมัติจาก WordPress เพียงแค่ยืนยันและดำเนินการต่อ — ไม่มีฟอร์มลงทะเบียนให้ต่อสู้."
-
 #: src/components/AuthPage.jsx:328
+#: src/screens/dashboard/SetupScreen.jsx:74
 msgid "Sync your contacts"
 msgstr "ซิงค์ผู้ติดต่อของคุณ"
 
@@ -3177,6 +3153,7 @@ msgid "SureContact pulls in existing WP users, WooCommerce customers, and form s
 msgstr "SureContact ดึงข้อมูลผู้ใช้ WP ที่มีอยู่ ลูกค้า WooCommerce และการส่งแบบฟอร์มโดยอัตโนมัติ การซิงค์สองทางช่วยให้ทุกอย่างสดใหม่"
 
 #: src/components/AuthPage.jsx:332
+#: src/screens/dashboard/SetupScreen.jsx:92
 msgid "Send your first campaign"
 msgstr "ส่งแคมเปญแรกของคุณ"
 
@@ -3185,7 +3162,7 @@ msgid "Pick a template, drag in a few blocks, hit send. Or set up a welcome auto
 msgstr "เลือกเทมเพลต ลากบล็อกบางส่วน แล้วกดส่ง หรือ ตั้งค่าอัตโนมัติในการต้อนรับที่ทำงานขณะคุณนอนหลับ"
 
 #: src/components/AuthPage.jsx:362
-#: src/components/NavMenu.jsx:23
+#: src/components/NavMenu.jsx:26
 #: src/screens/integrations/IntegrationsTableCard.jsx:1513
 msgid "Integrations"
 msgstr "การรวมระบบ"
@@ -3450,7 +3427,7 @@ msgstr "เพิ่มตัวเลือก"
 
 #: src/components/CreateCustomFieldForm.jsx:342
 #: src/screens/contact-fields/components/CreateCustomFieldDialog.jsx:65
-#: src/screens/dashboard/Dashboard.jsx:306
+#: src/screens/dashboard/components/DisconnectButton.jsx:89
 #: src/screens/integrations/IntegrationSettings.jsx:553
 #: src/screens/integrations/IntegrationsTableCard.jsx:2094
 #: src/screens/logs/components/LogsHeader.jsx:92
@@ -3500,7 +3477,7 @@ msgid "Error syncing fields"
 msgstr "ข้อผิดพลาดในการซิงค์ฟิลด์"
 
 #: src/components/CustomFieldSelect.jsx:133
-#: src/components/NavMenu.jsx:22
+#: src/components/NavMenu.jsx:25
 msgid "Contact Fields"
 msgstr "ฟิลด์ติดต่อ"
 
@@ -3620,6 +3597,7 @@ msgid "We're having trouble loading the %s. This could be due to a network issue
 msgstr "เรามีปัญหาในการโหลด %s อาจเกิดจากปัญหาเครือข่ายหรือเซิร์ฟเวอร์."
 
 #: src/components/ErrorBoundary.jsx:240
+#: src/screens/dashboard/Dashboard.jsx:127
 #: src/screens/logs/components/LogsTable.jsx:302
 msgid "Retry"
 msgstr "ลองอีกครั้ง"
@@ -3660,34 +3638,34 @@ msgstr "ไม่มีรายการให้บริการ"
 msgid "Sync Lists & Tags"
 msgstr "ซิงค์รายการ & แท็ก"
 
-#: src/components/NavMenu.jsx:24
+#: src/components/NavMenu.jsx:27
 #: src/screens/sync-contacts/components/SyncContactsHeader.jsx:17
 msgid "Bulk Sync"
 msgstr "ซิงค์กลุ่ม"
 
-#: src/components/NavMenu.jsx:25
+#: src/components/NavMenu.jsx:28
 msgid "Settings"
 msgstr "การตั้งค่า"
 
-#: src/components/NavMenu.jsx:26
+#: src/components/NavMenu.jsx:29
 #: src/screens/logs/components/LogsHeader.jsx:23
 msgid "Logs"
 msgstr "บันทึก"
 
-#: src/components/NavMenu.jsx:146
+#: src/components/NavMenu.jsx:149
 msgid "Open navigation menu"
 msgstr "เปิดเมนูนำทาง"
 
-#: src/components/NavMenu.jsx:167
+#: src/components/NavMenu.jsx:181
 msgid "Go to dashboard"
 msgstr "ไปที่แดชบอร์ด"
 
-#: src/components/NavMenu.jsx:188
+#: src/components/NavMenu.jsx:202
 msgid "Main navigation"
 msgstr "การนำทางหลัก"
 
 #. translators: %s: version number
-#: src/components/NavMenu.jsx:217
+#: src/components/NavMenu.jsx:241
 #, js-format
 msgid "V %s"
 msgstr "V %s"
@@ -3979,101 +3957,78 @@ msgstr "เกิดข้อผิดพลาดในการโหลดข
 msgid "Failed to load field mapping data. Please refresh the page and try again."
 msgstr "ไม่สามารถโหลดข้อมูลการทำแผนที่ฟิลด์ กรุณารีเฟรชหน้าและลองอีกครั้ง"
 
-#: src/screens/dashboard/Dashboard.jsx:45
+#: src/screens/dashboard/components/DisconnectButton.jsx:36
 msgid "Disconnect failed"
 msgstr "การตัดการเชื่อมต่อล้มเหลว"
 
-#: src/screens/dashboard/Dashboard.jsx:49
+#: src/screens/dashboard/components/DisconnectButton.jsx:40
 msgid "Disconnected"
 msgstr "ตัดการเชื่อมต่อ"
 
-#: src/screens/dashboard/Dashboard.jsx:50
+#: src/screens/dashboard/components/DisconnectButton.jsx:41
 msgid "You have been disconnected."
 msgstr "คุณได้ถูกตัดการเชื่อมต่อ"
 
-#: src/screens/dashboard/Dashboard.jsx:58
+#: src/screens/dashboard/components/DisconnectButton.jsx:49
 msgid "Disconnect Failed"
 msgstr "การตัดการเชื่อมต่อล้มเหลว"
 
-#: src/screens/dashboard/Dashboard.jsx:59
+#: src/screens/dashboard/components/DisconnectButton.jsx:50
 msgid "Unable to disconnect"
 msgstr "ไม่สามารถตัดการเชื่อมต่อได้"
 
-#: src/screens/dashboard/Dashboard.jsx:71
+#: src/screens/dashboard/components/QuickAccess.jsx:15
 msgid "VIP Support"
 msgstr "การสนับสนุน VIP"
 
-#: src/screens/dashboard/Dashboard.jsx:76
+#: src/screens/dashboard/components/QuickAccess.jsx:16
 msgid "Help Center"
 msgstr "ศูนย์ช่วยเหลือ"
 
-#: src/screens/dashboard/Dashboard.jsx:81
+#: src/screens/dashboard/components/QuickAccess.jsx:17
 msgid "Join the Community"
 msgstr "เข้าร่วมชุมชน"
 
-#: src/screens/dashboard/Dashboard.jsx:86
+#: src/screens/dashboard/components/QuickAccess.jsx:18
 msgid "Rate Us"
 msgstr "ให้คะแนนเรา"
 
-#: src/screens/dashboard/Dashboard.jsx:106
+#: src/screens/dashboard/SetupScreen.jsx:118
 msgid "Welcome to SureContact"
 msgstr "ยินดีต้อนรับสู่ SureContact"
 
-#: src/screens/dashboard/Dashboard.jsx:111
-msgid "SureContact is a comprehensive CRM platform that helps you manage customer relationships and data effectively. Connect your WordPress site to centralize customer information, track interactions, and streamline your business operations."
-msgstr "SureContact เป็นแพลตฟอร์ม CRM ที่ครอบคลุมซึ่งช่วยให้คุณจัดการความสัมพันธ์และข้อมูลลูกค้าได้อย่างมีประสิทธิภาพ เชื่อมต่อเว็บไซต์ WordPress ของคุณเพื่อรวมศูนย์ข้อมูลลูกค้า ติดตามการติดต่อ และทำให้การดำเนินธุรกิจของคุณเป็นไปได้อย่างราบรื่น"
-
-#: src/screens/dashboard/Dashboard.jsx:116
-msgid "By visiting the CRM, you will be able to see all synced contacts and manage tags, lists, and custom fields. You can create beautiful campaigns and automations, along with many other features. Excited to get started? Please click the button below."
-msgstr "โดยการเยี่ยมชม CRM คุณจะสามารถดูรายชื่อผู้ติดต่อทั้งหมดที่ซิงค์และจัดการแท็ก รายการ และฟิลด์ที่กำหนดเอง คุณสามารถสร้างแคมเปญและการทำงานอัตโนมัติที่สวยงาม พร้อมกับคุณสมบัติอื่น ๆ อีกมากมาย ตื่นเต้นที่จะเริ่มใช้งาน? กรุณาคลิกปุ่มด้านล่าง"
-
-#: src/screens/dashboard/Dashboard.jsx:127
-msgid "Visit CRM"
-msgstr "ไปที่ CRM"
-
-#: src/screens/dashboard/Dashboard.jsx:136
-msgid "Read Full Guide"
-msgstr "อ่านคู่มือฉบับสมบูรณ์"
-
-#: src/screens/dashboard/Dashboard.jsx:148
-msgid "Watch SureContact overview video"
-msgstr "ดูวิดีโอแนะนำ SureContact"
-
-#: src/screens/dashboard/Dashboard.jsx:179
-msgid "Connection Status"
-msgstr "สถานะการเชื่อมต่อ"
-
-#: src/screens/dashboard/Dashboard.jsx:184
+#: src/screens/dashboard/Dashboard.jsx:84
 msgid "Your site is connected to SureContact"
 msgstr "เว็บไซต์ของคุณเชื่อมต่อกับ SureContact"
 
-#: src/screens/dashboard/Dashboard.jsx:195
+#: src/screens/dashboard/Dashboard.jsx:85
+#: src/screens/dashboard/SetupScreen.jsx:121
 msgid "Connected"
 msgstr "เชื่อมต่อแล้ว"
 
-#: src/screens/dashboard/Dashboard.jsx:196
-#: src/screens/dashboard/Dashboard.jsx:200
-#: src/screens/dashboard/Dashboard.jsx:314
+#: src/screens/dashboard/components/DisconnectButton.jsx:60
+#: src/screens/dashboard/components/DisconnectButton.jsx:65
+#: src/screens/dashboard/components/DisconnectButton.jsx:92
 msgid "Disconnect"
 msgstr "ตัดการเชื่อมต่อ"
 
-#: src/screens/dashboard/Dashboard.jsx:228
+#: src/screens/dashboard/components/QuickAccess.jsx:30
 msgid "Quick Access"
 msgstr "การเข้าถึงด่วน"
 
-#: src/screens/dashboard/Dashboard.jsx:288
+#: src/screens/dashboard/components/DisconnectButton.jsx:75
 msgid "Disconnect from SureContact?"
 msgstr "ต้องการตัดการเชื่อมต่อจาก SureContact หรือไม่?"
 
-#: src/screens/dashboard/Dashboard.jsx:292
+#: src/screens/dashboard/components/DisconnectButton.jsx:79
 msgid "This will remove authentication and cached SureContact data from WordPress. You can reconnect anytime."
 msgstr "การทำเช่นนี้จะลบข้อมูลการตรวจสอบสิทธิ์และข้อมูล SureContact ที่เก็บไว้ในแคชจาก WordPress คุณสามารถเชื่อมต่อใหม่ได้ตลอดเวลา"
 
-#: src/screens/dashboard/Dashboard.jsx:297
+#: src/screens/dashboard/components/DisconnectButton.jsx:84
 msgid "Are you sure you want to disconnect your WordPress site from SureContact? This action will remove all cached data and authentication tokens."
 msgstr "คุณแน่ใจหรือไม่ว่าต้องการตัดการเชื่อมต่อเว็บไซต์ WordPress ของคุณจาก SureContact? การกระทำนี้จะลบข้อมูลที่เก็บไว้ในแคชทั้งหมดและโทเค็นการตรวจสอบสิทธิ์"
 
-#: src/screens/dashboard/Dashboard.jsx:314
+#: src/screens/dashboard/components/DisconnectButton.jsx:92
 msgid "Disconnecting…"
 msgstr "กำลังตัดการเชื่อมต่อ…"
 
@@ -4570,6 +4525,7 @@ msgstr "เลือกเหตุการณ์ที่จะกระตุ
 msgid "Title"
 msgstr "ชื่อ"
 
+#: src/screens/dashboard/SetupScreen.jsx:174
 #: src/screens/integrations/IntegrationsTableCard.jsx:1964
 #: src/screens/integrations/IntegrationsTableCard.jsx:1982
 msgid "Optional"
@@ -4653,6 +4609,7 @@ msgstr "สำเร็จ"
 msgid "Error"
 msgstr "ข้อผิดพลาด"
 
+#: src/screens/dashboard/components/ThisSiteCard.jsx:63
 #: src/screens/logs/components/LogsFilter.jsx:15
 #: src/screens/logs/components/LogsStats.jsx:53
 #: src/screens/sync-contacts/JobHistory.jsx:24
@@ -4705,6 +4662,7 @@ msgstr "ลองใหม่ทั้งหมดที่ล้มเหลว
 msgid "This will reset all failed and errored entries and queue them for retry via background processing."
 msgstr "สิ่งนี้จะรีเซ็ตทุกบทสนทนาที่ล้มเหลวและเกิดข้อผิดพลาดและรอให้ลองใหม่ผ่านการประมวลผลในพื้นหลัง."
 
+#: src/screens/dashboard/Dashboard.jsx:127
 #: src/screens/logs/components/LogsHeader.jsx:104
 msgid "Retrying…"
 msgstr "กำลังลองใหม่…"
@@ -4922,6 +4880,7 @@ msgstr "รอการดำเนินการ"
 msgid "Cancelled"
 msgstr "ยกเลิก"
 
+#: src/screens/dashboard/components/ThisSiteCard.jsx:61
 #: src/screens/sync-contacts/JobHistory.jsx:21
 #: src/screens/sync-contacts/JobHistory.jsx:36
 #: src/screens/sync-contacts/JobProgress.jsx:99
@@ -5023,61 +4982,716 @@ msgstr "เริ่มต้นเมื่อ: %s"
 msgid "A sync job is already running. Please wait for it to complete before starting a new one."
 msgstr "มีงานซิงค์กำลังทำงานอยู่แล้ว กรุณารอให้เสร็จสิ้นก่อนเริ่มงานใหม่."
 
-#: src/screens/sync-contacts/SyncContacts.jsx:41
+#: src/screens/sync-contacts/SyncContacts.jsx:42
 msgid "Sync in Progress"
 msgstr "การซิงค์กำลังดำเนินการ"
 
-#: src/screens/sync-contacts/SyncContacts.jsx:41
+#: src/screens/sync-contacts/SyncContacts.jsx:42
 msgid "A sync job is currently running in the background"
 msgstr "มีงานซิงค์กำลังทำงานในพื้นหลัง"
 
-#: src/screens/sync-contacts/SyncContacts.jsx:69
+#: src/screens/sync-contacts/SyncContacts.jsx:70
 msgid "Sync Completed"
 msgstr "การซิงค์เสร็จสิ้น"
 
 #. translators: 1: synced count, 2: created count, 3: updated count, 4: failed count
-#: src/screens/sync-contacts/SyncContacts.jsx:70
+#: src/screens/sync-contacts/SyncContacts.jsx:71
 #, js-format
 msgid "%1$s records synced (%2$s created, %3$s updated, %4$s failed)"
 msgstr "%1$s ระเบียนที่ซิงค์ (%2$s ที่สร้างขึ้น, %3$s ที่อัปเดต, %4$s ที่ล้มเหลว)"
 
-#: src/screens/sync-contacts/SyncContacts.jsx:73
+#: src/screens/sync-contacts/SyncContacts.jsx:74
 msgid "Sync Cancelled"
 msgstr "การซิงค์ถูกยกเลิก"
 
-#: src/screens/sync-contacts/SyncContacts.jsx:73
+#: src/screens/sync-contacts/SyncContacts.jsx:74
 msgid "Sync job was cancelled"
 msgstr "งานซิงค์ถูกยกเลิก"
 
-#: src/screens/sync-contacts/SyncContacts.jsx:75
+#: src/screens/sync-contacts/SyncContacts.jsx:76
 msgid "Sync Timeout"
 msgstr "หมดเวลาในการซิงค์"
 
-#: src/screens/sync-contacts/SyncContacts.jsx:75
+#: src/screens/sync-contacts/SyncContacts.jsx:76
 msgid "Sync job timed out after 30 minutes. Please try again or contact support."
 msgstr "งานซิงค์หมดเวลาหลังจาก 30 นาที กรุณาลองใหม่หรือ ติดต่อฝ่ายสนับสนุน."
 
-#: src/screens/sync-contacts/SyncContacts.jsx:77
-#: src/screens/sync-contacts/SyncContacts.jsx:102
+#: src/screens/sync-contacts/SyncContacts.jsx:78
+#: src/screens/sync-contacts/SyncContacts.jsx:103
 msgid "Sync Failed"
 msgstr "งานซิงค์ล้มเหลว"
 
-#: src/screens/sync-contacts/SyncContacts.jsx:77
+#: src/screens/sync-contacts/SyncContacts.jsx:78
 msgid "Sync job failed. Please try again or contact support."
 msgstr "งานซิงค์ล้มเหลว กรุณาลองใหม่หรือ ติดต่อฝ่ายสนับสนุน."
 
-#: src/screens/sync-contacts/SyncContacts.jsx:95
+#: src/screens/sync-contacts/SyncContacts.jsx:96
 msgid "Nothing to Sync"
 msgstr "ไม่มีสิ่งที่จะซิงค์"
 
-#: src/screens/sync-contacts/SyncContacts.jsx:95
+#: src/screens/sync-contacts/SyncContacts.jsx:96
 msgid "No records found to sync"
 msgstr "ไม่พบระเบียนสำหรับซิงค์"
 
-#: src/screens/sync-contacts/SyncContacts.jsx:100
+#: src/screens/sync-contacts/SyncContacts.jsx:101
 msgid "Sync Started"
 msgstr "เริ่มการซิงค์"
 
-#: src/screens/sync-contacts/SyncContacts.jsx:100
+#: src/screens/sync-contacts/SyncContacts.jsx:101
 msgid "Sync job started successfully!"
 msgstr "เริ่มงานซิงค์เรียบร้อยแล้ว!"
+
+#. Plugin Name of the plugin
+#: surecontact.php
+msgid "SureContact – CRM, Email Marketing & Automation"
+msgstr "SureContact – CRM, การตลาดทางอีเมล และระบบอัตโนมัติ"
+
+#. Description of the plugin
+#: surecontact.php
+msgid "A WordPress CRM plugin to manage contacts, capture leads, send email campaigns, and automate follow-ups with SureContact."
+msgstr "ปลั๊กอิน CRM สำหรับ WordPress ที่ช่วยจัดการผู้ติดต่อ เก็บลีด ส่งแคมเปญอีเมล และติดตามผลโดยอัตโนมัติด้วย SureContact"
+
+#: includes/api-wp/class-addons-api.php:185
+#: src/components/addons/AddonsModal.jsx:418
+msgid "Could not load add-ons. Please try again."
+msgstr "ไม่สามารถโหลดส่วนเสริมได้ โปรดลองอีกครั้ง"
+
+#: includes/api-wp/class-addons-api.php:265
+msgid "This add-on is not available."
+msgstr "ส่วนเสริมนี้ไม่พร้อมใช้งาน"
+
+#: includes/api-wp/class-addons-api.php:275
+#: src/components/addons/AddonsModal.jsx:70
+msgid "Unable to create checkout link. Please try again."
+msgstr "ไม่สามารถสร้างลิงก์ชำระเงินได้ โปรดลองอีกครั้ง"
+
+#: includes/api-wp/class-addons-api.php:361
+#: includes/class-dashboard-overview.php:96
+#: includes/class-dashboard-overview.php:126
+msgid "Connect your site to SureContact first."
+msgstr "เชื่อมต่อเว็บไซต์ของคุณกับ SureContact ก่อน"
+
+#: includes/class-dashboard-overview.php:107
+msgid "Account numbers are not available right now."
+msgstr "ตัวเลขของบัญชีไม่พร้อมใช้งานในขณะนี้"
+
+#: includes/class-dashboard-overview.php:137
+msgid "Recent contacts are not available right now."
+msgstr "ผู้ติดต่อล่าสุดไม่พร้อมใช้งานในขณะนี้"
+
+#: includes/integrations/class-wsforms-integration.php:78
+msgid "Sync WS Form submissions with per-form field mapping"
+msgstr "ซิงค์ข้อมูลที่ส่งจาก WS Form พร้อมการแมปฟิลด์แยกตามแบบฟอร์ม"
+
+#: src/components/addons/AddonsModal.jsx:26
+msgid "/mo"
+msgstr "/เดือน"
+
+#: src/components/addons/AddonsModal.jsx:27
+msgid "/yr"
+msgstr "/ปี"
+
+#: src/components/addons/AddonsModal.jsx:28
+msgid " one-time"
+msgstr " ครั้งเดียว"
+
+#: src/components/addons/AddonsModal.jsx:32
+msgid "Monthly"
+msgstr "รายเดือน"
+
+#: src/components/addons/AddonsModal.jsx:33
+msgid "Yearly"
+msgstr "รายปี"
+
+#: src/components/addons/AddonsModal.jsx:34
+msgid "Lifetime"
+msgstr "ตลอดชีพ"
+
+#: src/components/addons/AddonsModal.jsx:79
+msgid "Processing..."
+msgstr "กำลังดำเนินการ..."
+
+#: src/components/addons/AddonsModal.jsx:86
+msgid "Payment methods: PayPal, Stripe, Visa"
+msgstr "วิธีชำระเงิน: PayPal, Stripe, Visa"
+
+#: src/components/addons/AddonsModal.jsx:113
+msgid "Turn contacts into customers with Sales"
+msgstr "เปลี่ยนผู้ติดต่อให้เป็นลูกค้าด้วย Sales"
+
+#: src/components/addons/AddonsModal.jsx:114
+msgid "Deals, pipelines, tasks and conversations next to your contacts. Add it to any plan."
+msgstr "ดีล ไปป์ไลน์ งาน และการสนทนา อยู่ข้างผู้ติดต่อของคุณ เพิ่มได้ในทุกแพ็กเกจ"
+
+#: src/components/addons/AddonsModal.jsx:116
+msgid "Sales is included in your plan"
+msgstr "Sales รวมอยู่ในแพ็กเกจของคุณแล้ว"
+
+#: src/components/addons/AddonsModal.jsx:117
+msgid "You have everything Sales offers: deals, pipelines, tasks and conversations."
+msgstr "คุณมีทุกอย่างที่ Sales มอบให้: ดีล ไปป์ไลน์ งาน และการสนทนา"
+
+#: src/components/addons/AddonsModal.jsx:119
+msgid "Ready to close more deals?"
+msgstr "พร้อมปิดดีลได้มากขึ้นหรือยัง?"
+
+#: src/components/addons/AddonsModal.jsx:120
+msgid "Go unlimited with the Sales add-on: no caps on deals or pipelines, so your pipeline can keep growing."
+msgstr "ใช้งานไม่จำกัดด้วยส่วนเสริม Sales: ไม่มีขีดจำกัดดีลหรือไปป์ไลน์ ไปป์ไลน์ของคุณจึงเติบโตต่อไปได้"
+
+#: src/components/addons/AddonsModal.jsx:129
+msgid "No Sales plans available at this time."
+msgstr "ไม่มีแพ็กเกจ Sales ในขณะนี้"
+
+#: src/components/addons/AddonsModal.jsx:142
+msgid "Get Sales add-on"
+msgstr "รับส่วนเสริม Sales"
+
+#: src/components/addons/AddonsModal.jsx:144
+msgid "Your current plan"
+msgstr "แพ็กเกจปัจจุบันของคุณ"
+
+#: src/components/addons/AddonsModal.jsx:146
+msgid "Included in your plan"
+msgstr "รวมอยู่ในแพ็กเกจของคุณ"
+
+#: src/components/addons/AddonsModal.jsx:165
+msgid "Current plan"
+msgstr "แพ็กเกจปัจจุบัน"
+
+#: src/components/addons/AddonsModal.jsx:189
+msgid "Only organization owners can buy add-ons. Ask your organization owner to add Sales to your plan."
+msgstr "เฉพาะเจ้าขององค์กรเท่านั้นที่ซื้อส่วนเสริมได้ โปรดขอให้เจ้าขององค์กรเพิ่ม Sales ในแพ็กเกจของคุณ"
+
+#: src/components/addons/AddonsModal.jsx:195
+msgid "Flat price per organization. All pricing is in USD. Your data is never deleted if you cancel."
+msgstr "ราคาเดียวต่อองค์กร ราคาทั้งหมดเป็น USD ข้อมูลของคุณจะไม่ถูกลบหากคุณยกเลิก"
+
+#: src/components/addons/AddonsModal.jsx:234
+msgid "Recommended"
+msgstr "แนะนำ"
+
+#: src/components/addons/AddonsModal.jsx:261
+#: src/components/addons/AddonsModal.jsx:294
+msgid "Get Started"
+msgstr "เริ่มต้นใช้งาน"
+
+#: src/components/addons/AddonsModal.jsx:271
+msgid "Best Value"
+msgstr "คุ้มค่าที่สุด"
+
+#: src/components/addons/AddonsModal.jsx:308
+msgid "Email Delivery Built for You and Pay for What You Send."
+msgstr "การส่งอีเมลที่สร้างมาเพื่อคุณ จ่ายเท่าที่ส่ง"
+
+#: src/components/addons/AddonsModal.jsx:309
+msgid "No IP warming, no separate billing. Pick a monthly SMTP plan or buy non-expiring credits and start sending emails today."
+msgstr "ไม่ต้องวอร์มอัป IP ไม่ต้องเรียกเก็บเงินแยก เลือกแพ็กเกจ SMTP รายเดือนหรือซื้อเครดิตที่ไม่มีวันหมดอายุ แล้วเริ่มส่งอีเมลได้วันนี้"
+
+#: src/components/addons/AddonsModal.jsx:314
+msgid "Only organization owners can buy add-ons. Ask your organization owner to add SMTP to your plan."
+msgstr "เฉพาะเจ้าขององค์กรเท่านั้นที่ซื้อส่วนเสริมได้ โปรดขอให้เจ้าขององค์กรเพิ่ม SMTP ในแพ็กเกจของคุณ"
+
+#: src/components/addons/AddonsModal.jsx:331
+msgid "OR"
+msgstr "หรือ"
+
+#: src/components/addons/AddonsModal.jsx:335
+msgid "One-time Credit Packs"
+msgstr "แพ็กเครดิตแบบครั้งเดียว"
+
+#: src/components/addons/AddonsModal.jsx:349
+msgid "Could not load SMTP plans. Please try again."
+msgstr "ไม่สามารถโหลดแพ็กเกจ SMTP ได้ โปรดลองอีกครั้ง"
+
+#: src/components/addons/AddonsModal.jsx:350
+msgid "No SMTP plans available at this time."
+msgstr "ไม่มีแพ็กเกจ SMTP ในขณะนี้"
+
+#: src/components/addons/AddonsModal.jsx:357
+msgid "SureContact allows unlimited email sending on every plan when you connect your own SMTP."
+msgstr "SureContact ให้ส่งอีเมลได้ไม่จำกัดในทุกแพ็กเกจเมื่อคุณเชื่อมต่อ SMTP ของคุณเอง"
+
+#: src/components/addons/AddonsModal.jsx:360
+msgid "All pricing is in USD. You can change plans or cancel your account at any time."
+msgstr "ราคาทั้งหมดเป็น USD คุณสามารถเปลี่ยนแพ็กเกจหรือยกเลิกบัญชีได้ทุกเมื่อ"
+
+#: src/components/addons/AddonsModal.jsx:420
+msgid "Try again"
+msgstr "ลองอีกครั้ง"
+
+#: src/components/addons/AddonsModal.jsx:446
+msgid "Explore more with SureContact add-ons"
+msgstr "สำรวจเพิ่มเติมด้วยส่วนเสริมของ SureContact"
+
+#: src/components/addons/AddonsModal.jsx:449
+msgid "Add-on plans made to grow with you. Turn contacts into customers with Sales, or send at scale with SMTP, on top of the plan you already have."
+msgstr "แพ็กเกจส่วนเสริมที่เติบโตไปพร้อมกับคุณ เปลี่ยนผู้ติดต่อให้เป็นลูกค้าด้วย Sales หรือส่งอีเมลจำนวนมากด้วย SMTP เพิ่มจากแพ็กเกจที่คุณมีอยู่"
+
+#: src/components/addons/AddonsModal.jsx:456
+msgid "Sales"
+msgstr "Sales"
+
+#: src/components/addons/AddonsModal.jsx:457
+msgid "SMTP"
+msgstr "SMTP"
+
+#: src/components/AuthPage.jsx:108
+msgid "Welcome series, abandoned carts and post-purchase follow-ups, running on autopilot."
+msgstr "ซีรีส์ต้อนรับ รถเข็นที่ถูกทิ้ง และการติดตามหลังการซื้อ ทำงานอัตโนมัติ"
+
+#: src/components/AuthPage.jsx:236
+msgid "Turn your WordPress visitors into customers. Capture leads with forms, sync contacts in real-time, and send beautiful campaigns, all without leaving your dashboard."
+msgstr "เปลี่ยนผู้เยี่ยมชม WordPress ให้เป็นลูกค้า เก็บลีดด้วยแบบฟอร์ม ซิงค์ผู้ติดต่อแบบเรียลไทม์ และส่งแคมเปญที่สวยงาม ทั้งหมดโดยไม่ต้องออกจากแดชบอร์ด"
+
+#: src/components/AuthPage.jsx:279
+msgid "SureContact gives you everything you need to grow a list, send beautiful emails, and automate your follow-ups, natively inside WordPress."
+msgstr "SureContact มอบทุกสิ่งที่คุณต้องการเพื่อขยายรายชื่อ ส่งอีเมลที่สวยงาม และติดตามผลโดยอัตโนมัติ ภายใน WordPress โดยตรง"
+
+#: src/components/AuthPage.jsx:317
+msgid "From plugin activation to your first campaign in three steps, no friction."
+msgstr "จากการเปิดใช้งานปลั๊กอินสู่แคมเปญแรกของคุณในสามขั้นตอน ไม่ยุ่งยาก"
+
+#: src/components/AuthPage.jsx:325
+msgid "Your name, email, and site URL are auto-filled from WordPress. Just confirm and continue. No signup form to fight with."
+msgstr "ชื่อ อีเมล และ URL ของเว็บไซต์ของคุณถูกกรอกอัตโนมัติจาก WordPress เพียงยืนยันแล้วดำเนินการต่อ ไม่ต้องกรอกแบบฟอร์มสมัครให้วุ่นวาย"
+
+#: src/components/NavMenu.jsx:20
+msgid "New"
+msgstr "ใหม่"
+
+#: src/components/NavMenu.jsx:170
+#: src/components/NavMenu.jsx:230
+msgid "Add-ons"
+msgstr "ส่วนเสริม"
+
+#. translators: %d: number of days
+#: src/screens/dashboard/components/AccountKpis.jsx:37
+#, js-format
+msgid "vs previous %d days"
+msgstr "เทียบกับ %d วันก่อนหน้า"
+
+#: src/screens/dashboard/components/AccountKpis.jsx:42
+msgid "Key numbers"
+msgstr "ตัวเลขสำคัญ"
+
+#: src/screens/dashboard/components/AccountKpis.jsx:44
+msgid "Total contacts"
+msgstr "ผู้ติดต่อทั้งหมด"
+
+#: src/screens/dashboard/components/AccountKpis.jsx:47
+msgid "new in this period"
+msgstr "ใหม่ในช่วงเวลานี้"
+
+#: src/screens/dashboard/components/AccountKpis.jsx:50
+msgid "Emails sent"
+msgstr "อีเมลที่ส่ง"
+
+#: src/screens/dashboard/components/AccountKpis.jsx:56
+msgid "Open rate"
+msgstr "อัตราการเปิด"
+
+#: src/screens/dashboard/components/AccountKpis.jsx:62
+msgid "Click rate"
+msgstr "อัตราการคลิก"
+
+#: src/screens/dashboard/components/AccountKpis.jsx:68
+msgid "Revenue tracked"
+msgstr "รายได้ที่ติดตาม"
+
+#. translators: %s: number of orders
+#: src/screens/dashboard/components/AccountKpis.jsx:72
+#, js-format
+msgid "%s orders from your contacts"
+msgstr "%s คำสั่งซื้อจากผู้ติดต่อของคุณ"
+
+#: src/screens/dashboard/components/AutomationsCard.jsx:18
+msgid "Automations"
+msgstr "ระบบอัตโนมัติ"
+
+#. translators: %d: number of running automations
+#: src/screens/dashboard/components/AutomationsCard.jsx:23
+#, js-format
+msgid "%d running"
+msgid_plural "%d running"
+msgstr[0] "กำลังทำงาน %d รายการ"
+
+#. translators: %s: number of runs
+#: src/screens/dashboard/components/AutomationsCard.jsx:44
+#, js-format
+msgid "%s runs"
+msgstr "ทำงาน %s ครั้ง"
+
+#: src/screens/dashboard/components/AutomationsCard.jsx:52
+msgid "No automation is running yet."
+msgstr "ยังไม่มีระบบอัตโนมัติที่กำลังทำงาน"
+
+#: src/screens/dashboard/components/AutomationsCard.jsx:55
+msgid "Manage automations →"
+msgstr "จัดการระบบอัตโนมัติ →"
+
+#: src/screens/dashboard/components/AutomationsCard.jsx:55
+msgid "Browse ready-made automations →"
+msgstr "เลือกดูระบบอัตโนมัติสำเร็จรูป →"
+
+#: src/screens/dashboard/components/format.js:77
+#, js-format
+msgid "%1$s%2$s pts"
+msgstr "%1$s%2$s จุด"
+
+#. translators: %d: minutes
+#: src/screens/dashboard/components/format.js:96
+#, js-format
+msgid "%d min ago"
+msgid_plural "%d min ago"
+msgstr[0] "%d นาทีที่แล้ว"
+
+#. translators: %d: hours
+#: src/screens/dashboard/components/format.js:101
+#, js-format
+msgid "%d hr ago"
+msgid_plural "%d hr ago"
+msgstr[0] "%d ชม. ที่แล้ว"
+
+#. translators: %d: days
+#: src/screens/dashboard/components/format.js:105
+#, js-format
+msgid "%d day ago"
+msgid_plural "%d days ago"
+msgstr[0] "%d วันที่แล้ว"
+
+#. translators: %s: number of new contacts
+#: src/screens/dashboard/components/GrowthCard.jsx:27
+#, js-format
+msgid "%s new contact"
+msgid_plural "%s new contacts"
+msgstr[0] "ผู้ติดต่อใหม่ %s ราย"
+
+#: src/screens/dashboard/components/GrowthCard.jsx:36
+msgid "Audience growth"
+msgstr "การเติบโตของผู้ชม"
+
+#: src/screens/dashboard/components/GrowthCard.jsx:39
+msgid "View contacts →"
+msgstr "ดูผู้ติดต่อ →"
+
+#. translators: 1: number of new contacts, 2: number of days
+#: src/screens/dashboard/components/GrowthCard.jsx:47
+#, js-format
+msgid "%1$s new contacts in the last %2$d days"
+msgstr "ผู้ติดต่อใหม่ %1$s รายใน %2$d วันที่ผ่านมา"
+
+#: src/screens/dashboard/components/GrowthCard.jsx:55
+msgid "No new contacts in this period"
+msgstr "ไม่มีผู้ติดต่อใหม่ในช่วงเวลานี้"
+
+#: src/screens/dashboard/components/GrowthCard.jsx:56
+msgid "New sign-ups, orders and form entries from your site will show up here."
+msgstr "การสมัครใหม่ คำสั่งซื้อ และข้อมูลแบบฟอร์มจากเว็บไซต์ของคุณจะแสดงที่นี่"
+
+#. translators: 1: number of new contacts, 2: number of days
+#: src/screens/dashboard/components/GrowthCard.jsx:72
+#, js-format
+msgid "Bar chart: %1$s new contacts over %2$d days"
+msgstr "แผนภูมิแท่ง: ผู้ติดต่อใหม่ %1$s รายใน %2$d วัน"
+
+#: src/screens/dashboard/components/HelpLinks.jsx:14
+msgid "Help"
+msgstr "ช่วยเหลือ"
+
+#: src/screens/dashboard/components/LastCampaignCard.jsx:25
+msgid "Last campaign"
+msgstr "แคมเปญล่าสุด"
+
+#. translators: %s: date the campaign was sent
+#: src/screens/dashboard/components/LastCampaignCard.jsx:30
+#, js-format
+msgid "Sent %s"
+msgstr "ส่งเมื่อ %s"
+
+#: src/screens/dashboard/components/LastCampaignCard.jsx:44
+msgid "Recipients"
+msgstr "ผู้รับ"
+
+#: src/screens/dashboard/components/LastCampaignCard.jsx:45
+msgid "Opened"
+msgstr "เปิดแล้ว"
+
+#: src/screens/dashboard/components/LastCampaignCard.jsx:46
+msgid "Clicked"
+msgstr "คลิกแล้ว"
+
+#: src/screens/dashboard/components/LastCampaignCard.jsx:49
+msgid "See all campaigns →"
+msgstr "ดูแคมเปญทั้งหมด →"
+
+#: src/screens/dashboard/components/LastCampaignCard.jsx:54
+msgid "No campaign sent yet."
+msgstr "ยังไม่มีการส่งแคมเปญ"
+
+#: src/screens/dashboard/components/LastCampaignCard.jsx:56
+msgid "Create your first campaign →"
+msgstr "สร้างแคมเปญแรกของคุณ →"
+
+#. translators: %s: amount used
+#: src/screens/dashboard/components/PlanUsageCard.jsx:27
+#, js-format
+msgid "%s of unlimited"
+msgstr "%s จากไม่จำกัด"
+
+#. translators: 1: amount used, 2: plan limit
+#: src/screens/dashboard/components/PlanUsageCard.jsx:32
+#, js-format
+msgid "%1$s of %2$s"
+msgstr "%1$s จาก %2$s"
+
+#: src/screens/dashboard/components/PlanUsageCard.jsx:58
+msgid "Plan & usage"
+msgstr "แพ็กเกจและการใช้งาน"
+
+#: src/screens/dashboard/components/PlanUsageCard.jsx:62
+msgid "Emails this month"
+msgstr "อีเมลเดือนนี้"
+
+#. translators: %d: percent of the contact limit used
+#: src/screens/dashboard/components/PlanUsageCard.jsx:67
+#, js-format
+msgid "You have used %d%% of your contact limit. New contacts pause at 100%%."
+msgstr "คุณใช้ไปแล้ว %d%% ของขีดจำกัดผู้ติดต่อ ผู้ติดต่อใหม่จะหยุดชั่วคราวเมื่อถึง 100%%"
+
+#: src/screens/dashboard/components/PlanUsageCard.jsx:74
+#: src/screens/sync-contacts/PlanLimitNotice.jsx:58
+msgid "Upgrade plan"
+msgstr "อัปเกรดแพ็กเกจ"
+
+#: src/screens/dashboard/components/PlanUsageCard.jsx:77
+msgid "See add-ons"
+msgstr "ดูส่วนเสริม"
+
+#: src/screens/dashboard/components/QuickActions.jsx:18
+msgid "Send a campaign"
+msgstr "ส่งแคมเปญ"
+
+#: src/screens/dashboard/components/QuickActions.jsx:18
+msgid "Email your contacts"
+msgstr "ส่งอีเมลถึงผู้ติดต่อของคุณ"
+
+#: src/screens/dashboard/components/QuickActions.jsx:19
+msgid "Build an automation"
+msgstr "สร้างระบบอัตโนมัติ"
+
+#: src/screens/dashboard/components/QuickActions.jsx:19
+msgid "Welcome emails, abandoned carts"
+msgstr "อีเมลต้อนรับ รถเข็นที่ถูกทิ้ง"
+
+#: src/screens/dashboard/components/QuickActions.jsx:20
+msgid "Sync existing contacts"
+msgstr "ซิงค์ผู้ติดต่อที่มีอยู่"
+
+#: src/screens/dashboard/components/QuickActions.jsx:20
+msgid "Bulk Sync from this site"
+msgstr "ซิงค์กลุ่มจากเว็บไซต์นี้"
+
+#: src/screens/dashboard/components/QuickActions.jsx:21
+msgid "Create a form"
+msgstr "สร้างแบบฟอร์ม"
+
+#: src/screens/dashboard/components/QuickActions.jsx:21
+msgid "Grow your list"
+msgstr "ขยายรายชื่อของคุณ"
+
+#: src/screens/dashboard/components/QuickActions.jsx:25
+msgid "Quick actions"
+msgstr "การดำเนินการด่วน"
+
+#: src/screens/dashboard/components/RecentContactsCard.jsx:21
+#: src/screens/dashboard/components/ThisSiteCard.jsx:39
+msgid "This site"
+msgstr "เว็บไซต์นี้"
+
+#: src/screens/dashboard/components/RecentContactsCard.jsx:38
+msgid "Newest contacts from this site"
+msgstr "ผู้ติดต่อล่าสุดจากเว็บไซต์นี้"
+
+#: src/screens/dashboard/components/ThisSiteCard.jsx:55
+msgid "No integrations are turned on."
+msgstr "ยังไม่ได้เปิดใช้การรวมระบบใดๆ"
+
+#: src/screens/dashboard/components/ThisSiteCard.jsx:56
+msgid "Turn one on"
+msgstr "เปิดใช้งานสักรายการ"
+
+#: src/screens/dashboard/components/ThisSiteCard.jsx:62
+msgid "Waiting"
+msgstr "กำลังรอ"
+
+#: src/screens/dashboard/components/ThisSiteCard.jsx:65
+msgid "From the sync log on this site."
+msgstr "จากบันทึกการซิงค์บนเว็บไซต์นี้"
+
+#. translators: %d: number of failed syncs
+#: src/screens/dashboard/components/ThisSiteCard.jsx:71
+#, js-format
+msgid "Review %d failed syncs in Logs →"
+msgstr "ตรวจสอบการซิงค์ที่ล้มเหลว %d รายการในบันทึก →"
+
+#: src/screens/dashboard/Dashboard.jsx:33
+msgid "Last 7 days"
+msgstr "7 วันที่ผ่านมา"
+
+#: src/screens/dashboard/Dashboard.jsx:34
+msgid "Last 30 days"
+msgstr "30 วันที่ผ่านมา"
+
+#: src/screens/dashboard/Dashboard.jsx:35
+msgid "Last 90 days"
+msgstr "90 วันที่ผ่านมา"
+
+#. translators: %s: the admin's first name
+#: src/screens/dashboard/Dashboard.jsx:69
+#, js-format
+msgid "Welcome back, %s"
+msgstr "ยินดีต้อนรับกลับมา %s"
+
+#: src/screens/dashboard/Dashboard.jsx:72
+msgid "Welcome back"
+msgstr "ยินดีต้อนรับกลับมา"
+
+#: src/screens/dashboard/Dashboard.jsx:92
+msgid "Showing"
+msgstr "กำลังแสดง"
+
+#: src/screens/dashboard/Dashboard.jsx:96
+msgid "Date range"
+msgstr "ช่วงวันที่"
+
+#: src/screens/dashboard/Dashboard.jsx:115
+#: src/screens/dashboard/SetupScreen.jsx:136
+msgid "Open SureContact"
+msgstr "เปิด SureContact"
+
+#: src/screens/dashboard/Dashboard.jsx:124
+msgid "Account numbers could not load"
+msgstr "ไม่สามารถโหลดตัวเลขของบัญชีได้"
+
+#: src/screens/dashboard/Dashboard.jsx:125
+msgid "SureContact did not respond. Cards using this site's data are still shown below."
+msgstr "SureContact ไม่ตอบสนอง การ์ดที่ใช้ข้อมูลของเว็บไซต์นี้ยังคงแสดงอยู่ด้านล่าง"
+
+#: src/screens/dashboard/SetupScreen.jsx:58
+msgid "Connect your site"
+msgstr "เชื่อมต่อเว็บไซต์ของคุณ"
+
+#: src/screens/dashboard/SetupScreen.jsx:59
+msgid "Done. This site is linked to your SureContact workspace."
+msgstr "เสร็จแล้ว เว็บไซต์นี้เชื่อมโยงกับพื้นที่ทำงาน SureContact ของคุณแล้ว"
+
+#: src/screens/dashboard/SetupScreen.jsx:64
+msgid "Turn on an integration"
+msgstr "เปิดใช้การรวมระบบ"
+
+#: src/screens/dashboard/SetupScreen.jsx:66
+msgid "Done. Contacts are coming in from your site."
+msgstr "เสร็จแล้ว ผู้ติดต่อกำลังเข้ามาจากเว็บไซต์ของคุณ"
+
+#: src/screens/dashboard/SetupScreen.jsx:67
+msgid "Choose which plugins send contacts to SureContact, like WooCommerce or your forms."
+msgstr "เลือกปลั๊กอินที่จะส่งผู้ติดต่อไปยัง SureContact เช่น WooCommerce หรือแบบฟอร์มของคุณ"
+
+#: src/screens/dashboard/SetupScreen.jsx:69
+msgid "Set up integrations"
+msgstr "ตั้งค่าการรวมระบบ"
+
+#: src/screens/dashboard/SetupScreen.jsx:76
+msgid "Done. Your first contacts are in SureContact."
+msgstr "เสร็จแล้ว ผู้ติดต่อแรกของคุณอยู่ใน SureContact แล้ว"
+
+#: src/screens/dashboard/SetupScreen.jsx:77
+msgid "Bring in the customers, users and subscribers you already have."
+msgstr "นำเข้าลูกค้า ผู้ใช้ และผู้สมัครรับข้อมูลที่คุณมีอยู่แล้ว"
+
+#: src/screens/dashboard/SetupScreen.jsx:79
+msgid "Start Bulk Sync"
+msgstr "เริ่มซิงค์กลุ่ม"
+
+#: src/screens/dashboard/SetupScreen.jsx:84
+msgid "Turn on your first automation"
+msgstr "เปิดใช้ระบบอัตโนมัติแรกของคุณ"
+
+#: src/screens/dashboard/SetupScreen.jsx:85
+msgid "Welcome new contacts or recover abandoned carts automatically."
+msgstr "ต้อนรับผู้ติดต่อใหม่หรือกู้คืนรถเข็นที่ถูกทิ้งโดยอัตโนมัติ"
+
+#: src/screens/dashboard/SetupScreen.jsx:87
+msgid "Browse automations"
+msgstr "เลือกดูระบบอัตโนมัติ"
+
+#: src/screens/dashboard/SetupScreen.jsx:93
+msgid "Pick a template and email your contacts."
+msgstr "เลือกเทมเพลตแล้วส่งอีเมลถึงผู้ติดต่อของคุณ"
+
+#: src/screens/dashboard/SetupScreen.jsx:95
+msgid "Create campaign"
+msgstr "สร้างแคมเปญ"
+
+#: src/screens/dashboard/SetupScreen.jsx:109
+msgid "Could not skip setup. Please try again."
+msgstr "ไม่สามารถข้ามการตั้งค่าได้ โปรดลองอีกครั้ง"
+
+#: src/screens/dashboard/SetupScreen.jsx:120
+msgid "A couple of steps and your contacts start syncing on their own."
+msgstr "เพียงไม่กี่ขั้นตอน ผู้ติดต่อของคุณก็จะเริ่มซิงค์เองโดยอัตโนมัติ"
+
+#: src/screens/dashboard/SetupScreen.jsx:127
+msgid "Skip setup, go to dashboard"
+msgstr "ข้ามการตั้งค่า ไปที่แดชบอร์ด"
+
+#: src/screens/dashboard/SetupScreen.jsx:145
+msgid "Get set up"
+msgstr "เริ่มตั้งค่า"
+
+#. translators: 1: steps done, 2: total required steps
+#: src/screens/dashboard/SetupScreen.jsx:149
+#, js-format
+msgid "%1$d of %2$d done"
+msgstr "เสร็จแล้ว %1$d จาก %2$d"
+
+#: src/screens/dashboard/SetupScreen.jsx:161
+msgid "Setup progress"
+msgstr "ความคืบหน้าการตั้งค่า"
+
+#: src/screens/dashboard/SetupScreen.jsx:199
+msgid "Found on this site"
+msgstr "พบในเว็บไซต์นี้"
+
+#: src/screens/dashboard/SetupScreen.jsx:200
+msgid "These plugins can send contacts to SureContact."
+msgstr "ปลั๊กอินเหล่านี้สามารถส่งผู้ติดต่อไปยัง SureContact ได้"
+
+#: src/screens/dashboard/SetupScreen.jsx:202
+msgid "No supported plugins found yet. WordPress user sign-ups can still sync."
+msgstr "ยังไม่พบปลั๊กอินที่รองรับ การสมัครผู้ใช้ WordPress ยังสามารถซิงค์ได้"
+
+#: src/screens/dashboard/SetupScreen.jsx:216
+msgid "Active"
+msgstr "ใช้งานอยู่"
+
+#: src/screens/dashboard/SetupScreen.jsx:216
+msgid "Not set up"
+msgstr "ยังไม่ได้ตั้งค่า"
+
+#: src/screens/dashboard/SetupScreen.jsx:224
+msgid "See how it works"
+msgstr "ดูวิธีการทำงาน"
+
+#: src/screens/sync-contacts/PlanLimitNotice.jsx:42
+msgid "Contact sync paused"
+msgstr "หยุดการซิงค์ผู้ติดต่อชั่วคราว"
+
+#: src/screens/sync-contacts/PlanLimitNotice.jsx:43
+msgid "Plan limit reached"
+msgstr "ถึงขีดจำกัดของแพ็กเกจแล้ว"
+
+#: src/screens/sync-contacts/PlanLimitNotice.jsx:50
+msgid "Your plan’s limit is full, so the rest of your contacts are waiting to sync. Upgrade your plan to keep syncing."
+msgstr "ขีดจำกัดของแพ็กเกจคุณเต็มแล้ว ผู้ติดต่อที่เหลือจึงรอการซิงค์อยู่ อัปเกรดแพ็กเกจเพื่อซิงค์ต่อ"

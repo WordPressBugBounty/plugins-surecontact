@@ -88,7 +88,12 @@ class Woocommerce_Abandoned_Cart {
 		add_action( 'woocommerce_after_cart_item_quantity_update', array( $this, 'track_cart' ) );
 
 		// Checkout email capture (sole entry point for guests).
+		// Classic shortcode checkout AJAX.
 		add_action( 'woocommerce_checkout_update_order_review', array( $this, 'capture_checkout_email' ) );
+		// Checkout Block (Store API): email/address changes via cart/update-customer.
+		add_action( 'woocommerce_store_api_cart_update_customer_from_request', array( $this, 'capture_block_checkout_email' ) );
+		// Checkout Block (Store API): checkout form PATCH under deferred draft orders (WC 10.8+).
+		add_action( 'woocommerce_store_api_checkout_update_draft', array( $this, 'capture_block_checkout_draft' ) );
 
 		// Recovery on order completion.
 		// Priority 5 (before default 10) so the row is flipped to recovered and
@@ -104,7 +109,8 @@ class Woocommerce_Abandoned_Cart {
 	 * Track cart changes for logged-in users.
 	 *
 	 * Only acts for logged-in users who have an email. Guests are tracked
-	 * via capture_checkout_email() when they enter their billing email.
+	 * via the checkout email capture handlers (classic and Checkout Block)
+	 * when they enter their billing email.
 	 *
 	 * @since 1.5.0
 	 *
@@ -160,7 +166,61 @@ class Woocommerce_Abandoned_Cart {
 		$data = array();
 		parse_str( wp_unslash( $posted_data ), $data );
 
-		$email = isset( $data['billing_email'] ) && is_string( $data['billing_email'] ) ? sanitize_email( $data['billing_email'] ) : '';
+		$email = isset( $data['billing_email'] ) && is_string( $data['billing_email'] ) ? $data['billing_email'] : '';
+
+		$this->track_checkout_email( $email );
+	}
+
+	/**
+	 * Capture billing email from the Checkout Block and track cart for guests.
+	 *
+	 * Fired by the Store API cart/update-customer route after the request's
+	 * billing address (including email) has been applied to the customer.
+	 *
+	 * @since 1.6.2
+	 *
+	 * @param \WC_Customer $customer Customer object updated from the request.
+	 * @return void
+	 */
+	public function capture_block_checkout_email( $customer ) {
+		if ( ! $customer instanceof \WC_Customer ) {
+			return;
+		}
+
+		$this->track_checkout_email( $customer->get_billing_email() );
+	}
+
+	/**
+	 * Refresh the tracked cart when the Checkout Block form is updated.
+	 *
+	 * Fired by the Store API checkout PATCH route under deferred draft order
+	 * creation (WooCommerce 10.8+). No order exists yet, so the email is read
+	 * from the session customer.
+	 *
+	 * @since 1.6.2
+	 *
+	 * @return void
+	 */
+	public function capture_block_checkout_draft() {
+		if ( ! function_exists( 'WC' ) || ! WC()->customer instanceof \WC_Customer ) {
+			return;
+		}
+
+		$this->track_checkout_email( WC()->customer->get_billing_email() );
+	}
+
+	/**
+	 * Track the current cart against a checkout email.
+	 *
+	 * Shared by the classic checkout and Checkout Block capture paths.
+	 *
+	 * @since 1.6.2
+	 *
+	 * @param string $email Raw billing email.
+	 * @return void
+	 */
+	private function track_checkout_email( $email ) {
+		$email = sanitize_email( (string) $email );
 		if ( empty( $email ) || ! is_email( $email ) ) {
 			return;
 		}
